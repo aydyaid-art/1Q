@@ -1,0 +1,6019 @@
+{
+ "format": "heroes-royale-manifest-v1",
+ "version": "1.4.0",
+ "packs": [
+  {
+   "id": "core",
+   "name": "الموارد الرئيسية",
+   "desc": "قلعة مركزية + أسوار وصناديق وبراميل ومشاعل (يتم تنزيلها عند أول دخول)",
+   "icon": "🏰",
+   "required": true,
+   "version": "1.0.0",
+   "path": "packs/core/",
+   "size": 1246332,
+   "files": [
+    {
+     "p": "kk_wall.glb",
+     "s": 53132,
+     "h": "f2f343a7bdf2d45947e3f354494e16095a923485e05637e3804e3b81ce11d921"
+    },
+    {
+     "p": "kk_wall_corner.glb",
+     "s": 49212,
+     "h": "3c8cbcbf3abf78c9dc49f440b152340ef681fee9cccf9ca6ed27b6670a34eb81"
+    },
+    {
+     "p": "kk_wall_doorway.glb",
+     "s": 100596,
+     "h": "2be5369a2d1d1d8795150b2156d8343b3e37620d78de256cb03276c54ea70c97"
+    },
+    {
+     "p": "kk_wall_half.glb",
+     "s": 36840,
+     "h": "9e65c438f55d96cbcd554489bf2dec236feb575a8192c709d3bf6886599339a8"
+    },
+    {
+     "p": "kk_wall_arched.glb",
+     "s": 69124,
+     "h": "916a7d81b8d6ebddb069440a0f9ecb14c9c2a1e5cd7769acf2218d630bd56cb8"
+    },
+    {
+     "p": "kk_wall_archedwindow_open.glb",
+     "s": 58028,
+     "h": "8c75cb77edc51c94b91c5625828391fb56c70bf31e2235cf5abf718eae0d842a"
+    },
+    {
+     "p": "kk_pillar.glb",
+     "s": 25552,
+     "h": "e31da496461921475384c62ce761cd23924892bd6f32aeea68bd913545caee33"
+    },
+    {
+     "p": "kk_column.glb",
+     "s": 20260,
+     "h": "761adf0fcc1a86ab1c42740b7a8ad340d73982f94257e7892b2c7998f98c304e"
+    },
+    {
+     "p": "kk_chest.glb",
+     "s": 81412,
+     "h": "f72fd2201cd42ad399928a0b7bcc34d5b0e6d0624aeaf824fef81852109955f8"
+    },
+    {
+     "p": "kk_chest_gold.glb",
+     "s": 140140,
+     "h": "04708d5f88ed59d361c8a6cec1efe8b7028dbc641dfae0a1467f272e14a94b6e"
+    },
+    {
+     "p": "kk_barrel_large.glb",
+     "s": 44292,
+     "h": "9fae6a79056241baf253fe9272dc7a7ddb174e1caf153eb5013c58a596722148"
+    },
+    {
+     "p": "kk_crates_stacked.glb",
+     "s": 103704,
+     "h": "43182b077ead9b033804300ef453b7402bdc979f00cfce2d7f0c91dcf6bb5d3c"
+    },
+    {
+     "p": "kk_torch_lit.glb",
+     "s": 31244,
+     "h": "45fcfeb3b129722019d42aef0acae8f6c5f8f6dbdf5d3346ceea1f084b69b396"
+    },
+    {
+     "p": "kk_floor_tile_large.glb",
+     "s": 28100,
+     "h": "5b6bbbc683f6729d094732056f157a928435de97ec3cf94c341c7465907fe17b"
+    },
+    {
+     "p": "kk_sword_shield.glb",
+     "s": 47764,
+     "h": "4dc33b156a166b2c47cf3ac0344f9462946e952ee8c12945bbe6aedddf63af72"
+    },
+    {
+     "p": "kk_coin_stack_large.glb",
+     "s": 101076,
+     "h": "1a64011dc0d6754bc95d932744ad7717132c538206976a0262293bd4ba31627e"
+    },
+    {
+     "p": "kk_banner_patternA_red.glb",
+     "s": 25164,
+     "h": "64243b0a8110bbc6e5a02f5c0acbe447dc7ea65319123319c402dd26486dad25"
+    },
+    {
+     "p": "kk_banner_patternA_blue.glb",
+     "s": 25164,
+     "h": "041c272b889fad4ae82d1b73817fe988759cb16129183a86fe5560e123eab75d"
+    },
+    {
+     "p": "kk_rubble_large.glb",
+     "s": 60196,
+     "h": "0292da1b5788a5a52b616d5d27d3270c676a5fbf9e921b6dd3dc30364d355b54"
+    },
+    {
+     "p": "kk_box_large.glb",
+     "s": 28740,
+     "h": "6dacda267f04769f8ebbb7e991885785054923ea3d5eb19e833768a911d5b661"
+    },
+    {
+     "p": "kk_trunk_large_A.glb",
+     "s": 30180,
+     "h": "fb915dc521a92708dfe548922cfb09af23392a83a356e65c837cfbc406f237a9"
+    },
+    {
+     "p": "castle01.glb",
+     "s": 86412,
+     "h": "02d9260052df42a301e61a9e41ab66577dd58f8dbbb2b91e6a3a365f48155551"
+    }
+   ]
+  },
+  {
+   "id": "castles",
+   "name": "قلاع عملاقة",
+   "desc": "5 قلاع مختلفة: صحراء، جزيرة، جليد، غابة، بركان",
+   "icon": "🏯",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/castles/",
+   "size": 216268,
+   "files": [
+    {
+     "p": "castle02.glb",
+     "s": 36380,
+     "h": "0d8e252198ac41ec99f8a9361a8a808cff2e326332e9a75051e7c3e1fb982f43"
+    },
+    {
+     "p": "castle03.glb",
+     "s": 65972,
+     "h": "07f15da6f79e3149425256bc6ea067060f01eb4a8b7231088d00e074237991f7"
+    },
+    {
+     "p": "castle04.glb",
+     "s": 25736,
+     "h": "33557d06804f943be2e572c6d24c802631065abda5065a6bad433aa650df1d00"
+    },
+    {
+     "p": "castle05.glb",
+     "s": 57944,
+     "h": "33dc024fec6d832d8619b5d32eda1d5cd75c8061040f83aec15a85daf63e7d61"
+    },
+    {
+     "p": "castle06.glb",
+     "s": 30236,
+     "h": "1d9111b06572fc62b4e2c71b73696d3b55c6d73b855d81b40fafc3f14cff5f9a"
+    }
+   ],
+   "img": "preview.jpg"
+  },
+  {
+   "id": "mazes",
+   "name": "متاهات 3D",
+   "desc": "6 متاهات قابلة للعب والاختباء",
+   "icon": "🌀",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/mazes/",
+   "size": 1125784,
+   "files": [
+    {
+     "p": "maze01.glb",
+     "s": 180896,
+     "h": "0f748c1addc4e3eccf9cde0c9fe98908a96ad61d9b0542b2b7b65b4093a0fa88"
+    },
+    {
+     "p": "maze02.glb",
+     "s": 165164,
+     "h": "99de63ecf246ee68acfef0e137f2f04bf0c3c70f128763622f2c007f5a3219e2"
+    },
+    {
+     "p": "maze03.glb",
+     "s": 209148,
+     "h": "570fbd342e11c5786de134b1b8cd097d53f5f3035bc0906e3d530bfb1020ef23"
+    },
+    {
+     "p": "maze04.glb",
+     "s": 172208,
+     "h": "bd366861e7ae8fae5de6243f040204563151d196475d911f74703b095993d55e"
+    },
+    {
+     "p": "maze05.glb",
+     "s": 193872,
+     "h": "5221689d6b03534d381bec98efb951474483ad344fc3120fd1310420ecf32296"
+    },
+    {
+     "p": "maze06.glb",
+     "s": 204496,
+     "h": "2d6821e101ef475d5874621f7321b2327bda56d9ddbd93a7b10d16d6752635e2"
+    }
+   ],
+   "img": "preview.jpg"
+  },
+  {
+   "id": "market",
+   "name": "قلعة السوق والمعبد",
+   "desc": "قلعة بخندق وسوق ومعبد (نموذج واحد كبير)",
+   "icon": "🏘️",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/market/",
+   "size": 2633068,
+   "files": [
+    {
+     "p": "market_castle.glb",
+     "s": 2633068,
+     "h": "d88c9cd2a4a6fc30a56c4cb820505b76a55a520eec2d2f94a21dc01c412909af"
+    }
+   ],
+   "img": "preview.jpg"
+  },
+  {
+   "id": "dungeon",
+   "name": "أثاث الأبراج والسراديب",
+   "desc": "طاولات ورفوف وأسرّة وشموع تزيّن المخافر + جذوع وصناديق في الغابات",
+   "icon": "🕯️",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/dungeon/",
+   "size": 1944360,
+   "files": [
+    {
+     "p": "kk_table_long.glb",
+     "s": 35128,
+     "h": "83996a7a544a257630510b61eadebb8842e4313ca3c774b35774cad9b6f949c8"
+    },
+    {
+     "p": "kk_table_medium.glb",
+     "s": 33832,
+     "h": "9686a202ea2f825062dfab02d89cded25d7acc07847b88c1e39f0e09e085872a"
+    },
+    {
+     "p": "kk_table_small.glb",
+     "s": 29908,
+     "h": "92e644e5251b5f003762948c55ca0aa86e7b1a945ab7c843e2a5ce218ae7940c"
+    },
+    {
+     "p": "kk_chair.glb",
+     "s": 36252,
+     "h": "5f133281686d398304c0a458c4d407dd483eeea8aba67220b585ceb89366efa2"
+    },
+    {
+     "p": "kk_stool.glb",
+     "s": 28528,
+     "h": "f9170499ea599e6283d35be600150d2171d9a7af1ae0e8a1ccbe98ef29b71d8e"
+    },
+    {
+     "p": "kk_bed_decorated.glb",
+     "s": 94688,
+     "h": "253e40b87607ac3646c0b3ecf6d252a198e175dd7cd89fd47fec64a7dcb545c4"
+    },
+    {
+     "p": "kk_bed_floor.glb",
+     "s": 25496,
+     "h": "85540803ba0ba9666470d54e3033dcdb36815be12bca77f2166b850a46e3adab"
+    },
+    {
+     "p": "kk_shelf_large.glb",
+     "s": 22012,
+     "h": "886feece503686307dd041c986b1ea6f1fd63792c7e4217eb16f95904e6a9767"
+    },
+    {
+     "p": "kk_shelf_small.glb",
+     "s": 20932,
+     "h": "270615f38648d2ab9d5d67e390a97929a07d6df81b7a7e131c8d73a6d2767078"
+    },
+    {
+     "p": "kk_shelves.glb",
+     "s": 26996,
+     "h": "8df148ae0f4909512295302491f2b40dc3ae84d072f2cacdfd929c7848d7062e"
+    },
+    {
+     "p": "kk_keg.glb",
+     "s": 59912,
+     "h": "cc620e27439ab8dbbf93b1c4bd94d1d634798757c0314b2c9f12bb445afd0f51"
+    },
+    {
+     "p": "kk_keg_decorated.glb",
+     "s": 142052,
+     "h": "02a31f44f66de39375510cd1ef35c5d19cee4cf910d78f38bc5f89093a6a2670"
+    },
+    {
+     "p": "kk_barrel_small.glb",
+     "s": 32060,
+     "h": "f46d0c421e46080aff079286ce9459a22da25e1b4f3489a04243f17617175212"
+    },
+    {
+     "p": "kk_barrel_small_stack.glb",
+     "s": 98092,
+     "h": "c23dc73a11c5a57ed33cb8a9df99f2b2793517341c5d62c6e50b0150652e8e99"
+    },
+    {
+     "p": "kk_candle_lit.glb",
+     "s": 22648,
+     "h": "a884f27540b8b91e3d47914453cbf2c4d48f4ca8504ace9960a8d9b4e79a6c48"
+    },
+    {
+     "p": "kk_candle_triple.glb",
+     "s": 28240,
+     "h": "3536f0a55df50c728ec9c369c4a6a81c913b33a507ac4a192d418d28fd6677c2"
+    },
+    {
+     "p": "kk_plate_food_A.glb",
+     "s": 41236,
+     "h": "4549db448834c615e753f65327d01b8f55b9d20d915e004c8a0da123cb76e86e"
+    },
+    {
+     "p": "kk_plate_food_B.glb",
+     "s": 31980,
+     "h": "b3ca88e56eeab02e969c38a25bb7dedb34989a401afb7aee44a408f37937701c"
+    },
+    {
+     "p": "kk_key.glb",
+     "s": 24432,
+     "h": "e9ea072e6e5f8b1f049677f62144d9ae1dcc1cfd2252aec54b42bec29d518dff"
+    },
+    {
+     "p": "kk_keyring.glb",
+     "s": 49100,
+     "h": "0313e8cf5a13000d15e0d37d8656b501c63ac7d44b0c46ee30c36a6c1bbe0481"
+    },
+    {
+     "p": "kk_coin.glb",
+     "s": 21776,
+     "h": "97d3abdd239d8fa365b14957f7bf45c892aad9d211b3c3b47b4b2311bf947297"
+    },
+    {
+     "p": "kk_coin_stack_small.glb",
+     "s": 38404,
+     "h": "b7395adb0c3f8d392f42f483d667af672232a25de4e0cdb23c58fca8bab1dd8f"
+    },
+    {
+     "p": "kk_coin_stack_medium.glb",
+     "s": 63996,
+     "h": "a6b3f67cf395820c75fafb09337009be7faf1d6a9de93a3f77cfc04c565374b2"
+    },
+    {
+     "p": "kk_trunk_small_A.glb",
+     "s": 30184,
+     "h": "de40320413c5503c8139eedbb0c773d967c0d27aede51848a479cc6001c29140"
+    },
+    {
+     "p": "kk_trunk_medium_A.glb",
+     "s": 26420,
+     "h": "a2da1198744578ade2560ccadd79201fa996a820832c520241747dce9167bbaf"
+    },
+    {
+     "p": "kk_box_small.glb",
+     "s": 28692,
+     "h": "3052015d7cd670c170742317fd9c728e5643221450857abbae9eefe6dbc66092"
+    },
+    {
+     "p": "kk_box_stacked.glb",
+     "s": 146968,
+     "h": "c9035de1145d1cee058941abc4bc9ea7b039c98e94c56712cb5e9626a3d18017"
+    },
+    {
+     "p": "kk_stairs.glb",
+     "s": 43368,
+     "h": "5ba16e5d919aaa8958435c4b73c1f8a94c98febeacf716faa1359f24e6b27d70"
+    },
+    {
+     "p": "kk_stairs_wide.glb",
+     "s": 43372,
+     "h": "f3301f11a6bb6d9e64fbe625fbc2f0b61ba4f7e1de1ceba348d53c93325d4754"
+    },
+    {
+     "p": "kk_floor_tile_small.glb",
+     "s": 20740,
+     "h": "645f02c82d1fa15e3e1daa7892b70c8a9d44f44d0e520d76ae6afd08633c5b34"
+    },
+    {
+     "p": "kk_floor_dirt_large.glb",
+     "s": 24620,
+     "h": "48cc8018237fbdca3f7fccef95c93ef32e877d8fc59f481b9369fed71fec895b"
+    },
+    {
+     "p": "kk_floor_wood_large.glb",
+     "s": 35612,
+     "h": "d22eb1c1fb6ab434e8c9599ecb2cd00c2e34a713783603ba7a3e2cbb1611709d"
+    },
+    {
+     "p": "kk_wall_window_open.glb",
+     "s": 57256,
+     "h": "7cb4804e55bd90a4c61198b6b9c557ccb87c485b13dfad4b184c9b6d8632438f"
+    },
+    {
+     "p": "kk_wall_gated.glb",
+     "s": 46364,
+     "h": "68e766c2b4eb05c4bf2c0fcd908ea5dc5192dda56cfdd5d56b7cbf446063220c"
+    },
+    {
+     "p": "kk_wall_pillar.glb",
+     "s": 55156,
+     "h": "f85030386f9f183bbc03a0817a1967a40758f24828295ed2a1c88d4c004eb5eb"
+    },
+    {
+     "p": "kk_pillar_decorated.glb",
+     "s": 62460,
+     "h": "eecf7d454a1b6767a113e2490cb1536134abea0b57329a50cf2250d3ed8e2f65"
+    },
+    {
+     "p": "kk_torch_mounted.glb",
+     "s": 33220,
+     "h": "a617c159e02932db48ca81ec46f1f100acc8904fb6ece43e919d2f93c13950e9"
+    },
+    {
+     "p": "kk_banner_shield_red.glb",
+     "s": 55104,
+     "h": "d332133c940fa9dc6bea1668f2f8f2c07b5dce5db23b865ade5d035c8dc8e949"
+    },
+    {
+     "p": "kk_rubble_half.glb",
+     "s": 38836,
+     "h": "7514ccbda643c13d5a782579e4f01ee6402eec5519590d3f048d396cdaedec24"
+    },
+    {
+     "p": "kk_barrier.glb",
+     "s": 23292,
+     "h": "2c6a1b89de1c87778c7ae9afc17fa9eabc4aa4148f3b8748f062b5c8ec7f6c00"
+    },
+    {
+     "p": "kk_barrier_column.glb",
+     "s": 24856,
+     "h": "aa65dd217a0a1e4d208800023ca93bd6ee6311db20c368142c34861541e914ba"
+    },
+    {
+     "p": "kk_chest_gold.glb",
+     "s": 140140,
+     "h": "04708d5f88ed59d361c8a6cec1efe8b7028dbc641dfae0a1467f272e14a94b6e"
+    }
+   ],
+   "decor": [
+    {
+     "file": "kk_trunk_medium_A.glb",
+     "count": 40,
+     "scale": 1.3,
+     "r": 0.9
+    },
+    {
+     "file": "kk_box_stacked.glb",
+     "count": 14,
+     "scale": 1.0,
+     "r": 1.2
+    }
+   ],
+   "img": "preview.jpg"
+  },
+  {
+   "id": "sky",
+   "name": "سماوات (نهار/غروب/ليل/غيوم)",
+   "desc": "4 سماوات 2K تغيّر جو المعركة",
+   "icon": "🌅",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/sky/",
+   "size": 2276849,
+   "files": [
+    {
+     "p": "cloudy_day_2k.png",
+     "s": 921360,
+     "h": "77afc0b7a11441b544cb881ee583ef4eec336c635fad79335afcd067df27aa8e"
+    },
+    {
+     "p": "sunset_2k.png",
+     "s": 504919,
+     "h": "d7fba629a81b27a0508375c1344cf26089aa2316ace33507bebafb195d379865"
+    },
+    {
+     "p": "night_2k.png",
+     "s": 525106,
+     "h": "4f65e9a7c135759d8ffb1c495ff509ab1d613f2c3c1d7fe03f03862393aaaed8"
+    },
+    {
+     "p": "clear_day_2k.png",
+     "s": 325464,
+     "h": "95a513b8d6a2f0813d4956b0bdf0099eda2465bc8b64556e7057d8f27e13c609"
+    }
+   ],
+   "img": "preview.jpg"
+  },
+  {
+   "id": "hero_assassin",
+   "name": "بطل: قاتل الريح",
+   "desc": "قاتل — سريع، يتخفّى ويباغت",
+   "icon": "🗡️",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_assassin/",
+   "size": 615,
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 615,
+     "h": "79c9bc9afe19f16f06e4c0aeff9b0bf541ed65ddd9c49592705eca7ad05ec0c8"
+    }
+   ],
+   "kind": "hero"
+  },
+  {
+   "id": "hero_priest",
+   "name": "بطل: كاهن النور",
+   "desc": "داعم — يشفي ويحمي الفريق",
+   "icon": "✨",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_priest/",
+   "size": 582,
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 582,
+     "h": "b7ee04a81544a23b65a97a1c06ed0be610dd3b773631efe01398a3c4744a0e43"
+    }
+   ],
+   "kind": "hero"
+  },
+  {
+   "id": "hero_dragon",
+   "name": "بطل: سليل التنين",
+   "desc": "دبابة — نفس نار وزئير يشلّ الأعداء",
+   "icon": "🐲",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_dragon/",
+   "size": 681,
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 681,
+     "h": "2eeacdd2033db1dcaa62a3ac54540126d9b0b400834d652a72ffa13874ad0ad4"
+    }
+   ],
+   "kind": "hero"
+  },
+  {
+   "id": "hero_berserker",
+   "name": "بطل: غضب الحرب",
+   "desc": "مقاتل — فأس ثقيل وصرخة ترعب الأعداء",
+   "icon": "🪓",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_berserker/",
+   "size": 669,
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 669,
+     "h": "d9f3d7389fffc1810c74760dc50b922bb16e2eeec3b941d22d260049a57039a6"
+    }
+   ],
+   "kind": "hero"
+  },
+  {
+   "id": "hero_frost",
+   "name": "بطل: ملكة الجليد",
+   "desc": "ساحر — تجمّد الأعداء وتحمي نفسها بالصقيع",
+   "icon": "❄️",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_frost/",
+   "size": 651,
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 651,
+     "h": "7f211c5af79a8f09dc7ec804e1fcf8c15b04dff0af63902661dfac117b287b6b"
+    }
+   ],
+   "kind": "hero"
+  },
+  {
+   "id": "hero_necro",
+   "name": "بطل: سيد الظلال",
+   "desc": "ساحر — سحر أسود وانتقال ظلي",
+   "icon": "💀",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_necro/",
+   "size": 684,
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 684,
+     "h": "f6963b8b8d83933633a2f88b28552d859ab7af1eb69dbdfd19f311fe95bf4bd2"
+    }
+   ],
+   "kind": "hero"
+  },
+  {
+   "id": "fx_utility",
+   "name": "مؤثرات المهارات المساندة",
+   "desc": "8 مؤثرات (شفاء، درع، انتقال، سرعة…) شرائط PNG + أيقونات",
+   "icon": "✨",
+   "kind": "fx",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/fx_utility/",
+   "size": 241328,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "healing_aura_spritesheet.png",
+     "s": 31827,
+     "h": "f33d77ff3ef487d77d8f5d1be73a3bce47fca17e5531327913d67ecf69aaa620"
+    },
+    {
+     "p": "light_aura_spritesheet.png",
+     "s": 21905,
+     "h": "802df3f5ce9d54a49468a8683325e992449f0bdfb53b24265d65a067e26d5837"
+    },
+    {
+     "p": "mana_recharge_spritesheet.png",
+     "s": 22532,
+     "h": "67f4204bcb12873f101c1dcca6918e70f72e5c22f82bc714c3ed6a35d1ce9585"
+    },
+    {
+     "p": "nature_regeneration_spritesheet.png",
+     "s": 20825,
+     "h": "b9653ae9b8debc092696b67d67a93123e8a41fc98db20f34ce1b139959dd7ec6"
+    },
+    {
+     "p": "protective_shield_spritesheet.png",
+     "s": 24158,
+     "h": "b5dc40f33cd4b7d698ef0624e8046ae002fc088d6ee44c9e4af6d3ade6c11a4d"
+    },
+    {
+     "p": "speed_boost_spritesheet.png",
+     "s": 23009,
+     "h": "ebbb28a815626ea2179d509ed9375a16c5952bcc8297ff7ba4ad470ef3cf136f"
+    },
+    {
+     "p": "teleport_portal_spritesheet.png",
+     "s": 18316,
+     "h": "9e5561e1dcbfdfd378484ae6eb7148b0e52265f238a26e58ced7696f284a1d06"
+    },
+    {
+     "p": "vision_pulse_spritesheet.png",
+     "s": 33266,
+     "h": "8360f6976f47e6973a9eb1d2f80fc7f9aa6b3c9d13317135fb3d9687e19f2de5"
+    },
+    {
+     "p": "healing_aura_icon.png",
+     "s": 6216,
+     "h": "58d11dc9635f2af9d70359ee714104b041a905498001c339c0ebd5fb9fe6be6f"
+    },
+    {
+     "p": "light_aura_icon.png",
+     "s": 5676,
+     "h": "d939276e2c2652b3c02e3a9a40a82a558b207dc3a6d7c84af167220bad122182"
+    },
+    {
+     "p": "mana_recharge_icon.png",
+     "s": 5843,
+     "h": "2bfc05dc77792dd94ef813cb2badceaddae3028be764066b412c70be8815fa93"
+    },
+    {
+     "p": "nature_regeneration_icon.png",
+     "s": 5909,
+     "h": "0468b13c79bd02b499e2965c73290f07cf14242751eb3d06fd8b1591a8bf4302"
+    },
+    {
+     "p": "protective_shield_icon.png",
+     "s": 5629,
+     "h": "f9a0a20c60984e623776f6fd5dd92217e162249da6706d14f38ee298556be508"
+    },
+    {
+     "p": "speed_boost_icon.png",
+     "s": 4878,
+     "h": "1cdb96b8776992b53ea3fc9b89cbb8cbb0c4f8522705f72645440e5e082fe41f"
+    },
+    {
+     "p": "teleport_portal_icon.png",
+     "s": 6256,
+     "h": "0b0e36264280569219ee1864539d02fda117ab3ab9b2e6cc637e0a6560d57494"
+    },
+    {
+     "p": "vision_pulse_icon.png",
+     "s": 5083,
+     "h": "1d768d8169a2d97758fcfef1cf85f204247a97d4db12b1295e6ef52e3bc0e491"
+    }
+   ]
+  },
+  {
+   "id": "fx_decor",
+   "name": "مؤثرات زخرفية",
+   "desc": "هالات ووهج ورونات وتموّج ماء وشرارات (PNG شفاف)",
+   "icon": "🌀",
+   "kind": "fx",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/fx_decor/",
+   "size": 289474,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "decorative_portal_ring.png",
+     "s": 65394,
+     "h": "2b68c238dcf8fb60d2505c0313c73eb6e5341102bce547e669c15e84f0d60ab1"
+    },
+    {
+     "p": "decorative_rune_circle.png",
+     "s": 32562,
+     "h": "ea317fe1829cff487d08efe9c5db541dfd186bf80e1e3e77ff8971acc03e0033"
+    },
+    {
+     "p": "soft_glow_blue.png",
+     "s": 46345,
+     "h": "b69389e9a0271e709a0e205c8e93c930be5d56a3b8c5529323c0da6103ed856a"
+    },
+    {
+     "p": "soft_glow_gold.png",
+     "s": 45621,
+     "h": "614a604f0dddc1e1ab96591add5a701362275674412f4ffb1cd749d21ba2b3ce"
+    },
+    {
+     "p": "soft_wind_streaks.png",
+     "s": 27129,
+     "h": "fa1bcfe07320af1b9cedf0d222706a4b7b6779f7e44ed65573b2f19ee4c5fabe"
+    },
+    {
+     "p": "sparkle_sprite_sheet_4x4.png",
+     "s": 47742,
+     "h": "ae8e0466b6dd9aea59393a1e198fe45906a0c26d957b648d53123d346b3d720f"
+    },
+    {
+     "p": "water_ripple.png",
+     "s": 24681,
+     "h": "a5b7225df2ad441615fc6c392c5681df652dc80c3a8f0bb355ce77d199c27cf2"
+    }
+   ]
+  },
+  {
+   "id": "audio_ui",
+   "name": "أصوات الواجهة والبيئة والمهارات",
+   "desc": "17 ملف WAV: نقر، جرس، مطر، رياح، شفاء، درع، انتقال…",
+   "icon": "🔊",
+   "kind": "audio",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/audio_ui/",
+   "size": 2063738,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "ambient_birds_loop.wav",
+     "s": 352844,
+     "h": "9736c7ec4166349299c28693d68171247001207d6115a9d1d339c64ac44329a0"
+    },
+    {
+     "p": "ambient_rain_loop.wav",
+     "s": 352844,
+     "h": "088f479f2d8a9d3a2180bc51537924eb6710a65ed99111d0609b4fca78328134"
+    },
+    {
+     "p": "ambient_water_loop.wav",
+     "s": 352844,
+     "h": "911d2aa927a9237f8180c82a228fb9b737eefda65dc25529076d82f03cca91b1"
+    },
+    {
+     "p": "ambient_wind_loop.wav",
+     "s": 352844,
+     "h": "836fb6152a624f6cce30c5dcf01fe0a06d0d4fc6d04a58d99e0e2a4c4965586f"
+    },
+    {
+     "p": "footsteps_soft_walk.wav",
+     "s": 105884,
+     "h": "2ba0d636808ab22acb8657576d23b274338e9ad6a25c6db9497da142ae218e39"
+    },
+    {
+     "p": "portal_transition.wav",
+     "s": 123522,
+     "h": "d4a413f1528486d4e9e5aeb25af8296d6b1fb4d5e250a42f1026e8c67cf89496"
+    },
+    {
+     "p": "ui_click.wav",
+     "s": 4454,
+     "h": "a3a7b0fd2004bcd4999e8dddb3e9bd0250c81dfd73ee35faa5a83a221b1e7b6c"
+    },
+    {
+     "p": "ui_confirmation_chime.wav",
+     "s": 37528,
+     "h": "8a6844a832aeb4ce8ac0cbcd3adb3b025ebb93780fcdae22c7ccdfee3ec7ae99"
+    },
+    {
+     "p": "ui_hover.wav",
+     "s": 7982,
+     "h": "4c820c85e2cfcd093c6635e04f2a438b0e1f14da6f5593c69da0f6f26990ca74"
+    },
+    {
+     "p": "heal_chime.wav",
+     "s": 55168,
+     "h": "7c97690ef95630cec3967369b5a28f1388fec8437a6e7b0ea089d5aea9f82907"
+    },
+    {
+     "p": "light_aura.wav",
+     "s": 44144,
+     "h": "d1de30b863f369420097a6b4e50b4b9613b37340fe811d4e143185c165d244d7"
+    },
+    {
+     "p": "mana_recharge.wav",
+     "s": 55168,
+     "h": "b6f94be98e082235a2cf0bc1a0cbe429538df3f8cbc6d2ee9ef009eccf24b135"
+    },
+    {
+     "p": "portal_hum.wav",
+     "s": 66194,
+     "h": "c11e662d8e59246b65cdc9dfd9eb3cc43a8d0f0c094de5436b9a11b839eb6585"
+    },
+    {
+     "p": "shield_activate.wav",
+     "s": 39734,
+     "h": "b9d2e72725c6579260dc1e35378365b3ac890d84161dc8527190ef5a3943d234"
+    },
+    {
+     "p": "speed_boost.wav",
+     "s": 37528,
+     "h": "4873146debc52b3572c438d16c6764e7984dc81a68de5ecf23e0b5967e022d17"
+    },
+    {
+     "p": "teleport_soft.wav",
+     "s": 44144,
+     "h": "61692a8c94b3891a64d4e95ba5e32616d2f6f06eb73227bcdfdfd76a8647572f"
+    },
+    {
+     "p": "vision_ping.wav",
+     "s": 30912,
+     "h": "ec6a16e7e0a4c93fac6378c25d68c64a3a0575e062169942a02d58b562c79a05"
+    }
+   ]
+  },
+  {
+   "id": "monsters_extra",
+   "name": "وحوش إضافية (متحركة)",
+   "desc": "شجرة حية • وحش المستنقع • سمكة الأعماق • شبح القرون • الجوّال الأعمى • غرغول • شيطان — تظهر كأعداء بعد التنزيل",
+   "icon": "👹",
+   "kind": "monsters",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/monsters_extra/",
+   "size": 23754476,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "treant.glb",
+     "s": 3968924,
+     "h": "f648e6c8eae824867363ffd6fdbd6751ff1bf3d2827f399ad8a06915ce4be4fe"
+    },
+    {
+     "p": "bog_monster.glb",
+     "s": 5037348,
+     "h": "b6cee1e1fce1e37e3b58fabddd427de09a79cc93739452068bc1bdb87bcea644"
+    },
+    {
+     "p": "deep_lurker.glb",
+     "s": 2710864,
+     "h": "c2dfd0f2f0545296e29b66d1b8cdae7b292793785a5a4a828d0c9dea9721383e"
+    },
+    {
+     "p": "antler_wraith.glb",
+     "s": 4140712,
+     "h": "55c280fe1c9f6085ca64c1c0834bb464c87044ba4d9652bd5d3a7c2f77708ff8"
+    },
+    {
+     "p": "blind_stalker.glb",
+     "s": 2350428,
+     "h": "65d38bf162f7222370b35a7ed45d2b195e3faaf392c455f775b8e3d87938642e"
+    },
+    {
+     "p": "gargoyle.glb",
+     "s": 2855112,
+     "h": "36013f7375cbae1fc77163e2e31bc768c22d0e48187d9d501f58c734d1c3e876"
+    },
+    {
+     "p": "horned_demon.glb",
+     "s": 2691088,
+     "h": "1838b48ee68791b6887b1a53d9d9f7c54c632d99912cfb476051fe7a0b90ad94"
+    }
+   ],
+   "models": {
+    "mon_treant": {
+     "file": "treant.glb",
+     "fit": 5
+    },
+    "mon_bog": {
+     "file": "bog_monster.glb",
+     "fit": 3.5
+    },
+    "mon_lurker": {
+     "file": "deep_lurker.glb",
+     "fit": 3.1
+    },
+    "mon_wraith": {
+     "file": "antler_wraith.glb",
+     "fit": 3.7
+    },
+    "mon_stalker": {
+     "file": "blind_stalker.glb",
+     "fit": 2.7
+    },
+    "mon_gargoyle": {
+     "file": "gargoyle.glb",
+     "fit": 2.9
+    },
+    "mon_demon": {
+     "file": "horned_demon.glb",
+     "fit": 3.6
+    }
+   }
+  },
+  {
+   "id": "landmarks_pro",
+   "name": "معالم القصور والأبراج",
+   "desc": "قلعة حجرية • قصر باروكي • قصر جورجي • برج سحرة — تظهر كمعالم كبيرة على الخريطة",
+   "icon": "🏰",
+   "kind": "env",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/landmarks_pro/",
+   "size": 12156880,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "medieval_stone_castle.glb",
+     "s": 3969820,
+     "h": "f4b57da2f2c754af6df96b332f07f56d3eb49d3048175b6dba62043584a3e93b"
+    },
+    {
+     "p": "baroque_palace.glb",
+     "s": 3717768,
+     "h": "53636b92724071aae2aa6576f11c0c815fd6d806b57b942feab67400bdacf901"
+    },
+    {
+     "p": "georgian_manor.glb",
+     "s": 1378276,
+     "h": "046c577cd4c4ddd32915a413fc0e1e23792d7fc73a4f474f6a8f48f5948f2b60"
+    },
+    {
+     "p": "fantasy_wizard_tower.glb",
+     "s": 3091016,
+     "h": "ee7fc3e207e438e9144d118982a5f7e30d5953a89f84e5944245353167bd1ec9"
+    }
+   ]
+  },
+  {
+   "id": "chars_static",
+   "name": "شخصيات وأعداء ثابتة (للتطوير)",
+   "desc": "سايكلوبس • ترول • غوبلن • مومياء • باليدين • بربري • قزم • فرعون • إيودورا — مجسمات ثابتة (بدون هيكل عظمي)",
+   "icon": "🗿",
+   "kind": "chars_static",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/chars_static/",
+   "size": 21851928,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "cyclops_giant.glb",
+     "s": 1788132,
+     "h": "a81842744293cf9be98e711a003901b01429dd8ea13c729844f230223f1731c0"
+    },
+    {
+     "p": "cave_troll.glb",
+     "s": 2090676,
+     "h": "3d9c0763ec317148788d766013548c0fe160fb9db8f37d4f4348a6019d0fede2"
+    },
+    {
+     "p": "fantasy_goblin.glb",
+     "s": 1599060,
+     "h": "46a05bdbcad1d78f921a58859af98761e57b030a16f4c3d298c7b11560ce6d8a"
+    },
+    {
+     "p": "bandaged_mummy.glb",
+     "s": 2706792,
+     "h": "ff51a4e124970de55c6f088ba9b42605b8fd1058075bb9fc51aef0f5d6298e3a"
+    },
+    {
+     "p": "fantasy_paladin_character.glb",
+     "s": 2279016,
+     "h": "9226e50a8100e1fd9db3a0802254613054363aa6b06e6a51a4c647ab75aca35b"
+    },
+    {
+     "p": "barbarian_warrior_character.glb",
+     "s": 2378000,
+     "h": "89a7a20e87074be28df56cd319b7f02190839ee94340ac920730f87e36c67e21"
+    },
+    {
+     "p": "dwarf_warrior_character.glb",
+     "s": 2868720,
+     "h": "d1a90277b4e86d3e1999e206502aa6e75cfea8e74e3342ffdb8db835a09e961b"
+    },
+    {
+     "p": "egyptian_pharaoh_character.glb",
+     "s": 2017888,
+     "h": "5a379a99b3d116a2cac1dca6fd13ec278dfac232caa3df09e3b72ac0ec97f174"
+    },
+    {
+     "p": "stone_golem.glb",
+     "s": 2456944,
+     "h": "68507fc6b5dae3926a53ed9e6613bc9704aeabdc7bc60a14a63b4a3bf061fd48"
+    },
+    {
+     "p": "eudora.glb",
+     "s": 1666700,
+     "h": "5dad0f7aa9d9a69d07c54ba9c66a90cc9c90afb6d5128da0fe7559f309c1b483"
+    }
+   ]
+  },
+  {
+   "id": "moba_arena",
+   "name": "ساحة MOBA بثلاثة ممرات",
+   "desc": "خريطة كاملة + أبراج + محفّزات + أشجار وصخور وأدغال — لإضافة وضع MOBA لاحقاً",
+   "icon": "🗺️",
+   "kind": "env",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/moba_arena/",
+   "size": 593163,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "rock.glb",
+     "s": 2628,
+     "h": "5144e96b695f2ce5ce450be91b746deb7a9800433ea110953a9d1f8b3cde9e33"
+    },
+    {
+     "p": "bush.glb",
+     "s": 14520,
+     "h": "c93bb7e7a9ab3e7f86fae50aff52263692972fbd4315f618c61d0b1c644ff8cd"
+    },
+    {
+     "p": "tree.glb",
+     "s": 3540,
+     "h": "31f9743893d4d0a4b693e123a413fad2b6e076a6e962ad7689cb9e227e886b8b"
+    },
+    {
+     "p": "MOBA_Three_Lane_Map_Complete.glb",
+     "s": 421808,
+     "h": "e9af3fb86e5816a3a89b4122d6446bf28ad707c1d47bbce4b8450e33f08a37c3"
+    },
+    {
+     "p": "inhibitor_blue.glb",
+     "s": 16232,
+     "h": "8a87c5b148e4c1b10317287e9fa6b691b3f734aca2265fba4aa0f31531da0bf6"
+    },
+    {
+     "p": "core_blue.glb",
+     "s": 38524,
+     "h": "2d7c9bccf0e2a172ea2d8f9c3b088b25c7cd6da049bf3ec07d5529f5f78f550a"
+    },
+    {
+     "p": "inhibitor_red.glb",
+     "s": 16232,
+     "h": "d43b398f723024670fa7545df89ba4efbc9c3188b697a69f888d7fd25d76c79b"
+    },
+    {
+     "p": "core_red.glb",
+     "s": 38524,
+     "h": "8a78564f5c6ac597c3854fb13aa0f277c44b44945bdd84c12a2843068a9290b3"
+    },
+    {
+     "p": "tower_blue.glb",
+     "s": 19572,
+     "h": "3f6e5cf98b5fecd1f7b9728734b302758fbdcafd18c4de393e9978b00edbc8a5"
+    },
+    {
+     "p": "tower_red.glb",
+     "s": 19568,
+     "h": "c9668cc982322db268c3df628ade47b93569489050f8a7dc0e190e93be97d2cf"
+    },
+    {
+     "p": "map_manifest.json",
+     "s": 2015,
+     "h": "086595583d757396f2dcc4752facab404a5fd75a9d49e521866f981e1793217f"
+    }
+   ]
+  },
+  {
+   "id": "skills_elemental",
+   "name": "مهارات: سحر العناصر",
+   "desc": "16 أيقونة مهارة + 16 صوتاً + مكتبة JSON — مستوحاة من MOBA (أصلية)",
+   "icon": "✨",
+   "kind": "skills",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/skills_elemental/",
+   "size": 4543427,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "skill_library.json",
+     "s": 21353,
+     "h": "82a0d830e8ea9d81f9c487b65638296d5096509e6b3df722bf16b082db3364b1"
+    },
+    {
+     "p": "skills/storm_caller_02/frame_08.png",
+     "s": 13750,
+     "h": "2dfc15c9c4ad7b0ec8535d49d6cb7937fbe936421435651d04e728a89de09137"
+    },
+    {
+     "p": "skills/storm_caller_02/frame_01.png",
+     "s": 16895,
+     "h": "e5c5b1220993a94976ec0f87c706320d58daa3c79726b5ef175159e739038c60"
+    },
+    {
+     "p": "skills/storm_caller_02/frame_06.png",
+     "s": 13987,
+     "h": "b5c9726ddddebb0c4e5618538453826da918256baa36f6720c51cc2013f2d1f8"
+    },
+    {
+     "p": "skills/storm_caller_02/skill.json",
+     "s": 1192,
+     "h": "d01475dd1cf843f3d2101ab8e2a5af86328ed44696caeb0f8c7249d94ce7372d"
+    },
+    {
+     "p": "skills/storm_caller_02/frame_07.png",
+     "s": 12475,
+     "h": "8a816ff1a7b195ac97154bb145fa4c7d9a66689ca15d1a7c9c7f2140e21fe16e"
+    },
+    {
+     "p": "skills/storm_caller_02/frame_03.png",
+     "s": 21073,
+     "h": "3a7d1c729b4f40c9cb4a0ce044d12148c1a110eb10bf0a578acdd65c0a953013"
+    },
+    {
+     "p": "skills/storm_caller_02/frame_04.png",
+     "s": 20200,
+     "h": "b166ce44f422f70bf3e28d0f91855bac5141b7d8f0ad2cc8fbdbfa6004898da7"
+    },
+    {
+     "p": "skills/storm_caller_02/frame_05.png",
+     "s": 16856,
+     "h": "c5878a4d38211965b38ade4e362137aad8caf7773ccb977ae99fab7f6b219a0f"
+    },
+    {
+     "p": "skills/storm_caller_02/frame_02.png",
+     "s": 19908,
+     "h": "744d616e6ae6b3a1f6871e6311d92182e66e6e85000c6e88ef62a1ae75cdd9cb"
+    },
+    {
+     "p": "skills/frost_warden_01/frame_08.png",
+     "s": 15270,
+     "h": "9de8186b83d2fff2dd21968276274ab7d918648a5ff693ca71e7410b86a0ea6c"
+    },
+    {
+     "p": "skills/frost_warden_01/frame_01.png",
+     "s": 18456,
+     "h": "22193245c515183ce3caa05aa4723c2981af6878e35bcb6f8a62db2cf58f07f1"
+    },
+    {
+     "p": "skills/frost_warden_01/frame_06.png",
+     "s": 15283,
+     "h": "7ebd09591ca3a3a1a08d8305714ac50330f98af7e9f816983f8b5c893d95d2d8"
+    },
+    {
+     "p": "skills/frost_warden_01/skill.json",
+     "s": 1179,
+     "h": "0ab13a5f836abdb8fbab69ec80b8ddfb07563fe38e9013252ababa2d85e444f3"
+    },
+    {
+     "p": "skills/frost_warden_01/frame_07.png",
+     "s": 14075,
+     "h": "d12323831cd3cd8b3b228c19b57b34f5db9110b96498f2e330b08ae646ca89f7"
+    },
+    {
+     "p": "skills/frost_warden_01/frame_03.png",
+     "s": 22014,
+     "h": "a778b1aae936dcbc90f56a500037046d13fe959bb63f021e2b69784f06103017"
+    },
+    {
+     "p": "skills/frost_warden_01/frame_04.png",
+     "s": 20971,
+     "h": "1135d62716a603233ec885f82a084815cade4bec0272fa681befcac61b365c7d"
+    },
+    {
+     "p": "skills/frost_warden_01/frame_05.png",
+     "s": 18228,
+     "h": "a61a3c81e7319bfb2f733e2782cc62c5c4657886e8cc1e464bcc8a79fd3bc360"
+    },
+    {
+     "p": "skills/frost_warden_01/frame_02.png",
+     "s": 21308,
+     "h": "c103a78b13d95eccf1e507092bdc9182d047366c6576b2be86b521eb32c6cb4d"
+    },
+    {
+     "p": "skills/storm_caller_04/frame_08.png",
+     "s": 16590,
+     "h": "e948fa0e2ea08c53106e184f4a4582220c0f5fb0c155e5e1b14c55cfdea055a0"
+    },
+    {
+     "p": "skills/storm_caller_04/frame_01.png",
+     "s": 20494,
+     "h": "307953b941199c43e83ffcc8256c7531efa520dfac8eb6e67ff91b87a7b43686"
+    },
+    {
+     "p": "skills/storm_caller_04/frame_06.png",
+     "s": 16748,
+     "h": "95a0da84220686c167543a2babfa2495f33d8b8a2769e8b7a6e7dd009188d53f"
+    },
+    {
+     "p": "skills/storm_caller_04/skill.json",
+     "s": 1199,
+     "h": "abcfe8f9c1fea46f056a081e4dc539895bbceeba0d76206f3e32c3cb80d241db"
+    },
+    {
+     "p": "skills/storm_caller_04/frame_07.png",
+     "s": 15346,
+     "h": "e45c0199e32d871c26a701de412c1140dd41f54a46d7f95ecc9355ae9f8fa441"
+    },
+    {
+     "p": "skills/storm_caller_04/frame_03.png",
+     "s": 24398,
+     "h": "f5834380a4f148dfecbfb27bf276f0325fd19d9454d84ebc306946320a049dc9"
+    },
+    {
+     "p": "skills/storm_caller_04/frame_04.png",
+     "s": 22945,
+     "h": "3fdd3fdbd32df57c21b38e477770645232155a3d36bfd0c06646e6b792c6d052"
+    },
+    {
+     "p": "skills/storm_caller_04/frame_05.png",
+     "s": 19611,
+     "h": "5c660aded2e94585877870e0857dacd821969b129cddcc8c0e95f63d183aaebf"
+    },
+    {
+     "p": "skills/storm_caller_04/frame_02.png",
+     "s": 22912,
+     "h": "fc959298f90c27287a4e2bbb8d226dcb4406e1ac1abd67dbd41e8d1beafad91a"
+    },
+    {
+     "p": "skills/frost_warden_04/frame_08.png",
+     "s": 14137,
+     "h": "4efc665587aa8880b86a5f26b4692296958650bc57fef336f8296b6c4371ca66"
+    },
+    {
+     "p": "skills/frost_warden_04/frame_01.png",
+     "s": 16917,
+     "h": "064299bc57c36b5cbc990c1eb9315823d392833fef331b7f49f02d8e1932725d"
+    },
+    {
+     "p": "skills/frost_warden_04/frame_06.png",
+     "s": 13847,
+     "h": "632b354be5896dfe0bd5ca9e8e44f50071418b6871d2888f37b988f79abce267"
+    },
+    {
+     "p": "skills/frost_warden_04/skill.json",
+     "s": 1195,
+     "h": "d41e691b18320f63809effe32c4a35bb7f6208b74fdfcd1e48e8750f32095c07"
+    },
+    {
+     "p": "skills/frost_warden_04/frame_07.png",
+     "s": 12602,
+     "h": "c32391c9bfadb1de37d8924005f0574b04c42bda15f15033bc7b0bdd5027a9e7"
+    },
+    {
+     "p": "skills/frost_warden_04/frame_03.png",
+     "s": 21228,
+     "h": "5b4e6991f6489a3cb3b50d00aafe7a1fa573885fc82c1b9ee363b9622152122c"
+    },
+    {
+     "p": "skills/frost_warden_04/frame_04.png",
+     "s": 20037,
+     "h": "5b8adbf6fd239cabcd93e7b267673c0f5962bcdcd296c2fbc5428b2bd6ee81d6"
+    },
+    {
+     "p": "skills/frost_warden_04/frame_05.png",
+     "s": 16925,
+     "h": "edc456409425582c324360eed7c4a3a867556802c90291f2e0c16c7e9bada650"
+    },
+    {
+     "p": "skills/frost_warden_04/frame_02.png",
+     "s": 19949,
+     "h": "132e65ed0cdc3c735c2c32f6d9c575f71ccb28ba54da75b06fe4d4b30b4bbe3a"
+    },
+    {
+     "p": "skills/frost_warden_02/frame_08.png",
+     "s": 14311,
+     "h": "818b4acb1f001aced0f54577d1de1339de35275308844587a8b230039aeba3cc"
+    },
+    {
+     "p": "skills/frost_warden_02/frame_01.png",
+     "s": 17287,
+     "h": "2520bfba31f2e029815e794f2097d3af894b23715a487f8432231197336c56e6"
+    },
+    {
+     "p": "skills/frost_warden_02/frame_06.png",
+     "s": 14404,
+     "h": "136ae46f440d44d598db7e165afe088d260ce7032429072537aed9c0a5176b8b"
+    },
+    {
+     "p": "skills/frost_warden_02/skill.json",
+     "s": 1171,
+     "h": "c1f8f531ab7fe04f99a03d26fb62c38cf7f067b0f19c4062e5b67c34f86e8411"
+    },
+    {
+     "p": "skills/frost_warden_02/frame_07.png",
+     "s": 12842,
+     "h": "fa6d62453798e14782173e4b5c381bc86ce7e0c9f0e3c45c49b33bc34fe3121f"
+    },
+    {
+     "p": "skills/frost_warden_02/frame_03.png",
+     "s": 21532,
+     "h": "f48cc4266c4308f2e1a08acaf5b1ad7f0578985998fd678f042a70cace38dd71"
+    },
+    {
+     "p": "skills/frost_warden_02/frame_04.png",
+     "s": 20025,
+     "h": "f4c3f4932aaf79a71e77abeaf846dcded69d9dd25823657ff3d977562ea40b75"
+    },
+    {
+     "p": "skills/frost_warden_02/frame_05.png",
+     "s": 17439,
+     "h": "e5cc4022584bce31109ae86002773365d287b94415f301925c095ce61f1ed45f"
+    },
+    {
+     "p": "skills/frost_warden_02/frame_02.png",
+     "s": 20219,
+     "h": "bb457a7fe77a341353bd2973e2fc879641a5ac29f042086c159ca87f6894a37c"
+    },
+    {
+     "p": "skills/arcane_mage_01/frame_08.png",
+     "s": 14229,
+     "h": "3fb889dbc8b8707398d0adff7d787782f3cbf32207eda77ca4f8d52d00a4ece3"
+    },
+    {
+     "p": "skills/arcane_mage_01/frame_01.png",
+     "s": 17667,
+     "h": "e97aafdece93fe9f83a47e7e7a34e330fab69c8fdb814c5cab9b5acfb470922b"
+    },
+    {
+     "p": "skills/arcane_mage_01/frame_06.png",
+     "s": 14194,
+     "h": "3c7663a2dde6c81627c7fd7ecb1eca93c0500a144ade1de6cdfb656e3cf12e69"
+    },
+    {
+     "p": "skills/arcane_mage_01/skill.json",
+     "s": 1181,
+     "h": "6ac9eac008b089dff237e97fedffb20881780c17c815d150994951cf5954950e"
+    },
+    {
+     "p": "skills/arcane_mage_01/frame_07.png",
+     "s": 13111,
+     "h": "f381f19e0d9b57f1260b83a0dc67f874993f76ffb032f7cacdb71639f4897561"
+    },
+    {
+     "p": "skills/arcane_mage_01/frame_03.png",
+     "s": 22214,
+     "h": "7316ad75305e2a423b3086ff4a206d67b5ebf438c73e1aa69f28c5540256f280"
+    },
+    {
+     "p": "skills/arcane_mage_01/frame_04.png",
+     "s": 20868,
+     "h": "676a40633e462d84a19b4d93fead392772f9cf0e951c4185dd29ef1d20e16e2b"
+    },
+    {
+     "p": "skills/arcane_mage_01/frame_05.png",
+     "s": 17611,
+     "h": "1e6a4791807c259034c4b0e9365e3427357cd929902fd25f724ab7c284551e59"
+    },
+    {
+     "p": "skills/arcane_mage_01/frame_02.png",
+     "s": 20235,
+     "h": "f625179eb12cbd470936233badc7cc063a29af60d316f9d545e40ed5cf9bc46d"
+    },
+    {
+     "p": "skills/frost_warden_03/frame_08.png",
+     "s": 16555,
+     "h": "768b782970773afc1082d98e8800b2848126a0a478ea2bb19fd3d1f2028a551d"
+    },
+    {
+     "p": "skills/frost_warden_03/frame_01.png",
+     "s": 20495,
+     "h": "fb0e94ddc230688f92300fd6c83aef54c6d5ebb023ea248d0ca7cd06823802b0"
+    },
+    {
+     "p": "skills/frost_warden_03/frame_06.png",
+     "s": 16530,
+     "h": "8eee0bb5f1776d8df0dbe1b60c571358f422b5ee87f093b83c37ad4aea7cf14d"
+    },
+    {
+     "p": "skills/frost_warden_03/skill.json",
+     "s": 1184,
+     "h": "90a1c413d3fa54bdf97d481c8067f7d30f44ad820136f0272a31e7b28c1afbe4"
+    },
+    {
+     "p": "skills/frost_warden_03/frame_07.png",
+     "s": 15175,
+     "h": "95a0270df4ac5ce18f8ddb7a420a21132c00243c305ce186469c2157f55adc23"
+    },
+    {
+     "p": "skills/frost_warden_03/frame_03.png",
+     "s": 24301,
+     "h": "877cb6126852cd968be853c9a69dec583d5cbd7931cdc3810c3100a92509d167"
+    },
+    {
+     "p": "skills/frost_warden_03/frame_04.png",
+     "s": 23036,
+     "h": "2587744ce21a3f691ae2fc9a38fcfad968a0d712c44fbf5d368969f6a476d5a3"
+    },
+    {
+     "p": "skills/frost_warden_03/frame_05.png",
+     "s": 19611,
+     "h": "e497b4097b6a146ee2ce1255d8c9edca2bfacc1ac4f14594db5be309145584b4"
+    },
+    {
+     "p": "skills/frost_warden_03/frame_02.png",
+     "s": 22884,
+     "h": "d841bd82ee45b0d63ba6932b89c84472f4c4bcb7993142ef0698681f0ca9114c"
+    },
+    {
+     "p": "skills/flame_caster_04/frame_08.png",
+     "s": 15522,
+     "h": "d3b79125b408b1313ca2662b1a001bed134f01cc04f38ec06b748e7512d10a6d"
+    },
+    {
+     "p": "skills/flame_caster_04/frame_01.png",
+     "s": 18539,
+     "h": "897fb601a31679f57caa0667c92aa197ea12ca3be7f77f13f0c93bff5d483dc4"
+    },
+    {
+     "p": "skills/flame_caster_04/frame_06.png",
+     "s": 15650,
+     "h": "d78f6ed7bda1b920e3bffda0438de3b8bfc4100d36b0df92f57b9efac718f1d0"
+    },
+    {
+     "p": "skills/flame_caster_04/skill.json",
+     "s": 1183,
+     "h": "72b9b3cca6e54bdaba20d904b0e0f47dace095c576b06bcbf2fc8eee4acb1bcc"
+    },
+    {
+     "p": "skills/flame_caster_04/frame_07.png",
+     "s": 14429,
+     "h": "904e69a776d8712ecfa2cc5b5550d6d76a19da44fcec159f75a80b4b5fc9211a"
+    },
+    {
+     "p": "skills/flame_caster_04/frame_03.png",
+     "s": 22656,
+     "h": "e1debb6161034b7c0cda17653c7d61364c54c8521aee4ed38c60dc9552e9fb57"
+    },
+    {
+     "p": "skills/flame_caster_04/frame_04.png",
+     "s": 21299,
+     "h": "d7922ca3e71f39a9239ae53ac93ed426079989f33ad8cc357c480fd24923abf9"
+    },
+    {
+     "p": "skills/flame_caster_04/frame_05.png",
+     "s": 18591,
+     "h": "a7094f3dcf9f5798b870428b42c909078d76c91631b885fcacf07f994b3f364a"
+    },
+    {
+     "p": "skills/flame_caster_04/frame_02.png",
+     "s": 21242,
+     "h": "ba25e71bee64283a3e8b42d441569bbeca26704c64c1fb839bea453e7c7b4265"
+    },
+    {
+     "p": "skills/storm_caller_03/frame_08.png",
+     "s": 16616,
+     "h": "69692d62c0f04e756b5da3296b4923eb907489cb11fe92a26fac13b44ebfca39"
+    },
+    {
+     "p": "skills/storm_caller_03/frame_01.png",
+     "s": 20632,
+     "h": "760ca573009547f89177abba9fa8ab1ffaeb3be3cdb4b2066ec4e4074a01e167"
+    },
+    {
+     "p": "skills/storm_caller_03/frame_06.png",
+     "s": 16710,
+     "h": "162e1b428c2b491d33324aa1bef95689e15bd2f3879bd035d6b95b014667fc4c"
+    },
+    {
+     "p": "skills/storm_caller_03/skill.json",
+     "s": 1203,
+     "h": "083149e64feff34ae2ff4496ac9a56bc6db2bf4b76863f99289c59ade7a254d4"
+    },
+    {
+     "p": "skills/storm_caller_03/frame_07.png",
+     "s": 15377,
+     "h": "7c8eaaa2337678f0203367d6c1b5ce8d484d9d94d9866c06d7b1b3b36f64b3c7"
+    },
+    {
+     "p": "skills/storm_caller_03/frame_03.png",
+     "s": 24477,
+     "h": "6e8612f5fb87c65489a3a2aa4ff85f9019c94c9788da22a1beeae6ad5add79cb"
+    },
+    {
+     "p": "skills/storm_caller_03/frame_04.png",
+     "s": 22943,
+     "h": "fff98c4140cb0e8d90dfdeabadb7bc5bc34d43dd5c6bac1077d5c07d065aa581"
+    },
+    {
+     "p": "skills/storm_caller_03/frame_05.png",
+     "s": 19435,
+     "h": "d65491481f8fb5864d0348e1c6fede39e34e67a2cc096d96b364e6744131249f"
+    },
+    {
+     "p": "skills/storm_caller_03/frame_02.png",
+     "s": 22632,
+     "h": "87768200c18c7b1f743717a09840b1a4b0dcac910440cc0b9763dc693fd6a60a"
+    },
+    {
+     "p": "skills/flame_caster_02/frame_08.png",
+     "s": 13232,
+     "h": "07233892ca40ad351c0bbd38eb4d779db3aca95def633acf46db673aa43df333"
+    },
+    {
+     "p": "skills/flame_caster_02/frame_01.png",
+     "s": 15965,
+     "h": "97d8a3b24974a5e938bf310c10aec99029b0d8b354bd74df3ceae72afdc2fcc2"
+    },
+    {
+     "p": "skills/flame_caster_02/frame_06.png",
+     "s": 13359,
+     "h": "06cada69c3e519903d6a5767e5c35f62330c7c859f1eee6d96afa2a269337acf"
+    },
+    {
+     "p": "skills/flame_caster_02/skill.json",
+     "s": 1194,
+     "h": "34d3816850239e53de7854319869bf24613d72f01f723456f8b1a01c569202d6"
+    },
+    {
+     "p": "skills/flame_caster_02/frame_07.png",
+     "s": 12079,
+     "h": "ebae8cad610272714024af1b98e488038bb6540db54711c1efaea126fb9e7ad7"
+    },
+    {
+     "p": "skills/flame_caster_02/frame_03.png",
+     "s": 20373,
+     "h": "f8d4d1ec57d43f95619457fe5774bf59e4aee61583071500249014b758f556a6"
+    },
+    {
+     "p": "skills/flame_caster_02/frame_04.png",
+     "s": 18828,
+     "h": "e19e8cc3ad5869c9bc099606914202aca9f4e8211f126eab3a1a2f237e93834d"
+    },
+    {
+     "p": "skills/flame_caster_02/frame_05.png",
+     "s": 15679,
+     "h": "78104555cc2c4cde6f593b3b3e3828ba3a76ad3ca7c1fc7623744e5eec6f105a"
+    },
+    {
+     "p": "skills/flame_caster_02/frame_02.png",
+     "s": 19036,
+     "h": "879df162daefcaf729b573f982336c85c4a86f86029ebc9e50109017743450fd"
+    },
+    {
+     "p": "skills/flame_caster_01/frame_08.png",
+     "s": 14874,
+     "h": "7f5ac7939da5cbcd17bee8391f4a3884b38573e9b1d17d36e2a4997fe5711209"
+    },
+    {
+     "p": "skills/flame_caster_01/frame_01.png",
+     "s": 17768,
+     "h": "71edaaa2e2e02f2e647fe731f893bf8e716b265e5a6a24af111d1d78ab525fca"
+    },
+    {
+     "p": "skills/flame_caster_01/frame_06.png",
+     "s": 14527,
+     "h": "77726e0fab14339aee521c195deccf4afe1c67d3904c4962ff30ff0370133faa"
+    },
+    {
+     "p": "skills/flame_caster_01/skill.json",
+     "s": 1188,
+     "h": "b69a60456bce768248e4fd1d5bd279193a9311bec8037796325b6590cce45305"
+    },
+    {
+     "p": "skills/flame_caster_01/frame_07.png",
+     "s": 13372,
+     "h": "72afc1e001cbc598fbdc627af39fa29b75290b5ea866acd7ba7fc52a21ba261c"
+    },
+    {
+     "p": "skills/flame_caster_01/frame_03.png",
+     "s": 21620,
+     "h": "9049763bf1a176696baf8f0d53c55c9efdce1df77de9f8707e09aeca6ee50d17"
+    },
+    {
+     "p": "skills/flame_caster_01/frame_04.png",
+     "s": 20533,
+     "h": "ab80369f20fd16859e16c0f8b2b816adb7a26be7a643e366d16648dc35cc09cd"
+    },
+    {
+     "p": "skills/flame_caster_01/frame_05.png",
+     "s": 17251,
+     "h": "dd6c69316feb2be9cc7227df29f456e8559e7d0567d678445dc5c254ca5fc38e"
+    },
+    {
+     "p": "skills/flame_caster_01/frame_02.png",
+     "s": 20513,
+     "h": "de3a008b06cf123bc3ccdfdaa41ffe518d99717a9735dc3e1a8ec12bc26f6e2a"
+    },
+    {
+     "p": "skills/arcane_mage_04/frame_08.png",
+     "s": 14441,
+     "h": "a301b6929d952aa643be0431850cf56627b5ae7a0d16c87616f98b09a422f4d1"
+    },
+    {
+     "p": "skills/arcane_mage_04/frame_01.png",
+     "s": 17313,
+     "h": "8d45c545d4d839b2eb2b459fd2c51f2c32a26388522cc9a10117631bd7368148"
+    },
+    {
+     "p": "skills/arcane_mage_04/frame_06.png",
+     "s": 14332,
+     "h": "aa7196e5e4f09db895d2969765dd0ea4967a9cd44d34359da80a98864195bf5c"
+    },
+    {
+     "p": "skills/arcane_mage_04/skill.json",
+     "s": 1171,
+     "h": "e24be225e6ccbb2cdcd61cb99977fd72e20d9d76cb333a08c590ab1fa3e78a21"
+    },
+    {
+     "p": "skills/arcane_mage_04/frame_07.png",
+     "s": 13462,
+     "h": "e1898edf20605e8a8b91a86cef9d7d2ea3e6c1c093d833cc805e35e7ed7a7842"
+    },
+    {
+     "p": "skills/arcane_mage_04/frame_03.png",
+     "s": 21361,
+     "h": "8c48ad383dc18d0e166c0f77c87655db3f9733df7b4faba220839a00be3bc2d6"
+    },
+    {
+     "p": "skills/arcane_mage_04/frame_04.png",
+     "s": 19934,
+     "h": "6800e181f5ad4a2eb7b92053a098827d49a6b8a3f3b41547fbc7fe74e7668edc"
+    },
+    {
+     "p": "skills/arcane_mage_04/frame_05.png",
+     "s": 17278,
+     "h": "1db04f184cc649537ec8c0dda2edc97b5530effa35bbb50d1d503f9eab204b3a"
+    },
+    {
+     "p": "skills/arcane_mage_04/frame_02.png",
+     "s": 20163,
+     "h": "a0c0458bb78b7e54129ce8585bdc6768a18c655f53b97442f5175ec10ad864f5"
+    },
+    {
+     "p": "skills/arcane_mage_02/frame_08.png",
+     "s": 16186,
+     "h": "a4af76d656aef960b8c8e20a81f8c258ecc012dafc1af48ca0c61b1cc5dfd14c"
+    },
+    {
+     "p": "skills/arcane_mage_02/frame_01.png",
+     "s": 19928,
+     "h": "45f99c0adb32424c92a3465edcdd6a5825792074377a282ec790bd4616520b22"
+    },
+    {
+     "p": "skills/arcane_mage_02/frame_06.png",
+     "s": 15972,
+     "h": "603de3a58534e0cf134d58607ada5e99859370c3c95f0612b43755c61148de09"
+    },
+    {
+     "p": "skills/arcane_mage_02/skill.json",
+     "s": 1175,
+     "h": "aecb636bd24090555e5a7ee504d205dc1fbc325d5d9d49e1642f5ba9e13ec6e1"
+    },
+    {
+     "p": "skills/arcane_mage_02/frame_07.png",
+     "s": 14672,
+     "h": "0b4619a5a246b990882b657554eacfd947335f1bb5adf65b0793f513e6b50d8c"
+    },
+    {
+     "p": "skills/arcane_mage_02/frame_03.png",
+     "s": 23608,
+     "h": "5a867c67a2564449c683965b0169f5ee30b56b6263398586cc6183ffe642e4d3"
+    },
+    {
+     "p": "skills/arcane_mage_02/frame_04.png",
+     "s": 22151,
+     "h": "301336a6d09be3892e1f2936bc175730c7f3857fbbffafe9350d4e5f0684745c"
+    },
+    {
+     "p": "skills/arcane_mage_02/frame_05.png",
+     "s": 18853,
+     "h": "601adfb0d6249c5eb47f722bf4994d0e59631ef785d633d6651ff559336ef907"
+    },
+    {
+     "p": "skills/arcane_mage_02/frame_02.png",
+     "s": 22233,
+     "h": "15a3f3a038647ad1a8ed6e6c615d2e0d5789157b5bb759f01f5120afc474ce74"
+    },
+    {
+     "p": "skills/flame_caster_03/frame_08.png",
+     "s": 14705,
+     "h": "9595988dad83e14d09dcf6f94657151882973e7e8f48404872faf4f512f6f08d"
+    },
+    {
+     "p": "skills/flame_caster_03/frame_01.png",
+     "s": 17557,
+     "h": "4cc660bf7f09cc01d4b167de8e030ecbead57d292a79fb00419081b06261188a"
+    },
+    {
+     "p": "skills/flame_caster_03/frame_06.png",
+     "s": 14632,
+     "h": "41ac293d5886b049b9d88403578b193d78573ea2dc0bceb46afad9caad4fb471"
+    },
+    {
+     "p": "skills/flame_caster_03/skill.json",
+     "s": 1206,
+     "h": "a3e308e4513aa37d5f6f336e7729d404528b9d5e5dc55dc2264fdf9d01e90204"
+    },
+    {
+     "p": "skills/flame_caster_03/frame_07.png",
+     "s": 13473,
+     "h": "e56e8ccb610225c2d3cc4fcb2d90d10944ebc80e00ac2f5da8f6cd0b3770801a"
+    },
+    {
+     "p": "skills/flame_caster_03/frame_03.png",
+     "s": 21765,
+     "h": "c119a112dbdc571112ca1563ccb28a317b5ad3f02ca4ad13fba1e83fc55baabc"
+    },
+    {
+     "p": "skills/flame_caster_03/frame_04.png",
+     "s": 20662,
+     "h": "90bdaf9f36e80122069e8df925dc4030e91ffc88c6ca15405ddc72bb0eaf0612"
+    },
+    {
+     "p": "skills/flame_caster_03/frame_05.png",
+     "s": 17200,
+     "h": "8e3eedce0a1bfd33c80db8c43ad6cb55d9519992232cde200e39dea8aaf4e89e"
+    },
+    {
+     "p": "skills/flame_caster_03/frame_02.png",
+     "s": 20646,
+     "h": "84482c87e70e9d444bcb6592b363e7e149b82537c171c31ebba6125691956880"
+    },
+    {
+     "p": "skills/arcane_mage_03/frame_08.png",
+     "s": 14369,
+     "h": "ac2c49348ef1099df847059667f8f92161a49a8b9850adafdca963510bc68b26"
+    },
+    {
+     "p": "skills/arcane_mage_03/frame_01.png",
+     "s": 17340,
+     "h": "c219ab09b515696d6f44666f5de95f4774cef74954c92a5f2ee5cca1a4e00e9b"
+    },
+    {
+     "p": "skills/arcane_mage_03/frame_06.png",
+     "s": 14541,
+     "h": "d36ea0b4d807882954c4e9c2c3bec25fc7f7c34171421b82208432a829e21231"
+    },
+    {
+     "p": "skills/arcane_mage_03/skill.json",
+     "s": 1174,
+     "h": "19586cb6998cf9b04abf07d19a9882997766cc1c916c1a3cef8ee176cb8922d4"
+    },
+    {
+     "p": "skills/arcane_mage_03/frame_07.png",
+     "s": 13185,
+     "h": "4c798341d96b302df40fcfc5b37f02b58b52ea296b7a59b46e72f6698fd298be"
+    },
+    {
+     "p": "skills/arcane_mage_03/frame_03.png",
+     "s": 22197,
+     "h": "5a980daac8794e6f7763492dd65f3d2a579e443b0202f8ee50d28c66cb4b0702"
+    },
+    {
+     "p": "skills/arcane_mage_03/frame_04.png",
+     "s": 20338,
+     "h": "d513a3eef6f2638a2482e2cd807355cfc589ed36f743714796f4764b21c23c32"
+    },
+    {
+     "p": "skills/arcane_mage_03/frame_05.png",
+     "s": 17459,
+     "h": "375281f59757b550439d005d5f826d96fdcc82c67a80b610dd45d0fd1f3444aa"
+    },
+    {
+     "p": "skills/arcane_mage_03/frame_02.png",
+     "s": 20016,
+     "h": "e601e7f53ba91dfc2312e6a0b924f2e0d015f77837187a66031e79fec9a46d43"
+    },
+    {
+     "p": "skills/storm_caller_01/frame_08.png",
+     "s": 16494,
+     "h": "9ac33d03c7524bfdc9c25125375929c9a1989664496fc9bfd2ffa596a60a1c53"
+    },
+    {
+     "p": "skills/storm_caller_01/frame_01.png",
+     "s": 20630,
+     "h": "55bf7247a0746abffa5844f940798736c23fdb58a486d4170d52b5fac748bb7e"
+    },
+    {
+     "p": "skills/storm_caller_01/frame_06.png",
+     "s": 16715,
+     "h": "d6c5b1471b03a2d451b768153520c2f48029dd4bf58c033d750305434d0ebbbc"
+    },
+    {
+     "p": "skills/storm_caller_01/skill.json",
+     "s": 1201,
+     "h": "a20750d02c5113787aa4969971f43db9f14f96a6fe23c7a11b06d42c17712839"
+    },
+    {
+     "p": "skills/storm_caller_01/frame_07.png",
+     "s": 15201,
+     "h": "5689da20cd54990891fa41f1795b035f47388bc1ed299cf7f2045608a610befd"
+    },
+    {
+     "p": "skills/storm_caller_01/frame_03.png",
+     "s": 24035,
+     "h": "2dc0dd3b4fb2acd036719f9c905b0dfbbd6c9537d65c52b52573ca065f60f376"
+    },
+    {
+     "p": "skills/storm_caller_01/frame_04.png",
+     "s": 22830,
+     "h": "0b0a0314db74f07c46145dfa0a35965c026674d706697ee203eb89a022284109"
+    },
+    {
+     "p": "skills/storm_caller_01/frame_05.png",
+     "s": 19573,
+     "h": "91820ec28eb8f30b183839d93e101b4c96d445e443cf52e3003fba72f18b6e1b"
+    },
+    {
+     "p": "skills/storm_caller_01/frame_02.png",
+     "s": 23199,
+     "h": "00f695af2c04618a879acaa1fabe48d603646e4612069682ce15ee1aadf4cc1d"
+    },
+    {
+     "p": "audio/flame_caster_01.wav",
+     "s": 15038,
+     "h": "96d3b465b8ef7e9da5497c9cc95a502a19d977f5d44cbf92c46d9dd117c5439b"
+    },
+    {
+     "p": "audio/flame_caster_02.wav",
+     "s": 15038,
+     "h": "d750d9db0b8ae10c38b2ace1e085474f921d14623ca02dfdbec82e3254b290bb"
+    },
+    {
+     "p": "audio/arcane_mage_01.wav",
+     "s": 15038,
+     "h": "e8ce112e9d4e63c4f641b84fed3cf45e4ef8fb8661dedec73c696d7237d573f2"
+    },
+    {
+     "p": "audio/flame_caster_03.wav",
+     "s": 15038,
+     "h": "3c90e20eac6fe7d1f2190b13bd4e743ec42e501139cd1f4f74b41c3e8dd4a2bb"
+    },
+    {
+     "p": "audio/frost_warden_04.wav",
+     "s": 15038,
+     "h": "fbfec74788a1d6caed1eb82b93b533613998176e8ae9ff7d27a58416680a0fdd"
+    },
+    {
+     "p": "audio/frost_warden_02.wav",
+     "s": 15038,
+     "h": "00b165fe48a9f400b10ec439c0eb01f55db73b527714bcf48f7e28f23f3eab98"
+    },
+    {
+     "p": "audio/storm_caller_02.wav",
+     "s": 15038,
+     "h": "2a29b664f681400957e63ee86d6407a2cf5f0ee29869b33745ac97c48e8c7989"
+    },
+    {
+     "p": "audio/frost_warden_03.wav",
+     "s": 15038,
+     "h": "9fb8ab723023eaa3b9de4f00a1d4d6bccaa912cff43693c20205d6ca1ab418e4"
+    },
+    {
+     "p": "audio/arcane_mage_03.wav",
+     "s": 15038,
+     "h": "e2400f89d4a0cd66f133b8fc78c207768abb1169a63162a791f2baa5d2d48e01"
+    },
+    {
+     "p": "audio/arcane_mage_04.wav",
+     "s": 15038,
+     "h": "a2936678aa6b0c1433ab6192ca5a0d0eeaad2dcf6ffa6073a9866eb99d962921"
+    },
+    {
+     "p": "audio/storm_caller_03.wav",
+     "s": 15038,
+     "h": "f50d85cf8068e6eedfcc9e59ac3b7eb0fa7df1621968294199987e034a063210"
+    },
+    {
+     "p": "audio/frost_warden_01.wav",
+     "s": 15038,
+     "h": "1dcb7b1fdf974747b766b0d8dcabca6a6c75d72bfb8852abfd81d3deac103359"
+    },
+    {
+     "p": "audio/storm_caller_04.wav",
+     "s": 15038,
+     "h": "54cda3ddac2d22ab1324e3b82d10ed383ffe87ff7b403baea386a0ad65d4bc30"
+    },
+    {
+     "p": "audio/arcane_mage_02.wav",
+     "s": 15038,
+     "h": "4f22e0e23ec4b3f60c8050b5f1753ea7cc4df790efb1b50a034d1553a90f3e6f"
+    },
+    {
+     "p": "audio/storm_caller_01.wav",
+     "s": 15038,
+     "h": "43673512f9a8fafc57caf7102e12939d24a3dd3ee7545162a512044457550486"
+    },
+    {
+     "p": "audio/flame_caster_04.wav",
+     "s": 15038,
+     "h": "66c639d7237d6b2c45b8e7ccfba2e67f09f9822579bd7143c93a264220be5d6d"
+    },
+    {
+     "p": "icons/flame_caster_04_icon.png",
+     "s": 8548,
+     "h": "f2ff1d78688ed1a8f8955b7ffecea7a88ed39926abf93a88ad7286f2887d12dc"
+    },
+    {
+     "p": "icons/frost_warden_04_icon.png",
+     "s": 9245,
+     "h": "fcc2a9a43d4a8c321e8cb63b0933d8fefa40cd868ccd80ce10823db232116bbe"
+    },
+    {
+     "p": "icons/flame_caster_02_icon.png",
+     "s": 9032,
+     "h": "19ad864d797882a502f714ddb3beaf23212571e0a08c4674c079e0ed43f1c989"
+    },
+    {
+     "p": "icons/arcane_mage_01_icon.png",
+     "s": 6311,
+     "h": "cde423cfea345b8438e1db1809fbc6b7a4dfc3fa7d805e5d6a6016daf16c02b9"
+    },
+    {
+     "p": "icons/storm_caller_02_icon.png",
+     "s": 9381,
+     "h": "4cab8b9024893ef33d6271127d143719801e91f7250c74e34715fbedd6a069fa"
+    },
+    {
+     "p": "icons/flame_caster_03_icon.png",
+     "s": 8718,
+     "h": "800bfcd985fe9253e6afc43e496fb1e1742006d3d9eed813bf9f913cbb4abf3f"
+    },
+    {
+     "p": "icons/storm_caller_04_icon.png",
+     "s": 7127,
+     "h": "df95b3fafd9c17c903cd24bb01ecb490c6e5fbef8a645ec18d80009e6c54bb54"
+    },
+    {
+     "p": "icons/storm_caller_03_icon.png",
+     "s": 6930,
+     "h": "2e11a97f8b9d56e300ed9958d74b532eb3d099384221da8d0a9bb0e26f26177b"
+    },
+    {
+     "p": "icons/arcane_mage_03_icon.png",
+     "s": 6220,
+     "h": "858e849ccb851d10277bbe47fbdfbdb1d2484fb31ed353d905737beab3c83bcc"
+    },
+    {
+     "p": "icons/storm_caller_01_icon.png",
+     "s": 7042,
+     "h": "9062e714026de29e35fb8d1602062a65ff61e6994184b623c8b9c9819ebb84e1"
+    },
+    {
+     "p": "icons/frost_warden_02_icon.png",
+     "s": 10757,
+     "h": "f042113d08f6eff13cfe93ebf505b2dc078df6c5442a81ebd3738213b6184b34"
+    },
+    {
+     "p": "icons/frost_warden_01_icon.png",
+     "s": 8259,
+     "h": "f17cc4cdfeda15a73afbfa460778fdcd18bc888c53e1eae105a182d119b11dd9"
+    },
+    {
+     "p": "icons/frost_warden_03_icon.png",
+     "s": 6908,
+     "h": "457edafb3d72d2851265f321641f2ee89785f6a05574cd12a0d5622a60e3580a"
+    },
+    {
+     "p": "icons/arcane_mage_04_icon.png",
+     "s": 7019,
+     "h": "b838e26bc4a28339de04b25216f86e59a565f76bedd62fe045b4266fb6dcdc3c"
+    },
+    {
+     "p": "icons/arcane_mage_02_icon.png",
+     "s": 6923,
+     "h": "ddb976a28735dcf272a5c8f5f4b28d4cf9c818462b798acab4da90e4ef08a371"
+    },
+    {
+     "p": "icons/flame_caster_01_icon.png",
+     "s": 6104,
+     "h": "d6be4e0d8ed479835c2ad269ebcac60e676b7d0bb955a22656f2068918e21653"
+    },
+    {
+     "p": "spritesheets/frost_warden_03_sheet.png",
+     "s": 130913,
+     "h": "12bd7a9f31d78f967a07d710f97964bb981a1a434d5281c9db6a7e77464a5b7e"
+    },
+    {
+     "p": "spritesheets/storm_caller_01_sheet.png",
+     "s": 130363,
+     "h": "bd16355e31c1c240302bf220ba907fb638f805141bb190ccd6ecdb40e3b2f59c"
+    },
+    {
+     "p": "spritesheets/flame_caster_03_sheet.png",
+     "s": 104090,
+     "h": "01726e9caad70a48ad28790f6cb8e947631240ccc5178296d735c8533315b87e"
+    },
+    {
+     "p": "spritesheets/arcane_mage_02_sheet.png",
+     "s": 126981,
+     "h": "2769f317d56f1e2de52ead3f44efa2ccd5d9cfb5d84f6839e31cfbdbd23cb9d5"
+    },
+    {
+     "p": "spritesheets/arcane_mage_04_sheet.png",
+     "s": 114154,
+     "h": "938ad9681813957d4d30c4d6163252ad2de19f7b79bdf299e03fd6000e4f82b4"
+    },
+    {
+     "p": "spritesheets/storm_caller_03_sheet.png",
+     "s": 130284,
+     "h": "e939f882363f871f5efe797a20e3b92443b248e43a42b1ecfaf073018c46b528"
+    },
+    {
+     "p": "spritesheets/flame_caster_04_sheet.png",
+     "s": 121795,
+     "h": "9822714fa24b169f4d521b9f63c2e322287210246847984b5e9315428430eec6"
+    },
+    {
+     "p": "spritesheets/arcane_mage_01_sheet.png",
+     "s": 103138,
+     "h": "a67374b51dae60fe4b570b07f329b16661cbbfa4409d014e49e1318d7d23b539"
+    },
+    {
+     "p": "spritesheets/frost_warden_02_sheet.png",
+     "s": 101875,
+     "h": "1e2e938b2be26469f411985a6b704867a429d7d1908dd78eb92908fcc354df04"
+    },
+    {
+     "p": "spritesheets/frost_warden_04_sheet.png",
+     "s": 98754,
+     "h": "68b1ac48f8b4be7940b4ee2b32f54d14b221412b186de1bdf6f31cfd76675ba3"
+    },
+    {
+     "p": "spritesheets/flame_caster_01_sheet.png",
+     "s": 110602,
+     "h": "0f999025445d6880df06043949c7a167df10c1472aadd86e9cc02451bbec62b5"
+    },
+    {
+     "p": "spritesheets/storm_caller_02_sheet.png",
+     "s": 98930,
+     "h": "1b89e32693a6cfc95f3f9af57e846a9a829e02cfb6261cf74aa2352b312f02be"
+    },
+    {
+     "p": "spritesheets/arcane_mage_03_sheet.png",
+     "s": 102478,
+     "h": "88c5e7c2c5ccee6586c9219b0601f2b639a4b1466fb13759279e36154a1624d3"
+    },
+    {
+     "p": "spritesheets/storm_caller_04_sheet.png",
+     "s": 131094,
+     "h": "6dced3b1d2b587165a8d235081a9134b2b2aa9ebc837ef6eb53ad9b966bd3c30"
+    },
+    {
+     "p": "spritesheets/flame_caster_02_sheet.png",
+     "s": 94547,
+     "h": "94532424a2956305a65c4ad84af8d89812b45ad78fd8b9e60db2baa01f27e3e7"
+    },
+    {
+     "p": "spritesheets/frost_warden_01_sheet.png",
+     "s": 119330,
+     "h": "c102a51a801cd7b738da22dc65afeff91bfe7c24e9a14c410fde47666ae702b8"
+    }
+   ]
+  },
+  {
+   "id": "skills_nature",
+   "name": "مهارات: الطبيعة والطقس",
+   "desc": "16 أيقونة مهارة + 16 صوتاً + مكتبة JSON — مستوحاة من MOBA (أصلية)",
+   "icon": "✨",
+   "kind": "skills",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/skills_nature/",
+   "size": 4520122,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "skill_library.json",
+     "s": 21296,
+     "h": "8ed6be9612a33f3083d67fc8fea62f601e67363db2f86042b0c52699a8f38267"
+    },
+    {
+     "p": "skills/tide_spirit_04/frame_08.png",
+     "s": 13644,
+     "h": "2b69c85ce98fdd893f17b16a555f8f156dfbc323ab766662a94700b2650967c2"
+    },
+    {
+     "p": "skills/tide_spirit_04/frame_01.png",
+     "s": 16787,
+     "h": "b7a7a1d79de0283735427ad485c0178e8b563c68a21917a4a20b2efd30b72cd9"
+    },
+    {
+     "p": "skills/tide_spirit_04/frame_06.png",
+     "s": 13524,
+     "h": "538871d4fcf34bc9ebe5aa8c2cc969c270f791398839ee65298a9d53e1d5f7b1"
+    },
+    {
+     "p": "skills/tide_spirit_04/skill.json",
+     "s": 1161,
+     "h": "03fef6103bab9133e9c5953c4f1ae720919f8420435bad7079f706eb7dbe2114"
+    },
+    {
+     "p": "skills/tide_spirit_04/frame_07.png",
+     "s": 12202,
+     "h": "11c0f9fa5dbe72842467be2616922ec775dad94dc58e2584ea12b6c4f13002c5"
+    },
+    {
+     "p": "skills/tide_spirit_04/frame_03.png",
+     "s": 20602,
+     "h": "a89ce4b5e091d2b636b443d0b2d52b91a8079c31324d257660bff8a000a7b8c5"
+    },
+    {
+     "p": "skills/tide_spirit_04/frame_04.png",
+     "s": 19551,
+     "h": "9422cf390e369abf7745cd1701a2b17692b554acf31ae574d1753a860860752f"
+    },
+    {
+     "p": "skills/tide_spirit_04/frame_05.png",
+     "s": 16449,
+     "h": "01d9d4545f20960dfdcaf3a14e81316cbe70d0e9666be85733af2c3b8cdf93b1"
+    },
+    {
+     "p": "skills/tide_spirit_04/frame_02.png",
+     "s": 19619,
+     "h": "c428a3e8e76b8f179267d934acaa0c098a38f6b72284c518bc2b8e8ae5dfd597"
+    },
+    {
+     "p": "skills/tide_spirit_02/frame_08.png",
+     "s": 15025,
+     "h": "04420f3fade3dd6040004d911f717a33a557eca6724f666ce62b941b3f05216a"
+    },
+    {
+     "p": "skills/tide_spirit_02/frame_01.png",
+     "s": 18238,
+     "h": "6ad44608d78ba866f60470dc6279730ea93450a3c31fefaa3d01c5658172ff97"
+    },
+    {
+     "p": "skills/tide_spirit_02/frame_06.png",
+     "s": 14607,
+     "h": "03f1595984b07f064450af03e12df5132316ebcd8ff550e6ce216f2d16bce0ce"
+    },
+    {
+     "p": "skills/tide_spirit_02/skill.json",
+     "s": 1176,
+     "h": "4eebfef3801c8c92c3d857725e09da16abe7ffba4026b528b8dc7015e6e38560"
+    },
+    {
+     "p": "skills/tide_spirit_02/frame_07.png",
+     "s": 13837,
+     "h": "3e4619c2afb73777e6e04862a9997b6047802995b55c117aa7284f93c10d8e9b"
+    },
+    {
+     "p": "skills/tide_spirit_02/frame_03.png",
+     "s": 22756,
+     "h": "912735620c0feb5daf57719baee2a8e629a8b7d9e685f332736be720b1d577f7"
+    },
+    {
+     "p": "skills/tide_spirit_02/frame_04.png",
+     "s": 21383,
+     "h": "303e9927186fe447c3cd0281a3f3f1e5f628fdf3ff8ebe60dec49fc84b762464"
+    },
+    {
+     "p": "skills/tide_spirit_02/frame_05.png",
+     "s": 17961,
+     "h": "eb82cea90108c9d4115331c7094027b86eca4fcd21ea6a6d39ea01da41748516"
+    },
+    {
+     "p": "skills/tide_spirit_02/frame_02.png",
+     "s": 21375,
+     "h": "1d1be8b4fb521d815920535a74618eae9ab90896b6868f2dfe510200824628d3"
+    },
+    {
+     "p": "skills/star_summoner_01/frame_08.png",
+     "s": 17021,
+     "h": "93c56173a7ea5607f84832ff53fe1e4ae1edd6bba02577d1a0f6b493e0bbfebe"
+    },
+    {
+     "p": "skills/star_summoner_01/frame_01.png",
+     "s": 20832,
+     "h": "758f97428da09d00f81f9316016b3b75c3929b4ebe5c141ed63fc2abf250d2a2"
+    },
+    {
+     "p": "skills/star_summoner_01/frame_06.png",
+     "s": 17174,
+     "h": "c2c24272cd0a8dd5c04dffae813e69e45716121a0ff37bc82022e47bdb0dc239"
+    },
+    {
+     "p": "skills/star_summoner_01/skill.json",
+     "s": 1205,
+     "h": "287416f7fc44f27a7d9ae5ed925e4d1728f87c96556314feedad8acf5c4d17bf"
+    },
+    {
+     "p": "skills/star_summoner_01/frame_07.png",
+     "s": 15723,
+     "h": "9e1f15af522cf2dbed2027495251627123644989613799a51afea2cad7f5ac1a"
+    },
+    {
+     "p": "skills/star_summoner_01/frame_03.png",
+     "s": 25662,
+     "h": "ff87f1006b2140e75b1cf55f7ac8b30cdb24ae725d591c042bcaf1b6f59fdc83"
+    },
+    {
+     "p": "skills/star_summoner_01/frame_04.png",
+     "s": 24316,
+     "h": "3479b3bdf13862c17314231ed88b7024423367d00fa849df22554802b6ca4fdb"
+    },
+    {
+     "p": "skills/star_summoner_01/frame_05.png",
+     "s": 21173,
+     "h": "14f501ea21f46583dfeb2c7551ab629d111a849f5bea0b999209fb45cf362806"
+    },
+    {
+     "p": "skills/star_summoner_01/frame_02.png",
+     "s": 23779,
+     "h": "382426b469e793a4fe60e29067ef5eab27fb91e1dbbcb80309f0955c937f7b7d"
+    },
+    {
+     "p": "skills/wind_dancer_03/frame_08.png",
+     "s": 14787,
+     "h": "c23908c6aa9b2addfd4876d641c07f50a556317990de72b9793952e0153a45f4"
+    },
+    {
+     "p": "skills/wind_dancer_03/frame_01.png",
+     "s": 18316,
+     "h": "eec244c69f67fe93293d2aed4c35db4bbba9365537c9b58bfe7996240571d557"
+    },
+    {
+     "p": "skills/wind_dancer_03/frame_06.png",
+     "s": 14516,
+     "h": "eca579bb2f19fae44f34add2b33db12de8be7babec2851e9ed470c14466864e3"
+    },
+    {
+     "p": "skills/wind_dancer_03/skill.json",
+     "s": 1166,
+     "h": "5954d908804b6d0888c1b0c573608308b63812d3e8f32b9af47e93c34c1f237a"
+    },
+    {
+     "p": "skills/wind_dancer_03/frame_07.png",
+     "s": 13533,
+     "h": "2f9c175d6c71bdaa2964c3c2d2acbb2d7f7b003858f0a5a1da9998fb0bb305fd"
+    },
+    {
+     "p": "skills/wind_dancer_03/frame_03.png",
+     "s": 22526,
+     "h": "e64fc9b8252f1bbeaeaa2ef9e21e451b0ccedfb639ed40eadcd98bd3512e2632"
+    },
+    {
+     "p": "skills/wind_dancer_03/frame_04.png",
+     "s": 21063,
+     "h": "46fab61465d74172c84ad22bdabb3368026567bf21659dbaa4d91a05fda00522"
+    },
+    {
+     "p": "skills/wind_dancer_03/frame_05.png",
+     "s": 17599,
+     "h": "2b27ac29a40782c5b78052da8dc47cd9b159e389db64059847b625b842d929c4"
+    },
+    {
+     "p": "skills/wind_dancer_03/frame_02.png",
+     "s": 21491,
+     "h": "e465884f1c0ef83399fec2d26560fd3cab95e912b90e08e54c2942a10a41e57c"
+    },
+    {
+     "p": "skills/tide_spirit_01/frame_08.png",
+     "s": 16066,
+     "h": "4352c84c5711c711ead1e85a3f844aca877756072f3b418a9c74c217383b3ace"
+    },
+    {
+     "p": "skills/tide_spirit_01/frame_01.png",
+     "s": 20378,
+     "h": "88477dd317600943e8b2b22e4939036fe3cc5b097efc24b0d7906f9472834ed6"
+    },
+    {
+     "p": "skills/tide_spirit_01/frame_06.png",
+     "s": 16271,
+     "h": "3540860e3711419b367d586698d7fff018b2081741c9352090c734ecc280300e"
+    },
+    {
+     "p": "skills/tide_spirit_01/skill.json",
+     "s": 1154,
+     "h": "e850b6156fefd68e2429a2016648a61111512666e0064f57f9213c12487ceb25"
+    },
+    {
+     "p": "skills/tide_spirit_01/frame_07.png",
+     "s": 15251,
+     "h": "8a4e4ae18f0aa937b19618593daf237569b81f271ecdb323fae43469d3b8eb04"
+    },
+    {
+     "p": "skills/tide_spirit_01/frame_03.png",
+     "s": 24188,
+     "h": "1985dbb2f38f7ad9658bb7d5319c8a11a3f8f54a49cc033bebd93067ba53d623"
+    },
+    {
+     "p": "skills/tide_spirit_01/frame_04.png",
+     "s": 22775,
+     "h": "c84c353def73da5a655b15ffaeb5f40b35682c0f7e11683491f01b70ab79872c"
+    },
+    {
+     "p": "skills/tide_spirit_01/frame_05.png",
+     "s": 19471,
+     "h": "4b90005617ce38377994a23f90ae0c04b9019937c3be31b2d4894a5dfd39a35b"
+    },
+    {
+     "p": "skills/tide_spirit_01/frame_02.png",
+     "s": 22714,
+     "h": "36f83597a5a45d775fb24075b99bcf7d6a3fc38afc0cedcd9dd6729567d01134"
+    },
+    {
+     "p": "skills/nature_keeper_02/frame_08.png",
+     "s": 14377,
+     "h": "e01d4ad021a43f6b2c0c4b3a3133b263bd088a802510e0949368f31729e54199"
+    },
+    {
+     "p": "skills/nature_keeper_02/frame_01.png",
+     "s": 17028,
+     "h": "4e3b3fe927edd54c78411c8cd7bb13f049959415433f37a0a5be9be4c5533210"
+    },
+    {
+     "p": "skills/nature_keeper_02/frame_06.png",
+     "s": 14380,
+     "h": "ba139677dcfa514e989b73b22d6424cb84fbc6f8d5feb0cb6ce25d1915372ea1"
+    },
+    {
+     "p": "skills/nature_keeper_02/skill.json",
+     "s": 1191,
+     "h": "9274dc6cde248d7c59dc82d7e457027912407cf197539a61e533ae59fff61842"
+    },
+    {
+     "p": "skills/nature_keeper_02/frame_07.png",
+     "s": 13318,
+     "h": "c3ed6640255a453973e5033b219b3d8a733045987233fa67d529391cb70abc05"
+    },
+    {
+     "p": "skills/nature_keeper_02/frame_03.png",
+     "s": 20566,
+     "h": "b5e4fc7da41a83ebfb079eba6a3bf37585af912d7bedf1c24942eb81ad518832"
+    },
+    {
+     "p": "skills/nature_keeper_02/frame_04.png",
+     "s": 19110,
+     "h": "31d10ab60ab454b0a0e96830aa0871cd8d66577665cda2b0d562c25e62a42d5a"
+    },
+    {
+     "p": "skills/nature_keeper_02/frame_05.png",
+     "s": 16853,
+     "h": "eaf5a07975b810406347d621a6cda8cb0bf70a1744d8a5003e6b23e9ad9fd078"
+    },
+    {
+     "p": "skills/nature_keeper_02/frame_02.png",
+     "s": 19303,
+     "h": "e9e301b32e0803d6069313c55d9bdc0e724f3d3b5b841324ea0415f0dca95c5b"
+    },
+    {
+     "p": "skills/nature_keeper_04/frame_08.png",
+     "s": 14634,
+     "h": "9d9b8c3a6f606190b226a6da9a54e05c467a9437ed452f04b1ebd016858782a1"
+    },
+    {
+     "p": "skills/nature_keeper_04/frame_01.png",
+     "s": 17900,
+     "h": "fa27edaeda5945af7ce584d6ca6fad7c1bcbb911bc8adb539cbf3732270d97ef"
+    },
+    {
+     "p": "skills/nature_keeper_04/frame_06.png",
+     "s": 14714,
+     "h": "7b67730927e1206bc415cab93af4458277a6a86c7b056096d541da469000c092"
+    },
+    {
+     "p": "skills/nature_keeper_04/skill.json",
+     "s": 1202,
+     "h": "b0b44ab3aa8a636ffe6b70dc4695333a92f35497611e45d94a921c495b2d6271"
+    },
+    {
+     "p": "skills/nature_keeper_04/frame_07.png",
+     "s": 13256,
+     "h": "c3bad86c705bf98f58cda970d6e4f391fd628a73c452e4f21e846523c10951b1"
+    },
+    {
+     "p": "skills/nature_keeper_04/frame_03.png",
+     "s": 22067,
+     "h": "204a44242fc0ad7c8525db5c369c334b515ac3dac6a790f8c9400d84f6372373"
+    },
+    {
+     "p": "skills/nature_keeper_04/frame_04.png",
+     "s": 20635,
+     "h": "11136a0aca1be78471c74f5de9d004a5640711d77bf9fbe38ac02f86ff7dfaaa"
+    },
+    {
+     "p": "skills/nature_keeper_04/frame_05.png",
+     "s": 17638,
+     "h": "046634d114f90a8cc896346893b1a9abe999e459ff634294724bc1c590796127"
+    },
+    {
+     "p": "skills/nature_keeper_04/frame_02.png",
+     "s": 20495,
+     "h": "0316e3fd19db7a2852447c20c8906ed6917371206bfdbacfdce997874e46fc98"
+    },
+    {
+     "p": "skills/nature_keeper_01/frame_08.png",
+     "s": 14571,
+     "h": "095e5876c160f0fc1fa49d715c664128fa1683f790654574f3936b46d2134aab"
+    },
+    {
+     "p": "skills/nature_keeper_01/frame_01.png",
+     "s": 17729,
+     "h": "8b6060f51d7662b1e9db48928a67d32223bb9625cc0672ca0b53f89180ac1abe"
+    },
+    {
+     "p": "skills/nature_keeper_01/frame_06.png",
+     "s": 14335,
+     "h": "1abe140e8f549edc42328a56aca666132d9cf4dab6b4c3968517e465180061fb"
+    },
+    {
+     "p": "skills/nature_keeper_01/skill.json",
+     "s": 1212,
+     "h": "d116a09544a677407cf64693a48b7921ec7dc54b920dbd4544b2bb3b43ed175e"
+    },
+    {
+     "p": "skills/nature_keeper_01/frame_07.png",
+     "s": 13269,
+     "h": "7f4dd8d1d9290f86dac09ac044086a03b61e68bbe98b19146b197187df85b349"
+    },
+    {
+     "p": "skills/nature_keeper_01/frame_03.png",
+     "s": 21002,
+     "h": "91de723ef1febc9ab8e982cb6f8e1389470198853247afa0a2c7ff0925fdc04e"
+    },
+    {
+     "p": "skills/nature_keeper_01/frame_04.png",
+     "s": 19752,
+     "h": "701f30c8f32ae27295672dbdb1fedfbdc698895973db7370fb0179ec9ebb55f0"
+    },
+    {
+     "p": "skills/nature_keeper_01/frame_05.png",
+     "s": 16878,
+     "h": "db6d291dd0a2b82c8bc51593d0cc2bcabeda50664ca9594f33268f6d5837ce73"
+    },
+    {
+     "p": "skills/nature_keeper_01/frame_02.png",
+     "s": 19600,
+     "h": "9a3db16e1e1b54da0d105b51b7d79b9898e747d55bc54cc967b92b83505c8a42"
+    },
+    {
+     "p": "skills/star_summoner_03/frame_08.png",
+     "s": 15142,
+     "h": "f02075a9b17811f68ecf58c29a598d267262e5f9b0eecd3fb7c8061f7ea25f9d"
+    },
+    {
+     "p": "skills/star_summoner_03/frame_01.png",
+     "s": 17874,
+     "h": "7ca753114fcf0d68730bfded24a2ed82d16e6e6db0827f16433c038a96c54672"
+    },
+    {
+     "p": "skills/star_summoner_03/frame_06.png",
+     "s": 14728,
+     "h": "439e276a543fa1d5508a923cebbc14075d1c4b8a03cf082fb101a93bfc1620af"
+    },
+    {
+     "p": "skills/star_summoner_03/skill.json",
+     "s": 1183,
+     "h": "7f3605da21807f2902779d1ec53d402c0ebd6ae49aef2ca45831ffeb754e2aea"
+    },
+    {
+     "p": "skills/star_summoner_03/frame_07.png",
+     "s": 13840,
+     "h": "56e4c06c163a9362ca54d50cda3e142fb6265439cb76df03175866c52e66dc60"
+    },
+    {
+     "p": "skills/star_summoner_03/frame_03.png",
+     "s": 22424,
+     "h": "a80a7abb0a921f0bc1f956e1c4ac17e902551eecbbffd7be1643975bfded0c6a"
+    },
+    {
+     "p": "skills/star_summoner_03/frame_04.png",
+     "s": 20775,
+     "h": "267442dd8d950ae12adfcd295b078e7c77b9e76324844f14ec52d98f7e261fcd"
+    },
+    {
+     "p": "skills/star_summoner_03/frame_05.png",
+     "s": 17606,
+     "h": "b0c2e0dc08240c17fcd1a072148725463266ca1fa5bcf152f7d031152cea5bac"
+    },
+    {
+     "p": "skills/star_summoner_03/frame_02.png",
+     "s": 21387,
+     "h": "7d5c1cf95398c53dc4c916e8ca10dc39daee3bf25cbebbabcca8bf6dca518bed"
+    },
+    {
+     "p": "skills/wind_dancer_02/frame_08.png",
+     "s": 14695,
+     "h": "781ddb153d62cd2e45ecd6fad813c3ea09b0973a09d2c5b0e43425823f5185a5"
+    },
+    {
+     "p": "skills/wind_dancer_02/frame_01.png",
+     "s": 18390,
+     "h": "853f23192a3ce43e04a0eb799681c52bc0e9d1108c44024fac7c2bf37855afad"
+    },
+    {
+     "p": "skills/wind_dancer_02/frame_06.png",
+     "s": 14449,
+     "h": "f50a210942249d1cddb107571dbd399bbad7a276fe10fbdea81764dafc79f62c"
+    },
+    {
+     "p": "skills/wind_dancer_02/skill.json",
+     "s": 1179,
+     "h": "37f1a81620b4d7456b0efc604dd3ac95d5f56208a52acf377b3a47496e86204e"
+    },
+    {
+     "p": "skills/wind_dancer_02/frame_07.png",
+     "s": 13553,
+     "h": "53cf44a50319c1e46400f952adf41afacc4ed88b3a28e7b0582ef6408087e4e2"
+    },
+    {
+     "p": "skills/wind_dancer_02/frame_03.png",
+     "s": 22195,
+     "h": "141c5a753361a21daa42fcf694624ae73d92a21b13b1c2f8a97301c0f4585351"
+    },
+    {
+     "p": "skills/wind_dancer_02/frame_04.png",
+     "s": 21055,
+     "h": "9585a5d817d4aff544a4b6c025818c3f7a388f0baec0b5b57379aab160eec1cc"
+    },
+    {
+     "p": "skills/wind_dancer_02/frame_05.png",
+     "s": 17661,
+     "h": "218714dbd0b72b2c4c2821d5498de4f96055c8b0c482dd6c787b5e4dfb6cb02e"
+    },
+    {
+     "p": "skills/wind_dancer_02/frame_02.png",
+     "s": 20756,
+     "h": "cb58d1118723718f4792a02c87fb6fe47a64c6cad27bb33d8e073687b5ee3d31"
+    },
+    {
+     "p": "skills/tide_spirit_03/frame_08.png",
+     "s": 14671,
+     "h": "ea1ceb172e54a42c782fbc73d0d73e52f610e011328e0c3055576da607b210a8"
+    },
+    {
+     "p": "skills/tide_spirit_03/frame_01.png",
+     "s": 18094,
+     "h": "58cf13c191e3123185c5c4d2e33cc57113de466a8aa10e74d4cf555a4cfe041f"
+    },
+    {
+     "p": "skills/tide_spirit_03/frame_06.png",
+     "s": 14382,
+     "h": "6d9bfa7bb48299dcbcf605da22ca4b8f0e4a079c037eebfbfe96227f1c976cd2"
+    },
+    {
+     "p": "skills/tide_spirit_03/skill.json",
+     "s": 1149,
+     "h": "fad10a4b5cc499055f2b606928f557880ef90c1b84d21ec1749e282480121156"
+    },
+    {
+     "p": "skills/tide_spirit_03/frame_07.png",
+     "s": 13416,
+     "h": "89765ccfb6b9336aa3feaa2e277dbf337f9322b30a08ffc45ae84981b9396cba"
+    },
+    {
+     "p": "skills/tide_spirit_03/frame_03.png",
+     "s": 22837,
+     "h": "c5cb55102ff8e2a8e82513582be7defcaa96777cd7539cd65c9b66398ac4671e"
+    },
+    {
+     "p": "skills/tide_spirit_03/frame_04.png",
+     "s": 21153,
+     "h": "6f725cecc86867b328970212695c20778bd55ad2f4fa55376cbbd7cdd22e6e57"
+    },
+    {
+     "p": "skills/tide_spirit_03/frame_05.png",
+     "s": 17370,
+     "h": "c2656f546309aaae0098d7ba4e1c7c683f8d60f168cb4ac8b4225933fe57f7f2"
+    },
+    {
+     "p": "skills/tide_spirit_03/frame_02.png",
+     "s": 21181,
+     "h": "4c9dc65984cbe45e085ff5496fff5a1cf6278838b0598037c8146efa85745490"
+    },
+    {
+     "p": "skills/star_summoner_02/frame_08.png",
+     "s": 15647,
+     "h": "8df6c5de3715aa1570d6a76f68c6fb7235825d6f19fa92923f4f7059184c877c"
+    },
+    {
+     "p": "skills/star_summoner_02/frame_01.png",
+     "s": 18624,
+     "h": "2292eb1031085702a4ec4947e7176868db670ddc66dd3b43a53fe7f8a8fd2285"
+    },
+    {
+     "p": "skills/star_summoner_02/frame_06.png",
+     "s": 16044,
+     "h": "1c8d8b8421ee97e305f1fa00bae6ed578db627a8729e0b8cf35b979d34a70463"
+    },
+    {
+     "p": "skills/star_summoner_02/skill.json",
+     "s": 1201,
+     "h": "0bceccffdcf5e3354a8a1aad6716484f72404dfe2ff62f4eda1d0977649f1a83"
+    },
+    {
+     "p": "skills/star_summoner_02/frame_07.png",
+     "s": 14674,
+     "h": "36774baeb7718d22feba88a319cb94eb047c6a34c130d8b0a877b62e990c8f59"
+    },
+    {
+     "p": "skills/star_summoner_02/frame_03.png",
+     "s": 23201,
+     "h": "8bf9e0dfcc77f87c49720df99a294338cf67858eadb26cdee6b288504413b031"
+    },
+    {
+     "p": "skills/star_summoner_02/frame_04.png",
+     "s": 22245,
+     "h": "09d049147c1e9cb36200c6a9261a8f80f275bf55fc24b079ec858dbac012f451"
+    },
+    {
+     "p": "skills/star_summoner_02/frame_05.png",
+     "s": 18683,
+     "h": "99e084d1b2c3614b90d6c46126f7936b34c430a8fd0160526edd3eeaeddf0efd"
+    },
+    {
+     "p": "skills/star_summoner_02/frame_02.png",
+     "s": 21822,
+     "h": "338dfd39561787d9e9ee8e09e9c0a9c036963580d85b155a791062a364e491cd"
+    },
+    {
+     "p": "skills/wind_dancer_04/frame_08.png",
+     "s": 14808,
+     "h": "316f27b404bae79f3359625f2ff505f24ad38b73675db50b175c8ea20cbdc22c"
+    },
+    {
+     "p": "skills/wind_dancer_04/frame_01.png",
+     "s": 17966,
+     "h": "abaccf70626cf32fc64bb0e2683f759375199214c98a4cd2753ab48701556f76"
+    },
+    {
+     "p": "skills/wind_dancer_04/frame_06.png",
+     "s": 14780,
+     "h": "9ee7e321bb3faff498c1cefffd8e13a79048a40ed1f9d5f7beb98cd6179c64a9"
+    },
+    {
+     "p": "skills/wind_dancer_04/skill.json",
+     "s": 1162,
+     "h": "7f2d7d770449f85f3182a9382ffa6abe071f6fd67a10a2159972b73773437b6e"
+    },
+    {
+     "p": "skills/wind_dancer_04/frame_07.png",
+     "s": 13396,
+     "h": "bc5d87c4d2abb9773b2bb1d266788f8cbdc86cb37d0d3719e5850459946cd590"
+    },
+    {
+     "p": "skills/wind_dancer_04/frame_03.png",
+     "s": 22655,
+     "h": "b4b9d2145a134c8baac03dda1848b61d62b1300e8a778529628c039d5e543db8"
+    },
+    {
+     "p": "skills/wind_dancer_04/frame_04.png",
+     "s": 20718,
+     "h": "93746300a4c3614ccae3c0e58b88b278d84bf9f4e1cbedd5d9cbb84b76e99672"
+    },
+    {
+     "p": "skills/wind_dancer_04/frame_05.png",
+     "s": 17708,
+     "h": "74c1b4ef4c75e458df1709807b36d9c66fe4853b61d3ed2a6f24612ba7b877ee"
+    },
+    {
+     "p": "skills/wind_dancer_04/frame_02.png",
+     "s": 21436,
+     "h": "3732f142e38859a49549bcad810a045a707a04898cb9b9681f20dd37d3b46e73"
+    },
+    {
+     "p": "skills/star_summoner_04/frame_08.png",
+     "s": 16413,
+     "h": "72727b5103793d5ceb0fb5082ce78a8bcc8584ea5dbfa0979428408e74cb27ef"
+    },
+    {
+     "p": "skills/star_summoner_04/frame_01.png",
+     "s": 20266,
+     "h": "dc250bbd9f7489b27e37d78e2b65a543f30f64784685f393bc06359c07270e6c"
+    },
+    {
+     "p": "skills/star_summoner_04/frame_06.png",
+     "s": 16335,
+     "h": "1f3f605a48bfbc4a80a3681d0368dc66b6419b75debc9ceb6a5e6b0a38eaa02c"
+    },
+    {
+     "p": "skills/star_summoner_04/skill.json",
+     "s": 1191,
+     "h": "adc0c2dac5fe8c82e062d3979ff322a8babb666fdc71c651a8eef6849cbc86ff"
+    },
+    {
+     "p": "skills/star_summoner_04/frame_07.png",
+     "s": 15251,
+     "h": "a8c8b6640adaea762968b0abc2dcb1e233150c6de2358d9e901f371c9f50f342"
+    },
+    {
+     "p": "skills/star_summoner_04/frame_03.png",
+     "s": 24162,
+     "h": "425c66521921f8bf2d2278e77dcfee09b4f258c06b8825529c8b0f03d4e25e44"
+    },
+    {
+     "p": "skills/star_summoner_04/frame_04.png",
+     "s": 22721,
+     "h": "2cc58e1d0f75e996134a37bd0773b1f2f79b0f955d99d9a05ad2030c6eb57c01"
+    },
+    {
+     "p": "skills/star_summoner_04/frame_05.png",
+     "s": 19171,
+     "h": "cbed71a861e43380813debabb34861de2893410b1bbaba00bbe1704eec54c324"
+    },
+    {
+     "p": "skills/star_summoner_04/frame_02.png",
+     "s": 22961,
+     "h": "5733c3e922a43638f77403f1b945d1a437be8dc699488870b01dba10419f3ee2"
+    },
+    {
+     "p": "skills/nature_keeper_03/frame_08.png",
+     "s": 14047,
+     "h": "36294a439cf72a87d00e86f3f0e87f47165e7ea6181d910bc281aa58432dde53"
+    },
+    {
+     "p": "skills/nature_keeper_03/frame_01.png",
+     "s": 17292,
+     "h": "af9b3e4ea11ae5b51d6ab1a1019744568759e8ceddc4ac617d65d319bf0266b1"
+    },
+    {
+     "p": "skills/nature_keeper_03/frame_06.png",
+     "s": 14205,
+     "h": "256cc84a73038c501ecf166355eed1f865dd1358f7263e564d16d2adae7b655d"
+    },
+    {
+     "p": "skills/nature_keeper_03/skill.json",
+     "s": 1210,
+     "h": "f264792a1ff9c0733ddd3d342483e72c059e6d639657ccb6469b51ffc630e15d"
+    },
+    {
+     "p": "skills/nature_keeper_03/frame_07.png",
+     "s": 13002,
+     "h": "a11c63e34621bf74897bd9300bcdb1b3759ae4b4b797ef4496b95d081a4a62b2"
+    },
+    {
+     "p": "skills/nature_keeper_03/frame_03.png",
+     "s": 21551,
+     "h": "ab327caaa0a1e90f1085a74418d82c9b5b3510d37fdcf13f9b7173f9b8871638"
+    },
+    {
+     "p": "skills/nature_keeper_03/frame_04.png",
+     "s": 20029,
+     "h": "84816c3c1d58ec671ce93bc34f2cf1e2b0c4fc117a0b61d0a092946fea02937c"
+    },
+    {
+     "p": "skills/nature_keeper_03/frame_05.png",
+     "s": 17146,
+     "h": "1f2ee06678b444dd3d4c8401a6b56996dd9f967f83f7c2723e4dd1a93b794155"
+    },
+    {
+     "p": "skills/nature_keeper_03/frame_02.png",
+     "s": 19698,
+     "h": "dbb43bc3b1b1b9c7bc66b93d253ba7ac5de6238160a1ec4f7f966cdc617e5daa"
+    },
+    {
+     "p": "skills/wind_dancer_01/frame_08.png",
+     "s": 14855,
+     "h": "415f1f5cd7216326e2842c2e476a0d167004db6e43ea014f32a123f4b2f6307e"
+    },
+    {
+     "p": "skills/wind_dancer_01/frame_01.png",
+     "s": 18004,
+     "h": "8560558b2d6c78d85a14112e4c7c46ab85ff6f9779c49506f90c78977c76b0b6"
+    },
+    {
+     "p": "skills/wind_dancer_01/frame_06.png",
+     "s": 14359,
+     "h": "27cf6cc9bc81c479ddcfa23a1e3f2bb4441b5d6ed7a4852792d1538623a77ff8"
+    },
+    {
+     "p": "skills/wind_dancer_01/skill.json",
+     "s": 1184,
+     "h": "94835d093cf1d6920a18eebff12c59567dda5dad5de2518e691e2647c66555cb"
+    },
+    {
+     "p": "skills/wind_dancer_01/frame_07.png",
+     "s": 13521,
+     "h": "6678bd261902e3e08dec4ea2808a46f0877c3373d6c7a68b3d6805da32dd985e"
+    },
+    {
+     "p": "skills/wind_dancer_01/frame_03.png",
+     "s": 22850,
+     "h": "5ab0a8e6cb297c4783657e7d8ec2824d40a05f11647722910d59161170e712c2"
+    },
+    {
+     "p": "skills/wind_dancer_01/frame_04.png",
+     "s": 20879,
+     "h": "2e3b64686586073d3e7dc5a06baffc59a610105432e2af41b1899f6724d03115"
+    },
+    {
+     "p": "skills/wind_dancer_01/frame_05.png",
+     "s": 17503,
+     "h": "596456966321bf35f237f773c2ae4ecb6d8ff6cbbcebfccff5f17fc2bb61ed84"
+    },
+    {
+     "p": "skills/wind_dancer_01/frame_02.png",
+     "s": 21418,
+     "h": "4e19cc701bae9546e54f389cb1add3c9203ed3b7565f3a6f1f9ee40a1f1ecf36"
+    },
+    {
+     "p": "audio/tide_spirit_04.wav",
+     "s": 15038,
+     "h": "7605fc2f2c1ba685459c0961d88b6ca744fa916f7be416c1b906acc5d64bb51a"
+    },
+    {
+     "p": "audio/nature_keeper_01.wav",
+     "s": 15038,
+     "h": "4ffe764f2b5ac7b0f28c27fd62630623bea99b1380ad956de75b03a280895d85"
+    },
+    {
+     "p": "audio/wind_dancer_01.wav",
+     "s": 15038,
+     "h": "accea2e1df053e9c5a9832535435b66aa2fab7bcdc6edbfebe86a7a8c3dbb08b"
+    },
+    {
+     "p": "audio/nature_keeper_02.wav",
+     "s": 15038,
+     "h": "054984f72103c33afbd4bb04aca377b29cb40564a625da53682a1f556914abf8"
+    },
+    {
+     "p": "audio/star_summoner_01.wav",
+     "s": 15038,
+     "h": "a3ce3adfe9519af7849ad6f84a521689b5c9a36e22531807805fde0c52628180"
+    },
+    {
+     "p": "audio/wind_dancer_03.wav",
+     "s": 15038,
+     "h": "9e2f7d548b0e8de7ba8704321c9a4abca5a93deee674c5195ccec51ce57be832"
+    },
+    {
+     "p": "audio/nature_keeper_04.wav",
+     "s": 15038,
+     "h": "589f4b99837833e42ac0b27fc4f706289a1ea377b44b57c4564f783321e8aba2"
+    },
+    {
+     "p": "audio/star_summoner_03.wav",
+     "s": 15038,
+     "h": "33642b0393705cd7c98ccd3cc57fef851ca313f1bada3687bf2a60ae6f381d2a"
+    },
+    {
+     "p": "audio/tide_spirit_02.wav",
+     "s": 15038,
+     "h": "9999f90d54c6e7ad3c114d7732319af01e2e13748dca5dd5d1a44b2553a87ce5"
+    },
+    {
+     "p": "audio/wind_dancer_02.wav",
+     "s": 15038,
+     "h": "7961e643553c41191f248413c2ed7180395a0bff398d567de6ed6e5921a914f4"
+    },
+    {
+     "p": "audio/wind_dancer_04.wav",
+     "s": 15038,
+     "h": "c7783799175d825d0409d64ff07246ff2a4757b756904cb517005dcfbf864e27"
+    },
+    {
+     "p": "audio/star_summoner_02.wav",
+     "s": 15038,
+     "h": "4b0cd1e49230c5746cb46ae1837c2a7ccd57f421739d6773cbffd29b7c6a1e88"
+    },
+    {
+     "p": "audio/star_summoner_04.wav",
+     "s": 15038,
+     "h": "32d1d7bd89e1a8d687431b0c59bbe0192aafaaee857a6487296c821a8f5ec264"
+    },
+    {
+     "p": "audio/tide_spirit_03.wav",
+     "s": 15038,
+     "h": "cace247d01709cf6693947931c5a35c299e275c6f2bdd63f0f0ce7af3adb8d1e"
+    },
+    {
+     "p": "audio/tide_spirit_01.wav",
+     "s": 15038,
+     "h": "8e254386cf4854ac2f0df1feb929b5746f79653c808d3b6cac5890e3e348a52f"
+    },
+    {
+     "p": "audio/nature_keeper_03.wav",
+     "s": 15038,
+     "h": "6003df8184c3605a2de8ad4ecb4e00dc4b684231780148ab30c16de332b971a8"
+    },
+    {
+     "p": "icons/nature_keeper_02_icon.png",
+     "s": 6919,
+     "h": "b2c7bbb6d475be70d47103d2535a4e26d3b9cbb563133973dc5a20a298f05b31"
+    },
+    {
+     "p": "icons/nature_keeper_03_icon.png",
+     "s": 6210,
+     "h": "94aa367a9d17300604f959f2ef3731bc572b49be20283c1b8d6af0ddfbb70ea6"
+    },
+    {
+     "p": "icons/wind_dancer_04_icon.png",
+     "s": 7532,
+     "h": "540588afafb0a86c07730e5d7a8c5f1fddf3cc1b266b9de4c529bbf1e473908e"
+    },
+    {
+     "p": "icons/tide_spirit_01_icon.png",
+     "s": 6980,
+     "h": "cbf7b390cd16d224d3314c8ed0ddfedd9d682204374464211283e508895325ab"
+    },
+    {
+     "p": "icons/tide_spirit_03_icon.png",
+     "s": 7526,
+     "h": "adb16521156a8bd6dd7b691a8aa7ee593cf623277d0dbef34526a71e1bbf3428"
+    },
+    {
+     "p": "icons/nature_keeper_01_icon.png",
+     "s": 7596,
+     "h": "e4fda2a71769cc67cd5203cacb7c6a7621319e3153a6222e390f967464918413"
+    },
+    {
+     "p": "icons/wind_dancer_01_icon.png",
+     "s": 7458,
+     "h": "6f50977062c375b6201e824885a7b10ae388473c0bdbe7892f5b03b2879ef71b"
+    },
+    {
+     "p": "icons/wind_dancer_03_icon.png",
+     "s": 7593,
+     "h": "cc31e1aa8645e99652df0de17e63b921cdd5f45d4c82cf02c9bde4c053e90b16"
+    },
+    {
+     "p": "icons/nature_keeper_04_icon.png",
+     "s": 6190,
+     "h": "e35d2cfeb1c21f1a5f773c0d95e844f1f49c1888e436c611a9bd37a0b1aebc95"
+    },
+    {
+     "p": "icons/tide_spirit_04_icon.png",
+     "s": 9411,
+     "h": "78ccc88602dcb2d58afabab580f7f2062e828496ad6746066eb875045d9d8db3"
+    },
+    {
+     "p": "icons/tide_spirit_02_icon.png",
+     "s": 6265,
+     "h": "9416490ec2487cab667f041257a8a87b545fa17c8bae060a1014a153180f62d8"
+    },
+    {
+     "p": "icons/wind_dancer_02_icon.png",
+     "s": 6881,
+     "h": "5994724000db584145f4e10f981163dbaceff0dc35ffc5932efe7070f29f2a18"
+    },
+    {
+     "p": "icons/star_summoner_01_icon.png",
+     "s": 9192,
+     "h": "45a7f2d7914a33b1bb04351c665fb84efe09754d4921ee156be9ab6ce5993ecf"
+    },
+    {
+     "p": "icons/star_summoner_04_icon.png",
+     "s": 6957,
+     "h": "5196140d1b3d7f4afdea54a191747287ddcdafc14d34a626c588936edea5385f"
+    },
+    {
+     "p": "icons/star_summoner_03_icon.png",
+     "s": 9164,
+     "h": "e078fc970f52ddcf5e5d7a0a9f8b58d8b76eba58728be81adfc504c12925b484"
+    },
+    {
+     "p": "icons/star_summoner_02_icon.png",
+     "s": 6283,
+     "h": "011a62ae9911aafd2bc1686f3f31473826e14d3a30fb8e07f57b94e02f493506"
+    },
+    {
+     "p": "spritesheets/tide_spirit_01_sheet.png",
+     "s": 128934,
+     "h": "f32d11905497c14d3eddfd0f91d4cf582ebd0a127749e87f689fa536ce985b49"
+    },
+    {
+     "p": "spritesheets/wind_dancer_04_sheet.png",
+     "s": 106316,
+     "h": "f87377d6149d1ae681d6d24f1d2d7948ce2b3f8acc4c53d1553672baab66e8e0"
+    },
+    {
+     "p": "spritesheets/tide_spirit_02_sheet.png",
+     "s": 113108,
+     "h": "eb1c6d743d7bf81d51bb4f0796ca7eff4d2a5cd5feffe11b0c7adbfd4b7c2959"
+    },
+    {
+     "p": "spritesheets/star_summoner_01_sheet.png",
+     "s": 132388,
+     "h": "5d9eba40fbd21ee2e63188752c20d53baf89bf60dbcf236306760d7d1977c6c1"
+    },
+    {
+     "p": "spritesheets/wind_dancer_02_sheet.png",
+     "s": 114530,
+     "h": "0d5e93ab3306e6271a2a397ca8e05ecd27632c973fa4bd0e43fd5b6fc49b4eed"
+    },
+    {
+     "p": "spritesheets/nature_keeper_03_sheet.png",
+     "s": 100834,
+     "h": "6d62d33bbcc1ce43a5868fcc913b76233c54102680b5beaa688b0a8be0e94beb"
+    },
+    {
+     "p": "spritesheets/tide_spirit_03_sheet.png",
+     "s": 105447,
+     "h": "44205bbfcdb018d0cc5a9f68efbcfa17a4ddf9e4839157d672d149bb4b4c1321"
+    },
+    {
+     "p": "spritesheets/star_summoner_03_sheet.png",
+     "s": 104492,
+     "h": "2dbfd9fca514489cc752b1c94355f1bbec1fce67e43ef87c8f83c1e20a327c13"
+    },
+    {
+     "p": "spritesheets/nature_keeper_02_sheet.png",
+     "s": 110422,
+     "h": "a8424d57b3963474cb26b3bbc1f4bbd618bda3ba34d8b1bb7c460d6faabbe8a7"
+    },
+    {
+     "p": "spritesheets/star_summoner_04_sheet.png",
+     "s": 130104,
+     "h": "aeb4f0a32f523ead52f2a8e071edff0c3348b98c69086cd31892baf84a15cebf"
+    },
+    {
+     "p": "spritesheets/wind_dancer_01_sheet.png",
+     "s": 105820,
+     "h": "a324ef33e1b54e1e3e6616e222e2ba80b548db2566736a30c2a2a8ccf2c2b9c0"
+    },
+    {
+     "p": "spritesheets/nature_keeper_04_sheet.png",
+     "s": 110982,
+     "h": "6e66d07a64830e0d65887d7909831e3b2f0929dd8d3b58c2250cc0ebbd904570"
+    },
+    {
+     "p": "spritesheets/tide_spirit_04_sheet.png",
+     "s": 97017,
+     "h": "22ea42591e200081f78ece8f3b85e63e256b97dc438c2045b86facef555b8620"
+    },
+    {
+     "p": "spritesheets/nature_keeper_01_sheet.png",
+     "s": 116173,
+     "h": "145e6cc2dc5f2802b988eb17c78b37f44a806ed9c101f14034ef3e2e34c1078d"
+    },
+    {
+     "p": "spritesheets/wind_dancer_03_sheet.png",
+     "s": 105509,
+     "h": "e0a27af7d0aba0bf6d947990f1c720354d23d6d5e411bd0de14607c292e24fa0"
+    },
+    {
+     "p": "spritesheets/star_summoner_02_sheet.png",
+     "s": 119784,
+     "h": "a285633ddd83003a9d514ec7f11b6b9cbdf8892c120f59f32180338e17a59627"
+    }
+   ]
+  },
+  {
+   "id": "skills_shadow",
+   "name": "مهارات: النور والظلام والفضاء",
+   "desc": "16 أيقونة مهارة + 16 صوتاً + مكتبة JSON — مستوحاة من MOBA (أصلية)",
+   "icon": "✨",
+   "kind": "skills",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/skills_shadow/",
+   "size": 4392276,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "skill_library.json",
+     "s": 21531,
+     "h": "19b546faaa00d94ea7c3bb44c29d183334ae35bf19c60260dcdd837c0dae9f83"
+    },
+    {
+     "p": "skills/shadow_illusionist_03/frame_08.png",
+     "s": 16049,
+     "h": "300366fa93fe432fe7dde870a2ac4639828ca625da3784672b8f28c7f384bbdc"
+    },
+    {
+     "p": "skills/shadow_illusionist_03/frame_01.png",
+     "s": 19877,
+     "h": "04a85d90faeb99d1cca31b0f8f94b0957f40b39123072c563262da51d1c59840"
+    },
+    {
+     "p": "skills/shadow_illusionist_03/frame_06.png",
+     "s": 16077,
+     "h": "437428b93cd9f5726b8fa7005fe418177e7999f2f7cdd7ecd9c649f39406fbc5"
+    },
+    {
+     "p": "skills/shadow_illusionist_03/skill.json",
+     "s": 1254,
+     "h": "10042cecd65156776d026b8e4feb65cb3e4c2111552e7598219573138dad50be"
+    },
+    {
+     "p": "skills/shadow_illusionist_03/frame_07.png",
+     "s": 14781,
+     "h": "12d3e011ea09983e4626876d738046f153a9b5a9d250ff58bebf76683be28195"
+    },
+    {
+     "p": "skills/shadow_illusionist_03/frame_03.png",
+     "s": 23751,
+     "h": "5e222e3d644ae85eba1f41526fd5c96954751d880a5c104d523473f61b36ad9d"
+    },
+    {
+     "p": "skills/shadow_illusionist_03/frame_04.png",
+     "s": 22149,
+     "h": "860b32899e7c7c14c5b68279515ed1d4ed07e607952d0b8d4154497713044e1b"
+    },
+    {
+     "p": "skills/shadow_illusionist_03/frame_05.png",
+     "s": 18907,
+     "h": "a11025258d180e80fc9a75cc56b371e7bb865d1ecf96b9c2c28d8a222abc9de9"
+    },
+    {
+     "p": "skills/shadow_illusionist_03/frame_02.png",
+     "s": 22053,
+     "h": "be0a05113125aef08f931869522ac56802ce8bee299e0e75e6842c4dd61ba0be"
+    },
+    {
+     "p": "skills/void_traveler_04/frame_08.png",
+     "s": 14645,
+     "h": "0dac7ecef57e7daff5b89d1c3a31fe67b62c1f54decabcbbb784f6bdf7172f48"
+    },
+    {
+     "p": "skills/void_traveler_04/frame_01.png",
+     "s": 17810,
+     "h": "8542006a9cc51f0baa851d802207393fb3ea331682c2668ffe517eceb2857abe"
+    },
+    {
+     "p": "skills/void_traveler_04/frame_06.png",
+     "s": 14639,
+     "h": "fece74f882a376f07dbb9c37206134d12a0d66c6b121e3a91e38df72a73ecf73"
+    },
+    {
+     "p": "skills/void_traveler_04/skill.json",
+     "s": 1202,
+     "h": "27ede613c570b97dc1254bf3c8ab686ff324b7c08ec1a31191801d058c131ecf"
+    },
+    {
+     "p": "skills/void_traveler_04/frame_07.png",
+     "s": 13118,
+     "h": "0dcbc2dcea8c939705f34f049578a463e0188b9e91b441d56c84fb60a6936294"
+    },
+    {
+     "p": "skills/void_traveler_04/frame_03.png",
+     "s": 21908,
+     "h": "78f0ba5c311df47b1217ae691801404bfffdf9831fd0f409ad08d177dde4aff0"
+    },
+    {
+     "p": "skills/void_traveler_04/frame_04.png",
+     "s": 20187,
+     "h": "6d6f0ad70b08eeb2fab0894015066cea605b45ec3ad65d21153f08e8939a9d29"
+    },
+    {
+     "p": "skills/void_traveler_04/frame_05.png",
+     "s": 17624,
+     "h": "6082b0855411dec2df0214d0ec8c30c561598e4b012341ca951d21a1249189e7"
+    },
+    {
+     "p": "skills/void_traveler_04/frame_02.png",
+     "s": 20571,
+     "h": "f22b6c74f3441efcdd2123a2965f3e187096b587de4e0ff2d1da7dd0b146c4ed"
+    },
+    {
+     "p": "skills/void_traveler_02/frame_08.png",
+     "s": 13945,
+     "h": "403e880eb34b44fba7474c78f7d303b79708e87886a984ed7e524495c32deaa3"
+    },
+    {
+     "p": "skills/void_traveler_02/frame_01.png",
+     "s": 16301,
+     "h": "d4ef91dd4907fbb5b7803b8349f10eb38795af81eba77b4d2ab540f726b7c143"
+    },
+    {
+     "p": "skills/void_traveler_02/frame_06.png",
+     "s": 13982,
+     "h": "f6b67bc6c913c450ae28888bc93d340dd86084aaf19d48a9c09e475e90d10ca6"
+    },
+    {
+     "p": "skills/void_traveler_02/skill.json",
+     "s": 1210,
+     "h": "8c7a172034a84061a371ab04a4b504f135a4492fdfa73ea2ea2327e2873f6502"
+    },
+    {
+     "p": "skills/void_traveler_02/frame_07.png",
+     "s": 12215,
+     "h": "acc109865ab21a010b284aec036e48ea6383dc3ed265263b09bb6ebda17bb86c"
+    },
+    {
+     "p": "skills/void_traveler_02/frame_03.png",
+     "s": 21099,
+     "h": "4602e66904357ca5a2e8a43254cba58386ae09577e233a7e11748c40f64017a2"
+    },
+    {
+     "p": "skills/void_traveler_02/frame_04.png",
+     "s": 19444,
+     "h": "121e6cfe604fa1c728db91cea5ff4a105a5340c2235f4c3bcc1aa827b2a44a9e"
+    },
+    {
+     "p": "skills/void_traveler_02/frame_05.png",
+     "s": 16406,
+     "h": "a01d8c4236722cbc413d53b6e0b31c856868e7fe154214179af67a9c538ebd62"
+    },
+    {
+     "p": "skills/void_traveler_02/frame_02.png",
+     "s": 19361,
+     "h": "9edc2bbf284e304a011592d7d20dd7b2a4baec9c038a6911be53a09d96ad3b63"
+    },
+    {
+     "p": "skills/time_shaper_04/frame_08.png",
+     "s": 14670,
+     "h": "7c8b940dce0661e7f5006c97c90638a7ab29711e94ea6b54597b299b58959044"
+    },
+    {
+     "p": "skills/time_shaper_04/frame_01.png",
+     "s": 18395,
+     "h": "5ef2daf648022d63484b34351b916ae07b695b557b6ac732ed71fb4e9e49f94b"
+    },
+    {
+     "p": "skills/time_shaper_04/frame_06.png",
+     "s": 14680,
+     "h": "32f7f9f8ad5025b2dae542e3b1071637a772df8982f8a0efc2e1a8b28648e8aa"
+    },
+    {
+     "p": "skills/time_shaper_04/skill.json",
+     "s": 1172,
+     "h": "f9cee0546a080d75f64ae08ec0c674e13808081a6944577a33e8fb3b37ed496f"
+    },
+    {
+     "p": "skills/time_shaper_04/frame_07.png",
+     "s": 13320,
+     "h": "df12eef7bd3a8a2c9da8984961d5745b48edb8b21986faf90cb7ef16309080ad"
+    },
+    {
+     "p": "skills/time_shaper_04/frame_03.png",
+     "s": 23080,
+     "h": "bb72e68f0cad24369992a1c35fd0f4f1d943bd3aeba39a480ec85edb914c90ec"
+    },
+    {
+     "p": "skills/time_shaper_04/frame_04.png",
+     "s": 21065,
+     "h": "328129f21f827093208c8829b9e98f6a68e98c732dd44484c5d70c29d7e91a12"
+    },
+    {
+     "p": "skills/time_shaper_04/frame_05.png",
+     "s": 18400,
+     "h": "f6bf4cffb7876fc86adee5397d30e5257514a4c7cbbe555ef3a83e02352ac44b"
+    },
+    {
+     "p": "skills/time_shaper_04/frame_02.png",
+     "s": 20921,
+     "h": "859fc0a897f5f024f668c3ed98a05fffac26b4a53bf6bf709ce4cfe1eaf3a5a8"
+    },
+    {
+     "p": "skills/light_sage_04/frame_08.png",
+     "s": 13946,
+     "h": "964396d6a3a809c08f96f816d9c1bee07516e5a79792443f442f6502bcdaea2b"
+    },
+    {
+     "p": "skills/light_sage_04/frame_01.png",
+     "s": 16913,
+     "h": "2d6ae5643814a18119ede98596a3e0b9d828abe7fd83996cc23297873c97c5de"
+    },
+    {
+     "p": "skills/light_sage_04/frame_06.png",
+     "s": 14180,
+     "h": "2939a4038677466f238db784f497e65b3e0127eef27dc2933f6a07a426f389b5"
+    },
+    {
+     "p": "skills/light_sage_04/skill.json",
+     "s": 1148,
+     "h": "6c659ebfa1061da0724d7ce1f382998240409300cfc5a220fc26b2e10db1e138"
+    },
+    {
+     "p": "skills/light_sage_04/frame_07.png",
+     "s": 12861,
+     "h": "9b0474cc8b981091ecaa2b7a0701e1fad72082a1253cf4ff91d71a4dbc4d9385"
+    },
+    {
+     "p": "skills/light_sage_04/frame_03.png",
+     "s": 21172,
+     "h": "0881d7905787e55e6247f5ed009109788bf90f7ed641e5f1f9255426d590964a"
+    },
+    {
+     "p": "skills/light_sage_04/frame_04.png",
+     "s": 20438,
+     "h": "830f2c621f8c7753f76d8fba128c67529f3c3fc1b384878c3d4b34d304e4ce2e"
+    },
+    {
+     "p": "skills/light_sage_04/frame_05.png",
+     "s": 17086,
+     "h": "4729e3f38b32f0a57598230c1adddde8d96b0fbea820bcc40fbd5e2451bd348a"
+    },
+    {
+     "p": "skills/light_sage_04/frame_02.png",
+     "s": 20273,
+     "h": "af5b8213836c2b4bc2188b467041d48e9b10220192be345822002c0b5220d364"
+    },
+    {
+     "p": "skills/shadow_illusionist_04/frame_08.png",
+     "s": 14295,
+     "h": "6cb31b78808393d7219823bd501f8a709f4072f51976a9ce51914926115f0138"
+    },
+    {
+     "p": "skills/shadow_illusionist_04/frame_01.png",
+     "s": 17586,
+     "h": "190b5e60c456c0c6a210c1e7aec7f846bd4784b55ffb55260e7d716ed1120e07"
+    },
+    {
+     "p": "skills/shadow_illusionist_04/frame_06.png",
+     "s": 14218,
+     "h": "770a7bb6df1b109fdd91e84e9437371a35e5f2c498cb8db67e5f2ab091562e21"
+    },
+    {
+     "p": "skills/shadow_illusionist_04/skill.json",
+     "s": 1272,
+     "h": "89651ece544037f98a6af0ed2d1ea2dd4a0d572c9ecdfc4c267e70222e32d6f4"
+    },
+    {
+     "p": "skills/shadow_illusionist_04/frame_07.png",
+     "s": 13133,
+     "h": "b90cd3c10f9be930260f0e63be37fccd3c6712745074db85488f1c438994e08e"
+    },
+    {
+     "p": "skills/shadow_illusionist_04/frame_03.png",
+     "s": 21739,
+     "h": "b0d7fbb4aea9d174fb17fcd7a0dd5090c301538e6efba4028ee288bb9b9b743d"
+    },
+    {
+     "p": "skills/shadow_illusionist_04/frame_04.png",
+     "s": 20268,
+     "h": "5818dd447c7d60a5a8eb9db52d035ab0723fb33f4299b914667be6fb38dc691d"
+    },
+    {
+     "p": "skills/shadow_illusionist_04/frame_05.png",
+     "s": 17610,
+     "h": "36d3247d7edba9b81e66ef0e393804f295f7988c13f947e37994677ab019fdd4"
+    },
+    {
+     "p": "skills/shadow_illusionist_04/frame_02.png",
+     "s": 20328,
+     "h": "2b0897aebc14940eba2f7d9967ff13af34b9d4068a59fffe542156ac840f7db2"
+    },
+    {
+     "p": "skills/light_sage_02/frame_08.png",
+     "s": 14615,
+     "h": "c1636dc7724d693c159b2e0d638fe4881c2225fecfa3c7bff03c009b828cee3d"
+    },
+    {
+     "p": "skills/light_sage_02/frame_01.png",
+     "s": 17832,
+     "h": "2491ff92cd93100fab6c6adbdd4a726c9a9ab8a19c222d8d84b396580c67faa0"
+    },
+    {
+     "p": "skills/light_sage_02/frame_06.png",
+     "s": 14678,
+     "h": "3829b731562580cbd86db8ffc7e81b60a9d82b14c4624941f3e2afaf9e2d0e68"
+    },
+    {
+     "p": "skills/light_sage_02/skill.json",
+     "s": 1159,
+     "h": "3d4773fe71fbd8344e50573d96f5d83e3651d50e1c4fc221170fef06fb9480a2"
+    },
+    {
+     "p": "skills/light_sage_02/frame_07.png",
+     "s": 13526,
+     "h": "22c1e21e1d59da6663daa36384d0746c4fccb34627f13f3e1220d737fae7b74e"
+    },
+    {
+     "p": "skills/light_sage_02/frame_03.png",
+     "s": 22640,
+     "h": "1307ab5977ae2f3bb62b687911f740723c86e7e6ab8e04435f554d7ba3e25bda"
+    },
+    {
+     "p": "skills/light_sage_02/frame_04.png",
+     "s": 20843,
+     "h": "b3c8125153b81e313cb53befe64dd3c8e5dc53930938955df18a05f98619ab96"
+    },
+    {
+     "p": "skills/light_sage_02/frame_05.png",
+     "s": 18466,
+     "h": "b5f8919dab5388c39f8651cd3e600d00d81245a66327f8ec3ca6e7a921cd69e7"
+    },
+    {
+     "p": "skills/light_sage_02/frame_02.png",
+     "s": 20888,
+     "h": "8431c8b46516a0f602ad0673d49c82409d07348be57bebde28e62b1087c93baa"
+    },
+    {
+     "p": "skills/shadow_illusionist_02/frame_08.png",
+     "s": 13827,
+     "h": "199911480eec416313c3082cbe30ade3110331bf8f9bbd3cad7b4eecda5279db"
+    },
+    {
+     "p": "skills/shadow_illusionist_02/frame_01.png",
+     "s": 16951,
+     "h": "6de51209d994e6dbb88870cb15f12710a5185d6791800c898cb64c40392a1e4f"
+    },
+    {
+     "p": "skills/shadow_illusionist_02/frame_06.png",
+     "s": 13822,
+     "h": "0b25559b951e2eaca367550757f893c4189366bd07e268c1741f45c83f053178"
+    },
+    {
+     "p": "skills/shadow_illusionist_02/skill.json",
+     "s": 1272,
+     "h": "83379b252f931f58a68c901abf6351e1bcdc05312ba466e2dc606503b2b607b3"
+    },
+    {
+     "p": "skills/shadow_illusionist_02/frame_07.png",
+     "s": 12681,
+     "h": "e15eb0ae4447c2eaebc114e90bb4b35afba5f52470e11b542c99813cbeaa8566"
+    },
+    {
+     "p": "skills/shadow_illusionist_02/frame_03.png",
+     "s": 21130,
+     "h": "31da8d8762e5e80c4c8b0bd44c8b6db8b21b89a48ea905b70c9957fe6d563a88"
+    },
+    {
+     "p": "skills/shadow_illusionist_02/frame_04.png",
+     "s": 19594,
+     "h": "6e26590d0896d37abc15b0cdd57a8d897bb1e7a2dba02011c75576f5ee7bbf02"
+    },
+    {
+     "p": "skills/shadow_illusionist_02/frame_05.png",
+     "s": 16753,
+     "h": "07d60bcccebb82901ea299ca4c11fb7fd7b6241eab6e2af4653c2bd45c942594"
+    },
+    {
+     "p": "skills/shadow_illusionist_02/frame_02.png",
+     "s": 19916,
+     "h": "32fd0c92b901d9d6370a1215b5d7440b1664ff377390f9bba01f3687f698c42c"
+    },
+    {
+     "p": "skills/time_shaper_02/frame_08.png",
+     "s": 16777,
+     "h": "7838597a1d3f0415beda24dc538422a8e83f8929271c34f4b4116e3cea6cda41"
+    },
+    {
+     "p": "skills/time_shaper_02/frame_01.png",
+     "s": 20671,
+     "h": "ed24d60ced489c7e25bf16e354dec3af3589de708c8b01a027de7067e63c412c"
+    },
+    {
+     "p": "skills/time_shaper_02/frame_06.png",
+     "s": 16458,
+     "h": "fc10500d972645a0ae1c02bbeb6abf237237810bf3db680805961d1dc32c22f3"
+    },
+    {
+     "p": "skills/time_shaper_02/skill.json",
+     "s": 1168,
+     "h": "ec15a25ae3cff2f6952b7e6ef8c388253452529c3ddd6322f3bc1b97ee5dd18c"
+    },
+    {
+     "p": "skills/time_shaper_02/frame_07.png",
+     "s": 15423,
+     "h": "61cea81fb7573e8364e09be9c4d82fc6d9cbc7c8a9d5b11ec9e47c7499ade320"
+    },
+    {
+     "p": "skills/time_shaper_02/frame_03.png",
+     "s": 24892,
+     "h": "d5676047d655c05e7e053aaebdb758d3adec97ecba6ea1da75dfe297ed726e29"
+    },
+    {
+     "p": "skills/time_shaper_02/frame_04.png",
+     "s": 22938,
+     "h": "0f480f28c9374c3239f0c2718f17f493c1a614a6663b49255226663f8dc20910"
+    },
+    {
+     "p": "skills/time_shaper_02/frame_05.png",
+     "s": 19848,
+     "h": "4c5bb87c17c48d8659ca815f6bddc9599801295d757ae10e4d1bcf1de0fb2034"
+    },
+    {
+     "p": "skills/time_shaper_02/frame_02.png",
+     "s": 22897,
+     "h": "20ab0a8b8fb2827d8616be7077e52559bcfaac893130b12c4ec24a992f0bb7c4"
+    },
+    {
+     "p": "skills/shadow_illusionist_01/frame_08.png",
+     "s": 14162,
+     "h": "44ee92a2732179da091268eec1c5ac85c9167b50f03b599e618072bff115c0a6"
+    },
+    {
+     "p": "skills/shadow_illusionist_01/frame_01.png",
+     "s": 17453,
+     "h": "5ec42b616fadfa92ebf5e77a98056f55c44d25e551b09dc8eeefbdd6ac87e47a"
+    },
+    {
+     "p": "skills/shadow_illusionist_01/frame_06.png",
+     "s": 14358,
+     "h": "23f1c603924f5b9b7d8c4eb68894ce92d3ff86d66dcbeb9b5ba69bb1a9031b3b"
+    },
+    {
+     "p": "skills/shadow_illusionist_01/skill.json",
+     "s": 1256,
+     "h": "ea5aada2abcaf79a3ba45e6195502822513f21b20b55abf841d27d29d641f6b1"
+    },
+    {
+     "p": "skills/shadow_illusionist_01/frame_07.png",
+     "s": 13080,
+     "h": "9fb018fdf3a283d08a021b1b8ff4a381aac4dcb1661dceed10e75077269c6088"
+    },
+    {
+     "p": "skills/shadow_illusionist_01/frame_03.png",
+     "s": 21785,
+     "h": "015cff483871b36bbb0a30fc181aeadb4c91b9c6e64ba57a27feade3be04d925"
+    },
+    {
+     "p": "skills/shadow_illusionist_01/frame_04.png",
+     "s": 20026,
+     "h": "053d4f1c39f69f07b3ac5bf14eab62aad2eec9a2bf7e7e23d3dacee32cd5b8c2"
+    },
+    {
+     "p": "skills/shadow_illusionist_01/frame_05.png",
+     "s": 17269,
+     "h": "971cb196c14f46737b7ba23ed832947166e34f50468c01c480e92373ed019143"
+    },
+    {
+     "p": "skills/shadow_illusionist_01/frame_02.png",
+     "s": 20023,
+     "h": "759a2fc6dd791458b3871d63c949372263c56431d52b69dfa3222a5317a244f9"
+    },
+    {
+     "p": "skills/time_shaper_03/frame_08.png",
+     "s": 14771,
+     "h": "f0fe1d0f28c228b4152265627d0b80e1b5f474b57c7e15f66d835f69e5e1385b"
+    },
+    {
+     "p": "skills/time_shaper_03/frame_01.png",
+     "s": 17983,
+     "h": "5721d3a27fb4bb6c1ea09594115fe1eae06f8b40577741fef5d368301098e764"
+    },
+    {
+     "p": "skills/time_shaper_03/frame_06.png",
+     "s": 14718,
+     "h": "7e5adb981b3b732a3aa8710c1d0c8eea40e1641d1d31b0d0f3380a9b49198fe7"
+    },
+    {
+     "p": "skills/time_shaper_03/skill.json",
+     "s": 1163,
+     "h": "9ae313c41e84a5a5b3ec373599bca486f535920777be1f0214f8f2a0fb0c64e2"
+    },
+    {
+     "p": "skills/time_shaper_03/frame_07.png",
+     "s": 13477,
+     "h": "ab7fbe59d0b71826951f93026350d20913e702950477b2f2b294d76093a423d1"
+    },
+    {
+     "p": "skills/time_shaper_03/frame_03.png",
+     "s": 23186,
+     "h": "dc061b794ff2e12060659f27e795c8324dcf14167953bee71fe9180dc85201ff"
+    },
+    {
+     "p": "skills/time_shaper_03/frame_04.png",
+     "s": 21320,
+     "h": "715a7359057cec22abcaf7187c9af3dcfcd2361b01ba93ab5b18994a68999ee2"
+    },
+    {
+     "p": "skills/time_shaper_03/frame_05.png",
+     "s": 17866,
+     "h": "64e5b1b631477099bfe3338e66f3bb374402f93e9f9aaa71d8349b251f866ef6"
+    },
+    {
+     "p": "skills/time_shaper_03/frame_02.png",
+     "s": 21144,
+     "h": "15b95e57555649406f1fdb5194fb903043539a9f6c642897c318b238a4600cd0"
+    },
+    {
+     "p": "skills/void_traveler_01/frame_08.png",
+     "s": 15344,
+     "h": "19bf5552ab4d5f787c5f7fc6a44aa1688d741c07283c52d4bfe026d0c7433c7d"
+    },
+    {
+     "p": "skills/void_traveler_01/frame_01.png",
+     "s": 18604,
+     "h": "85a3e2dd656df51bc9bab4d05c6b94c7b5ccb29d2be60260636f8742e0f8ceca"
+    },
+    {
+     "p": "skills/void_traveler_01/frame_06.png",
+     "s": 14978,
+     "h": "289b539a6ae06b9eebcf0c0544d1fcea5919abc1085606114bcf06020ba3ce24"
+    },
+    {
+     "p": "skills/void_traveler_01/skill.json",
+     "s": 1201,
+     "h": "f7f3b61cf345c6c846af7b9aa8a63c1e5836bcd8500011a9b40c9f96e7605621"
+    },
+    {
+     "p": "skills/void_traveler_01/frame_07.png",
+     "s": 13737,
+     "h": "78cbf68938240ab37b8fa0b388927d8c07d8ea484730c3a938d64db1f9f7768a"
+    },
+    {
+     "p": "skills/void_traveler_01/frame_03.png",
+     "s": 23061,
+     "h": "063e7ed6e03cc7f70e81c33d3b5310adb4fe627daff5ad621930ffad8a03ee28"
+    },
+    {
+     "p": "skills/void_traveler_01/frame_04.png",
+     "s": 21123,
+     "h": "f2e26694636b35b621cd57d5405b7a1acf7b159574a4749999842b3db94b0b43"
+    },
+    {
+     "p": "skills/void_traveler_01/frame_05.png",
+     "s": 17907,
+     "h": "2901c0e1e70e0c6b14b681872b315fd0d20d0e552210182421d0bee27d9c0b79"
+    },
+    {
+     "p": "skills/void_traveler_01/frame_02.png",
+     "s": 21523,
+     "h": "d5dda85078277e0907a6b9ae773fb85baea4cfa09cc4f1f68ce6dbea01aa5783"
+    },
+    {
+     "p": "skills/light_sage_03/frame_08.png",
+     "s": 14101,
+     "h": "d0ace17262db2f56f295afa7937269a036498f760ff024322838fc519d6039cf"
+    },
+    {
+     "p": "skills/light_sage_03/frame_01.png",
+     "s": 16844,
+     "h": "080a1c4df50f0d8243359dff0dec140ac557d346a0f4c5bf8639d73a25652b5a"
+    },
+    {
+     "p": "skills/light_sage_03/frame_06.png",
+     "s": 14183,
+     "h": "3ff9483ccc38e834dea866d170371b193346d734091c2e602a760ecc4c9e8129"
+    },
+    {
+     "p": "skills/light_sage_03/skill.json",
+     "s": 1148,
+     "h": "0a18d8330516fda1b5d20c72d62d7e0a341a240f4875a2a362be59d24a064bb4"
+    },
+    {
+     "p": "skills/light_sage_03/frame_07.png",
+     "s": 12671,
+     "h": "3fd86b8268847b13a3d22570b363878a7722cd4111746cbaad5a9fc640b1e04f"
+    },
+    {
+     "p": "skills/light_sage_03/frame_03.png",
+     "s": 21137,
+     "h": "4378cfafb40e9d14e60a8822967ccaaaecf9680d8cdc47baa61b3fe8b1f7cb84"
+    },
+    {
+     "p": "skills/light_sage_03/frame_04.png",
+     "s": 20426,
+     "h": "f1981cfc80a7fb1dc0258a89ed6040dbbedcff05491fa56ea2ba4080119a5c52"
+    },
+    {
+     "p": "skills/light_sage_03/frame_05.png",
+     "s": 17112,
+     "h": "d43f93fb7a7f5d9be7ee7c5bbdcfb201697c166efd38e1537f956ca780b7bb1d"
+    },
+    {
+     "p": "skills/light_sage_03/frame_02.png",
+     "s": 20294,
+     "h": "5fcb38d36b4b990f8e74dffaebbace76f41bc18cd62f2b444dc1f8edda7d2577"
+    },
+    {
+     "p": "skills/time_shaper_01/frame_08.png",
+     "s": 14866,
+     "h": "ffb010ecb745abeef7e062325bb733504d837f8ad18ad6f3008bd31a7c6b0f5f"
+    },
+    {
+     "p": "skills/time_shaper_01/frame_01.png",
+     "s": 17916,
+     "h": "2576bffb638a33b6e8bb43f65b8e1291512af3d7b7207ca5cb3440e0a318dabc"
+    },
+    {
+     "p": "skills/time_shaper_01/frame_06.png",
+     "s": 14780,
+     "h": "403b7ab1049ac5c728f19351085e92012f3bead5d7d503b0e1af162917af4f35"
+    },
+    {
+     "p": "skills/time_shaper_01/skill.json",
+     "s": 1169,
+     "h": "2ea6cb5459c8f79740dfc46a1bb028836185baa9f8921e5a62098d534ed01c00"
+    },
+    {
+     "p": "skills/time_shaper_01/frame_07.png",
+     "s": 13710,
+     "h": "67c3232573f40a11d884603015503f8ec900e505766d9c607edb36f46dae5489"
+    },
+    {
+     "p": "skills/time_shaper_01/frame_03.png",
+     "s": 22967,
+     "h": "7a419ae5dcb8a4612f4a413217de09ea88658ee594ae54f406f373b27f78b770"
+    },
+    {
+     "p": "skills/time_shaper_01/frame_04.png",
+     "s": 21212,
+     "h": "69344fd34b90b4d204094bef35cb96610813ce8977bf0224c76c11616a9b045a"
+    },
+    {
+     "p": "skills/time_shaper_01/frame_05.png",
+     "s": 17866,
+     "h": "15cfe78d5b67d01f408e5ade7d703013ec380043a567eb62ff308536ae8a829f"
+    },
+    {
+     "p": "skills/time_shaper_01/frame_02.png",
+     "s": 21322,
+     "h": "c3be64fab8ecabae13ac7203cd7264848ae2554a9ec5da510d0b6cbc47fa7d88"
+    },
+    {
+     "p": "skills/light_sage_01/frame_08.png",
+     "s": 14247,
+     "h": "7eb741bcb398d4b4c909d9c12ddaa6c62962b7892772b0e01f3a28b708f94f21"
+    },
+    {
+     "p": "skills/light_sage_01/frame_01.png",
+     "s": 17262,
+     "h": "e5955314e71854e8c98c984bff593eb292b4ce51bd31e32cc1d12377869632e4"
+    },
+    {
+     "p": "skills/light_sage_01/frame_06.png",
+     "s": 14467,
+     "h": "6cdf837d0d514332b361dc3ed7c4a204da91b246136caca4ebb54291a556fb29"
+    },
+    {
+     "p": "skills/light_sage_01/skill.json",
+     "s": 1150,
+     "h": "970e75a1b574e6e78851d34e58e1b12f37117b55ca805a3ddeae922b45d630d4"
+    },
+    {
+     "p": "skills/light_sage_01/frame_07.png",
+     "s": 12920,
+     "h": "e99b744f90347437df86919679be99120cc9bc12f02a10e1cf927f189eda37df"
+    },
+    {
+     "p": "skills/light_sage_01/frame_03.png",
+     "s": 21659,
+     "h": "bb921204e547e47606c1f546b01ab7124ff7ba084d277d7e6e221d092c6c2dc1"
+    },
+    {
+     "p": "skills/light_sage_01/frame_04.png",
+     "s": 20356,
+     "h": "d1dcf7a24f926d2cc50c27c5d39a29203c79dc756ccfb9c912b9690d48487d19"
+    },
+    {
+     "p": "skills/light_sage_01/frame_05.png",
+     "s": 17304,
+     "h": "fbd7a37c616c76b03fde283a6f10bcfcbb2ebe2abe9df0551e3fa957c31b7c63"
+    },
+    {
+     "p": "skills/light_sage_01/frame_02.png",
+     "s": 20402,
+     "h": "84b0df2e36dafb5b4a954dfb1c63aa10bbc576b7dd9f21b6008001c7009ce2ff"
+    },
+    {
+     "p": "skills/void_traveler_03/frame_08.png",
+     "s": 15446,
+     "h": "25130330cf2acc21e3d922a8e60a5f995f39ea35e91da26b9738ace5c362728a"
+    },
+    {
+     "p": "skills/void_traveler_03/frame_01.png",
+     "s": 18575,
+     "h": "4c0221dc53b52c855cdd9e2fa4348d542a8204266c615455809f0d5ee3139136"
+    },
+    {
+     "p": "skills/void_traveler_03/frame_06.png",
+     "s": 15142,
+     "h": "0b7757ea1a02562d3496b5ac94f5042d8ff9b2a0d99bf443712179238afcc4cd"
+    },
+    {
+     "p": "skills/void_traveler_03/skill.json",
+     "s": 1210,
+     "h": "bbcb4a0702a9359bf49ece519a6f48a710bcf3009031671598cb31bd114e7648"
+    },
+    {
+     "p": "skills/void_traveler_03/frame_07.png",
+     "s": 13602,
+     "h": "ca178f05b5f9a8af44732b5dfa2188a3220c1549b1e9113796ce1c417fc5a393"
+    },
+    {
+     "p": "skills/void_traveler_03/frame_03.png",
+     "s": 23435,
+     "h": "73213b39b8350acc54a2a0b46943d3510e30d631bde5413cc37cb9cb8ebde792"
+    },
+    {
+     "p": "skills/void_traveler_03/frame_04.png",
+     "s": 20815,
+     "h": "3910b9ccd534caad4e9efa4b6c43c617c5582871440b497d0a6038c138b93f64"
+    },
+    {
+     "p": "skills/void_traveler_03/frame_05.png",
+     "s": 18040,
+     "h": "5f653021351038ea017a1154a8ae2a9d117df99bf568de4f461cd420d9470139"
+    },
+    {
+     "p": "skills/void_traveler_03/frame_02.png",
+     "s": 21387,
+     "h": "01ea783042dfeb86ce3724184a6b6b2ea1b4278499f737895cd93377fd66691a"
+    },
+    {
+     "p": "audio/light_sage_04.wav",
+     "s": 15038,
+     "h": "4f932b4b6e9ba41d934dd91a310922d93e4db520778311f9c654ecfca7ec7a8b"
+    },
+    {
+     "p": "audio/void_traveler_04.wav",
+     "s": 15038,
+     "h": "da8c420d9de05a82963ed07219529f98cea54d4221440af288f28d633989d83a"
+    },
+    {
+     "p": "audio/time_shaper_04.wav",
+     "s": 15038,
+     "h": "2fb9fb42e5bb387fbaff321766b53006d31e54db8750423fea70fde56a934ade"
+    },
+    {
+     "p": "audio/time_shaper_02.wav",
+     "s": 15038,
+     "h": "3b4c9cae3691d1989c8e0dd70752f2fcca96b026d18a859a08666f9b4c9af25f"
+    },
+    {
+     "p": "audio/shadow_illusionist_04.wav",
+     "s": 15038,
+     "h": "bc4290b012aae387f240b9f680c5068741a1626163387e23dcae18d975a993d2"
+    },
+    {
+     "p": "audio/light_sage_03.wav",
+     "s": 15038,
+     "h": "0cff8ede268e4458ea369c097c66ab29d1e3dd00dc315e4cb84b66f8bd1db9e5"
+    },
+    {
+     "p": "audio/void_traveler_02.wav",
+     "s": 15038,
+     "h": "5acb27b2a7e1315a8b2c65f4d6993aa098d50a7ed088ca0b0b3381d150b17acd"
+    },
+    {
+     "p": "audio/void_traveler_03.wav",
+     "s": 15038,
+     "h": "95764d2188dcb73085efe782c0c748ba768b545d35e1fc0a047f636a6e2e2e5f"
+    },
+    {
+     "p": "audio/time_shaper_03.wav",
+     "s": 15038,
+     "h": "fd215a1983ecdfd40f93205cda33fdaaa0d3351a3ec2977b73a4d746b5e4987b"
+    },
+    {
+     "p": "audio/time_shaper_01.wav",
+     "s": 15038,
+     "h": "fda714cef44d28dff4615481c5b90089afd98505123c209aeadddc0bfa592518"
+    },
+    {
+     "p": "audio/shadow_illusionist_01.wav",
+     "s": 15038,
+     "h": "039c5273d27fdcb75221251636b12a1e6420c7ffc4f227228b6be2892b67a55d"
+    },
+    {
+     "p": "audio/shadow_illusionist_03.wav",
+     "s": 15038,
+     "h": "8a699aa33b5dfeb8261bddbe790662dc4ea35fd5d5b667dab7e6a69b9428d1f2"
+    },
+    {
+     "p": "audio/light_sage_02.wav",
+     "s": 15038,
+     "h": "3b5beba34621e2040ddac1bcfb07ac96664e11e7aee4a617b0982c4a4b4fcefc"
+    },
+    {
+     "p": "audio/light_sage_01.wav",
+     "s": 15038,
+     "h": "2aa17b94ba47b7ec1ccdf33de2cc69b6a2a4e7efa26531d3d7eab9c31065f8b7"
+    },
+    {
+     "p": "audio/void_traveler_01.wav",
+     "s": 15038,
+     "h": "0ad9187e3b56d46668563f80479b9b8605184355933e43fda40a3c5a1e876e88"
+    },
+    {
+     "p": "audio/shadow_illusionist_02.wav",
+     "s": 15038,
+     "h": "e5eba73de9aec14420d511a09995546b0acb7be5aa4219cd7fddc0a9505c78ca"
+    },
+    {
+     "p": "icons/time_shaper_01_icon.png",
+     "s": 10811,
+     "h": "59a14dd5cb917f1cda71a0086d46a313774a5739575522a42cc65fff4275ebf6"
+    },
+    {
+     "p": "icons/shadow_illusionist_04_icon.png",
+     "s": 6209,
+     "h": "13586e9585eaa804d20abbd74d184199332e8ae48e14eb8d03e966374f5d62a7"
+    },
+    {
+     "p": "icons/void_traveler_03_icon.png",
+     "s": 8404,
+     "h": "3beb03dd9606b1706459aa90344e50e1dde64c51677d5f2c941a7ac928d94778"
+    },
+    {
+     "p": "icons/light_sage_04_icon.png",
+     "s": 9606,
+     "h": "97d09a7f0fb48fb13afb7a3003c0e9232adbfc27636d100371a0b10bf80dfe49"
+    },
+    {
+     "p": "icons/time_shaper_02_icon.png",
+     "s": 6945,
+     "h": "5beec90374ba2319b1bc9395de8fd7db78563e3bc7f9e2004b8e5c72f968c43b"
+    },
+    {
+     "p": "icons/light_sage_01_icon.png",
+     "s": 10733,
+     "h": "ed3df9a8895075ffd4230654b91b950aaabd88b1303147c891772d47f15cdc8d"
+    },
+    {
+     "p": "icons/shadow_illusionist_02_icon.png",
+     "s": 5178,
+     "h": "45678ad3521e20d99e172539f3a02ece730d01d70d92c46b25bde5bbdd0f21fc"
+    },
+    {
+     "p": "icons/time_shaper_04_icon.png",
+     "s": 6413,
+     "h": "9624a927242f68fe91e0e83d7bddc96fcfb5274da36d63060bf4ff8b29781d03"
+    },
+    {
+     "p": "icons/light_sage_03_icon.png",
+     "s": 9700,
+     "h": "a3dae2c786b33c87c74614a84803f2d0df7e5204c7230f373a222c2432e3c1de"
+    },
+    {
+     "p": "icons/shadow_illusionist_03_icon.png",
+     "s": 6966,
+     "h": "1f81e5a3d6d499727ecf975829fb1a90f2939c74652f2a6c1ee29904a7eca291"
+    },
+    {
+     "p": "icons/void_traveler_04_icon.png",
+     "s": 6242,
+     "h": "938d17cb0c1ef29c746f38c37645d35401d44e6c98af676798425f6fd0ea3718"
+    },
+    {
+     "p": "icons/void_traveler_01_icon.png",
+     "s": 8586,
+     "h": "b3fbc757161357366042003ade37696b0fe70b10eae46f3822cef8772b0f473e"
+    },
+    {
+     "p": "icons/time_shaper_03_icon.png",
+     "s": 10436,
+     "h": "9e042a2aa7d0c8cfc82e23e010fcb1345174027e9677d6cfad5c67e38cdde9d3"
+    },
+    {
+     "p": "icons/light_sage_02_icon.png",
+     "s": 6317,
+     "h": "0bbb222eeb249f9028114e5403dfeed6af06d7e163ce449c80b4c30d8feddd96"
+    },
+    {
+     "p": "icons/shadow_illusionist_01_icon.png",
+     "s": 6147,
+     "h": "fc558a783fe9929b209116083832447be3143a0745e45afc8845e644d9b1f6fb"
+    },
+    {
+     "p": "icons/void_traveler_02_icon.png",
+     "s": 9389,
+     "h": "10ca3d78c775f177516bfca571c716e2f29c8ca1acdd61cc3f03c488567e2d3e"
+    },
+    {
+     "p": "spritesheets/time_shaper_02_sheet.png",
+     "s": 132531,
+     "h": "aee2b85da0045e292eb71c07227cbb982573e983499f85b834a2b7ea2b81f2d3"
+    },
+    {
+     "p": "spritesheets/void_traveler_04_sheet.png",
+     "s": 103287,
+     "h": "537fd6094c8c9574c8ef88231166a3ddf7fc823e42c78b605e9c517dc3941aea"
+    },
+    {
+     "p": "spritesheets/time_shaper_03_sheet.png",
+     "s": 105649,
+     "h": "c0e4317cc50cb213fa3c6ee3f036f0ca7bf42089ae00ab45fb852e75146bad76"
+    },
+    {
+     "p": "spritesheets/light_sage_04_sheet.png",
+     "s": 100583,
+     "h": "34c328cc8470ba9cb60fe2c632393bfd88d16e0b74a239894d6a1c7b7dcb7cd5"
+    },
+    {
+     "p": "spritesheets/time_shaper_04_sheet.png",
+     "s": 105872,
+     "h": "c4ad6ef571c77e7d2e818ed6e8826f0a6f8551e7956f884e8a01dcffcf844313"
+    },
+    {
+     "p": "spritesheets/void_traveler_01_sheet.png",
+     "s": 107396,
+     "h": "9a1c76c6d6a89dee98b690c1331bfa448b1471fcf4de208adb8ebb8c9cf5a36e"
+    },
+    {
+     "p": "spritesheets/time_shaper_01_sheet.png",
+     "s": 105931,
+     "h": "72cc53eadc1e28e332a5c7f022e6bbb24eadb7790e44a1a5e17dc0840367dc29"
+    },
+    {
+     "p": "spritesheets/light_sage_03_sheet.png",
+     "s": 99998,
+     "h": "a9832c6d08b8ba69a306804beb0ee9d335ce77575bff381160d2cd80f82e4e7c"
+    },
+    {
+     "p": "spritesheets/shadow_illusionist_02_sheet.png",
+     "s": 99627,
+     "h": "12d2cb7e579593122d3a6ec11bcef5b277c57c95b80691b40bf60d2cbada8684"
+    },
+    {
+     "p": "spritesheets/void_traveler_03_sheet.png",
+     "s": 107538,
+     "h": "9516e09460b6fac1536af49f8cf5bd52568a4040d623927964a8223d77e76c19"
+    },
+    {
+     "p": "spritesheets/light_sage_01_sheet.png",
+     "s": 101987,
+     "h": "2abc6f9a5888fbc8dd6238350a1cac3ea4f72135ee650ba2000878820909a6fa"
+    },
+    {
+     "p": "spritesheets/shadow_illusionist_01_sheet.png",
+     "s": 101209,
+     "h": "36e387cb7003eb8709e3ad6fd33fb54a3baec7e3d255557c6fd7337f18514547"
+    },
+    {
+     "p": "spritesheets/shadow_illusionist_03_sheet.png",
+     "s": 126835,
+     "h": "ad93142a49348ab5b74a2a12efd028f70adeba009788cfc61d65802036d3bfa7"
+    },
+    {
+     "p": "spritesheets/void_traveler_02_sheet.png",
+     "s": 96768,
+     "h": "167d278c3a852fdeba625b641f6af69a4a11da15c822c1babae4ee280cb592b7"
+    },
+    {
+     "p": "spritesheets/shadow_illusionist_04_sheet.png",
+     "s": 102047,
+     "h": "66ebafd737059cc930d3886d40de88e2b3ee186797f66e0d413fa31a3cd65f6b"
+    },
+    {
+     "p": "spritesheets/light_sage_02_sheet.png",
+     "s": 104737,
+     "h": "33ccc89fc4d3306a81203cf2032a771d0730537b0ef2731e684f8b2f564855f2"
+    }
+   ]
+  },
+  {
+   "id": "skills_support",
+   "name": "مهارات: الدعم والأرواح والحركة",
+   "desc": "16 أيقونة مهارة + 16 صوتاً + مكتبة JSON — مستوحاة من MOBA (أصلية)",
+   "icon": "✨",
+   "kind": "skills",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/skills_support/",
+   "size": 4488388,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "skill_library.json",
+     "s": 22106,
+     "h": "5fdf0fd7258ed1276a32eed2693afc47c81dce937b23d57a2e7ef0144993fcf4"
+    },
+    {
+     "p": "skills/mobility_duelist_01/frame_08.png",
+     "s": 14864,
+     "h": "9fb40756bea88439177a260720de7acb4129d8f9fb1a17b8d697419c8d8b3dc9"
+    },
+    {
+     "p": "skills/mobility_duelist_01/frame_01.png",
+     "s": 17554,
+     "h": "401f0e6041baba9c503240e554f683f034cafcd722fb3cda431f834f32cdb7d8"
+    },
+    {
+     "p": "skills/mobility_duelist_01/frame_06.png",
+     "s": 14629,
+     "h": "871e67aa952794a58a5f7f8d2a0293a91ce908bebd4741f8ffcdfcb68f89c232"
+    },
+    {
+     "p": "skills/mobility_duelist_01/skill.json",
+     "s": 1255,
+     "h": "8e8811d8ca14452ff3c49f0ddfd6d22261b9ccaf1a11a631fce2792d1263c68b"
+    },
+    {
+     "p": "skills/mobility_duelist_01/frame_07.png",
+     "s": 13399,
+     "h": "982d107bc5f26397d8e0a883024de2c398a436821cb186699f7c65f9ffdca7f2"
+    },
+    {
+     "p": "skills/mobility_duelist_01/frame_03.png",
+     "s": 22852,
+     "h": "caa790177ece5ccc976a500547ee7f145b813ad7dfde6ee7113fc87942ac8db2"
+    },
+    {
+     "p": "skills/mobility_duelist_01/frame_04.png",
+     "s": 20815,
+     "h": "412a51e8b23d2d4a4eb649f032ba510c59340e8528d8591a5b0d743dc216ac8b"
+    },
+    {
+     "p": "skills/mobility_duelist_01/frame_05.png",
+     "s": 17436,
+     "h": "81e77f6d3b7f8340e37d66fa26b693491f443b2ebda7a7a444a1fe70f17c4bdc"
+    },
+    {
+     "p": "skills/mobility_duelist_01/frame_02.png",
+     "s": 21536,
+     "h": "0cad94dfd5b9739d6d18108078dc21a3a450fc2d4de74c2a17be0d19c12f2780"
+    },
+    {
+     "p": "skills/healing_support_03/frame_08.png",
+     "s": 14743,
+     "h": "1c3712858e168e8f8a44165f8b7c89a5e52be77f4aec252988eb8c97fd22c1d0"
+    },
+    {
+     "p": "skills/healing_support_03/frame_01.png",
+     "s": 18306,
+     "h": "6695a02f9050d4e55bbde7a251e216849fb4ec1184f4bacf2a973d0b705f43ef"
+    },
+    {
+     "p": "skills/healing_support_03/frame_06.png",
+     "s": 14408,
+     "h": "acbbe25990141be4147788746798b2ec377c31dea4f96e8a257dc6154d86bb7f"
+    },
+    {
+     "p": "skills/healing_support_03/skill.json",
+     "s": 1233,
+     "h": "bd1d7127a703cb4812fb22de86264506fe3983bd443c6c33ebf612bf3202d3ac"
+    },
+    {
+     "p": "skills/healing_support_03/frame_07.png",
+     "s": 13352,
+     "h": "8b8a31bc491f77ef7c94f4e3e80040c30309d74a47e36e1069bf73fc3f33881c"
+    },
+    {
+     "p": "skills/healing_support_03/frame_03.png",
+     "s": 22640,
+     "h": "f27784ee7828e720eae9c1d8ab239420988187720057f2265fe8f56a778a9892"
+    },
+    {
+     "p": "skills/healing_support_03/frame_04.png",
+     "s": 21394,
+     "h": "2bec639e36f097587d6045766920627e6b3239c825d5f892d0f51e45d0955ed6"
+    },
+    {
+     "p": "skills/healing_support_03/frame_05.png",
+     "s": 17538,
+     "h": "6b2f3271b201e17851e46968acee096e3cf941ad7fd1bf7e762ebb570fa5a566"
+    },
+    {
+     "p": "skills/healing_support_03/frame_02.png",
+     "s": 21485,
+     "h": "9d656dd456e552aa2f2119166a6b12e8590c3051ff4fc596eb49bc1ca602f234"
+    },
+    {
+     "p": "skills/mobility_duelist_04/frame_08.png",
+     "s": 16439,
+     "h": "d799a63ad700cb5d4ebfbdbb70929a384334dd3c3347bca96b6b5263cdf7c26c"
+    },
+    {
+     "p": "skills/mobility_duelist_04/frame_01.png",
+     "s": 19823,
+     "h": "22b95d731ee7ec5e2031f1cb4ec98a5121098faa726a013cb234a9a2c665bf07"
+    },
+    {
+     "p": "skills/mobility_duelist_04/frame_06.png",
+     "s": 16332,
+     "h": "7df94ccccc98ddfa34b6880a7bc9e7926dc66968b65fe7a8d3749ab29802f0ab"
+    },
+    {
+     "p": "skills/mobility_duelist_04/skill.json",
+     "s": 1246,
+     "h": "5fc4833ba7200e67adfb672518977783b52d398bfb35bab6bdc0cbcb02452c55"
+    },
+    {
+     "p": "skills/mobility_duelist_04/frame_07.png",
+     "s": 15183,
+     "h": "366d15b078e9fce1d75a57eb9d0df38bf419696c9a69106ed0263ab7dced4055"
+    },
+    {
+     "p": "skills/mobility_duelist_04/frame_03.png",
+     "s": 23994,
+     "h": "7114d090ca2b20671bb7c5bbb7b1ada579bb2c7ca635eef74c6bb9c09dc29cbd"
+    },
+    {
+     "p": "skills/mobility_duelist_04/frame_04.png",
+     "s": 22754,
+     "h": "d25eb37ef92a4b139ccfd2ada0fbeb6d4ddce4955c30785e2fbcd9f552ecd890"
+    },
+    {
+     "p": "skills/mobility_duelist_04/frame_05.png",
+     "s": 19184,
+     "h": "e965dc60c0ff7d43c6b3e64e6d67a5120507dde12ff027ea37f6c03d4a7a0e61"
+    },
+    {
+     "p": "skills/mobility_duelist_04/frame_02.png",
+     "s": 22767,
+     "h": "cba4c83b9e4b610187b084acef34ec5d3145eaa57bbfe04481fdcfae54e34cdd"
+    },
+    {
+     "p": "skills/spirit_binder_03/frame_08.png",
+     "s": 14908,
+     "h": "e997046e894381c780246d217a54cdb98fdad9891c3614ecd1b5e62765c777bf"
+    },
+    {
+     "p": "skills/spirit_binder_03/frame_01.png",
+     "s": 17982,
+     "h": "59cae78ca21399ac9280bbda57b803f4a4ccf662e91d5e0ff2a184661938344d"
+    },
+    {
+     "p": "skills/spirit_binder_03/frame_06.png",
+     "s": 14878,
+     "h": "16fa99b4d7e2015e0eb885971459c5265dc8ba48f3daae1fe387c3ae113e0be5"
+    },
+    {
+     "p": "skills/spirit_binder_03/skill.json",
+     "s": 1196,
+     "h": "949e29710c8271460d612c8171cd8149b9c3312c7769d25a12a5daa4d71666f1"
+    },
+    {
+     "p": "skills/spirit_binder_03/frame_07.png",
+     "s": 13576,
+     "h": "bef5e3dad2dd34bc52304bd711ed40b72d38e69537538af48aea6f27cbfff891"
+    },
+    {
+     "p": "skills/spirit_binder_03/frame_03.png",
+     "s": 22871,
+     "h": "24b84cd90bb2261cab60f10b37f8e20ba739b9b9d887885ea3405a67e68d8443"
+    },
+    {
+     "p": "skills/spirit_binder_03/frame_04.png",
+     "s": 21377,
+     "h": "7ba202c0e436e56e4065d057ea41f19a2574e2c75312737beae57e276e340a4a"
+    },
+    {
+     "p": "skills/spirit_binder_03/frame_05.png",
+     "s": 17965,
+     "h": "5cb95234c72415f3715886fb9a7f3da8768a9c56ee9ac57fab7ed482378fb6f5"
+    },
+    {
+     "p": "skills/spirit_binder_03/frame_02.png",
+     "s": 21637,
+     "h": "babb83b35edb2b1439d9ec20ed995ec23b9cd052a0c7151cbc9ca2a331b9a60f"
+    },
+    {
+     "p": "skills/spirit_binder_04/frame_08.png",
+     "s": 14032,
+     "h": "9548112eb4c4a974a343638e69341af4708273bf327434d290950762573a9a0b"
+    },
+    {
+     "p": "skills/spirit_binder_04/frame_01.png",
+     "s": 16747,
+     "h": "5c3bc31f188299adadd5dddbae01812cad31f7b979637ce97c0112173fba2961"
+    },
+    {
+     "p": "skills/spirit_binder_04/frame_06.png",
+     "s": 14335,
+     "h": "d6c7639e0efa56d0d563ce9a615c45f36facb68824ade0814fa3ef96aa1acd40"
+    },
+    {
+     "p": "skills/spirit_binder_04/skill.json",
+     "s": 1196,
+     "h": "9f404aec69fd603ffc51e36a781a06907ef7072d9e25c7bae167f8adfb6b28bc"
+    },
+    {
+     "p": "skills/spirit_binder_04/frame_07.png",
+     "s": 12567,
+     "h": "a1aad89eb5a9c7c1cce5c5156a0140a90442710bcbe7066fe66faae9f66c646a"
+    },
+    {
+     "p": "skills/spirit_binder_04/frame_03.png",
+     "s": 21280,
+     "h": "24e7f440e7250723eff0b6669b667dd97c9e79a7e7ef94ec2522ba4c82e80516"
+    },
+    {
+     "p": "skills/spirit_binder_04/frame_04.png",
+     "s": 20163,
+     "h": "e538688e19259c14a0bbc5bfbb60fc27f9e2327a0a64657c0753222d2bdc4324"
+    },
+    {
+     "p": "skills/spirit_binder_04/frame_05.png",
+     "s": 17061,
+     "h": "2cc64dc5e040ce72ca1f62a4d1266ada9f2f8bb90afac6aa20bd2365663b8b02"
+    },
+    {
+     "p": "skills/spirit_binder_04/frame_02.png",
+     "s": 20114,
+     "h": "fdd25d181db27e67dd6e4b12241f1708b9b0c84ec65cf2edfe0f2e24705000e3"
+    },
+    {
+     "p": "skills/guardian_protector_01/frame_08.png",
+     "s": 14107,
+     "h": "8dd26ea9b1b8c89169ef12e3b81fa9bcdb22917c25894a114dc56ee78f9895ea"
+    },
+    {
+     "p": "skills/guardian_protector_01/frame_01.png",
+     "s": 17043,
+     "h": "15ee568f2065de174346725a72673c4158301dfc548a3b9ab184e51070dc2781"
+    },
+    {
+     "p": "skills/guardian_protector_01/frame_06.png",
+     "s": 14193,
+     "h": "84987a91e657dbc6c90e4f476df847450826b380c99aebd6efafdf1f8994e707"
+    },
+    {
+     "p": "skills/guardian_protector_01/skill.json",
+     "s": 1269,
+     "h": "4918a3b38709ae6bc87269a761aec9b87d39ce5a7b08c38fce854f2d329aff2f"
+    },
+    {
+     "p": "skills/guardian_protector_01/frame_07.png",
+     "s": 12837,
+     "h": "d3059445834c7359394d27f7fd10a38ff155d237e633e99da87523725960f157"
+    },
+    {
+     "p": "skills/guardian_protector_01/frame_03.png",
+     "s": 21299,
+     "h": "5094b51f54f6e0f761c7dd80073fc542ef2289600704742ec22dc30e46df17f4"
+    },
+    {
+     "p": "skills/guardian_protector_01/frame_04.png",
+     "s": 20000,
+     "h": "81b74e235a8817d1267ef1f6f604d86791cb1a65a6a2a03b0ae62fb6c3dddee7"
+    },
+    {
+     "p": "skills/guardian_protector_01/frame_05.png",
+     "s": 16928,
+     "h": "f4f7a93a99fe9916877887593042a84c127f4c53c8294099f1c0a05cdf8fbdcb"
+    },
+    {
+     "p": "skills/guardian_protector_01/frame_02.png",
+     "s": 19932,
+     "h": "6853116626b5f98ebb28a70a4e9532220b9a230402be8813787d7acee089b75f"
+    },
+    {
+     "p": "skills/guardian_protector_03/frame_08.png",
+     "s": 14293,
+     "h": "17546a6d9a58a9520c7a856d4c4781de1be2c219d8e058b0b6836c70c10aa3a8"
+    },
+    {
+     "p": "skills/guardian_protector_03/frame_01.png",
+     "s": 16863,
+     "h": "d4f586e7c70a6f2fda37e0e154741be3c7d461ac1555d5c845ae2237eab3e4db"
+    },
+    {
+     "p": "skills/guardian_protector_03/frame_06.png",
+     "s": 14327,
+     "h": "d48bb08722a4759b220c34074f310705171817f4ac98177f8ea6ec7eb561493b"
+    },
+    {
+     "p": "skills/guardian_protector_03/skill.json",
+     "s": 1265,
+     "h": "8716c468ba3bbaabf5368183623648bb36728bef2d68969bf229f245d7cbd53a"
+    },
+    {
+     "p": "skills/guardian_protector_03/frame_07.png",
+     "s": 12790,
+     "h": "171394d0aea8ae755b4b2fa43033a452210e67058cf1fbe2b4b9e50f6a2c42a7"
+    },
+    {
+     "p": "skills/guardian_protector_03/frame_03.png",
+     "s": 21093,
+     "h": "027ea16c05d22368511ba933cf8e87e7469dc90a78b528814f82c5cc80db8ed6"
+    },
+    {
+     "p": "skills/guardian_protector_03/frame_04.png",
+     "s": 19938,
+     "h": "45fcabff791b391f6b40acd1e4c2ab6f2ef2d3a209edc0fbc42af3bff7c313ef"
+    },
+    {
+     "p": "skills/guardian_protector_03/frame_05.png",
+     "s": 17052,
+     "h": "ba53e9b0f7e1e139fcc64f99eb3b7cdb32ea604e338234a2a9f6cc3bc828b66f"
+    },
+    {
+     "p": "skills/guardian_protector_03/frame_02.png",
+     "s": 19896,
+     "h": "5ec0f0ff666f0dc0a717eb2a9efe6e5a1dd959935ea351fb1325595787364564"
+    },
+    {
+     "p": "skills/guardian_protector_04/frame_08.png",
+     "s": 14035,
+     "h": "af5db3f1867d6182c7b76b2a5a22094fdb1e0e4f790f2efc02a7d408692a36c1"
+    },
+    {
+     "p": "skills/guardian_protector_04/frame_01.png",
+     "s": 16757,
+     "h": "09bf99626af1cf31b3d7c12d97f3803553bd4108a586ba4117952098ae8e6ff6"
+    },
+    {
+     "p": "skills/guardian_protector_04/frame_06.png",
+     "s": 13958,
+     "h": "cb6a4c8a0e23a6f02c19b001c04b86745dd5c3f278edc481b141e79660c72cd6"
+    },
+    {
+     "p": "skills/guardian_protector_04/skill.json",
+     "s": 1268,
+     "h": "7d965b50e654cf9bed8e248d1445b1211052ff36bb3be29e5afa72ccce0c6305"
+    },
+    {
+     "p": "skills/guardian_protector_04/frame_07.png",
+     "s": 12663,
+     "h": "72b09994e66c68be5f0d587dba3cd67c238c7d9278ae255f9425350c5051f810"
+    },
+    {
+     "p": "skills/guardian_protector_04/frame_03.png",
+     "s": 20867,
+     "h": "705332dd3da6c965793dfe0a05f5475f9cf5b458d097870109f13fadff07f07a"
+    },
+    {
+     "p": "skills/guardian_protector_04/frame_04.png",
+     "s": 19606,
+     "h": "b938d6c76a3928ab25c5a85bcc5d363d2905e100cf49723c9f38a1d16f35dd29"
+    },
+    {
+     "p": "skills/guardian_protector_04/frame_05.png",
+     "s": 16699,
+     "h": "1204ab7b0b0c4ca569481dd0f3eda22279ea9c1b704969503047d2daf4401f9a"
+    },
+    {
+     "p": "skills/guardian_protector_04/frame_02.png",
+     "s": 19645,
+     "h": "ca81722c53588048caa6a09f444d10d8427747ad167a232771c98016a9e22dfc"
+    },
+    {
+     "p": "skills/spirit_binder_01/frame_08.png",
+     "s": 19102,
+     "h": "aee4cf116fc1d8bcb419168d76af865d925f404a8afcf08a2e065bea7619a61a"
+    },
+    {
+     "p": "skills/spirit_binder_01/frame_01.png",
+     "s": 23308,
+     "h": "6a0c6680a9f5319ac7c6b6697a36db14da93de80449ef8b7b6f7994594b62bb0"
+    },
+    {
+     "p": "skills/spirit_binder_01/frame_06.png",
+     "s": 19536,
+     "h": "deeb0cc7bf9b391f69272d984c76e56f547a2702896ae5834c70d8d328382ddb"
+    },
+    {
+     "p": "skills/spirit_binder_01/skill.json",
+     "s": 1204,
+     "h": "d5efce3ff61ae801543fe249a03f420b6452ac696d8436ffc55ea8b2c2f40613"
+    },
+    {
+     "p": "skills/spirit_binder_01/frame_07.png",
+     "s": 17504,
+     "h": "e3227b37725fc3468644f75435074c111c6e47a33902427916fefef4f27ad7ff"
+    },
+    {
+     "p": "skills/spirit_binder_01/frame_03.png",
+     "s": 27639,
+     "h": "583a2766af2be30a4671cbe5e9827f8270e019520052d818b17246956085fe93"
+    },
+    {
+     "p": "skills/spirit_binder_01/frame_04.png",
+     "s": 26205,
+     "h": "b544e8e4cfdf397034bc60cf0039ea94e2147e0244e2481661af1d1512f9b02e"
+    },
+    {
+     "p": "skills/spirit_binder_01/frame_05.png",
+     "s": 22742,
+     "h": "3d0eab71c8e601e85c62e5d0df20a1538f81540f440d7fd2537be37f06973582"
+    },
+    {
+     "p": "skills/spirit_binder_01/frame_02.png",
+     "s": 26097,
+     "h": "a93cdbb353f408db804156398629a24ad2bd21fcc2308a0fab5c1f4859e0a5cd"
+    },
+    {
+     "p": "skills/healing_support_02/frame_08.png",
+     "s": 13738,
+     "h": "5671a50e95704695160a834ce2aca87fbdc0e777afabf50dd507294f153e6ca0"
+    },
+    {
+     "p": "skills/healing_support_02/frame_01.png",
+     "s": 16635,
+     "h": "31249075f0e07175c914bbfc0568469dbd63cd3ff26ab6e71f08b716bcad9861"
+    },
+    {
+     "p": "skills/healing_support_02/frame_06.png",
+     "s": 13903,
+     "h": "646c602e05e61894a192338c6217b019bf092ed7e6f57284c8bed40f092ac55e"
+    },
+    {
+     "p": "skills/healing_support_02/skill.json",
+     "s": 1203,
+     "h": "0d5bc1879c2a8d175ec36bbda1fea05fbd5e438a92597ebbdbdb2b0bbcfb62c4"
+    },
+    {
+     "p": "skills/healing_support_02/frame_07.png",
+     "s": 12351,
+     "h": "e202d1dea5dceb1bd810f6b0399469a3156adc74e51bc857b2db5879e285bde1"
+    },
+    {
+     "p": "skills/healing_support_02/frame_03.png",
+     "s": 20546,
+     "h": "f0c953152369b9e8bf6c71cb72428680c80299fa7c3a5d21258716095cac25cd"
+    },
+    {
+     "p": "skills/healing_support_02/frame_04.png",
+     "s": 19629,
+     "h": "aae02ec4255c8db86810f0ac539f61c813c1af43c65a3d3b0f00d5f931e104b9"
+    },
+    {
+     "p": "skills/healing_support_02/frame_05.png",
+     "s": 16953,
+     "h": "6b4e407c487592fa3c63aadc4c80d6ab2907d5a76fceb4d4d517bf59bee8fda2"
+    },
+    {
+     "p": "skills/healing_support_02/frame_02.png",
+     "s": 19636,
+     "h": "7ab3f8c186415fb2623f72328903533d1cbd5ee3e56fee40b05f2de505c78eaa"
+    },
+    {
+     "p": "skills/mobility_duelist_03/frame_08.png",
+     "s": 15098,
+     "h": "a794608fb519e58b8025149b88884a2e139a70ae446bdb210424673d1edcfb07"
+    },
+    {
+     "p": "skills/mobility_duelist_03/frame_01.png",
+     "s": 17923,
+     "h": "59ac32bd446c52a4fa5149c981734965602732d81b6367e21e8160e8a6eddc04"
+    },
+    {
+     "p": "skills/mobility_duelist_03/frame_06.png",
+     "s": 14947,
+     "h": "31cb444672fd5c453fd45a290640ce0306d8e1debe587e9a81972dfc34cf5b53"
+    },
+    {
+     "p": "skills/mobility_duelist_03/skill.json",
+     "s": 1253,
+     "h": "8cc1bdd5c1ed9a4097d920aee8ae081700c31b3f714e2e8e8421849461aec790"
+    },
+    {
+     "p": "skills/mobility_duelist_03/frame_07.png",
+     "s": 13729,
+     "h": "5232c9540b7e1a3e4117a140f3da65520d0d5ccd8c89700cb8ad34c9df898e01"
+    },
+    {
+     "p": "skills/mobility_duelist_03/frame_03.png",
+     "s": 22332,
+     "h": "343eb0d2bc56c0636627e331b542058b71528dce3d4b412def77fbc02da78e5b"
+    },
+    {
+     "p": "skills/mobility_duelist_03/frame_04.png",
+     "s": 21181,
+     "h": "020eb164785bbd6c06299dca8f90f27d20f990c71f1410c58c56edb8dd892bff"
+    },
+    {
+     "p": "skills/mobility_duelist_03/frame_05.png",
+     "s": 17376,
+     "h": "4c7de4ebd6cc7c3b1dee236826f084e327dac419a8b5380df688c3d6d3de629b"
+    },
+    {
+     "p": "skills/mobility_duelist_03/frame_02.png",
+     "s": 20954,
+     "h": "aa44a39b9701b83a87001a02ff9e24e5f74b2e7b412b4d8e95232e83bc0f490f"
+    },
+    {
+     "p": "skills/guardian_protector_02/frame_08.png",
+     "s": 15647,
+     "h": "1e922d0ea5e10004fa5d9292bde003ffeef68d5c52e056c966354e0b3a73a99f"
+    },
+    {
+     "p": "skills/guardian_protector_02/frame_01.png",
+     "s": 18458,
+     "h": "1bef6cd2ca033bab7b079415410f6a94ec10236a12687005cdca9384a24ff2a0"
+    },
+    {
+     "p": "skills/guardian_protector_02/frame_06.png",
+     "s": 15150,
+     "h": "58a31f1cb473838870101625fc6eaebb7646dcbdfa6c5d45caa896bffbcd0289"
+    },
+    {
+     "p": "skills/guardian_protector_02/skill.json",
+     "s": 1255,
+     "h": "6d2e7a7561562f99c66023fc19f405181898e648f05352cc37cb72c341112e68"
+    },
+    {
+     "p": "skills/guardian_protector_02/frame_07.png",
+     "s": 14066,
+     "h": "87eb7f8155f5cda9284ececbc841a000f558486dcdda6ac1e2dac22f4fc54b9f"
+    },
+    {
+     "p": "skills/guardian_protector_02/frame_03.png",
+     "s": 22596,
+     "h": "1909c07e5ae4d979c5d26ccfe00202b74e71326b561b15d3e1b6c28751c947af"
+    },
+    {
+     "p": "skills/guardian_protector_02/frame_04.png",
+     "s": 21237,
+     "h": "c7201b43d36343254413789901c3b05f9537bb0d7e2ad9c358b515f58163e286"
+    },
+    {
+     "p": "skills/guardian_protector_02/frame_05.png",
+     "s": 18168,
+     "h": "383773816f5722a9e62dc6045f46b4afc675e2bf8f2608ae0c49c047b84dee9e"
+    },
+    {
+     "p": "skills/guardian_protector_02/frame_02.png",
+     "s": 21429,
+     "h": "1116c6dcb2235734cb22a035a86313190594b647305beeeea07fd943dbeab2db"
+    },
+    {
+     "p": "skills/spirit_binder_02/frame_08.png",
+     "s": 15655,
+     "h": "f9801eb07c7e7b76bc93e4c42f5503cc8f1630a4f59b8dbaa61eae1a5fcd62a1"
+    },
+    {
+     "p": "skills/spirit_binder_02/frame_01.png",
+     "s": 18254,
+     "h": "cc7f321a3af7d66c8f639ae848e38e0c2b5862c76d723ef67ba13b9bfb3c37c0"
+    },
+    {
+     "p": "skills/spirit_binder_02/frame_06.png",
+     "s": 15112,
+     "h": "9fc7ef53ef3b382c03eee8370f35d198bad77e25f54e9fec9569ace226201197"
+    },
+    {
+     "p": "skills/spirit_binder_02/skill.json",
+     "s": 1204,
+     "h": "7908beaf399f2b7ba892389b498c9d27ac8e81ac8b00dbfc4687f1c2ebf2d1c4"
+    },
+    {
+     "p": "skills/spirit_binder_02/frame_07.png",
+     "s": 13889,
+     "h": "6add1137930b0362a40053eee8adcabf03a1906f9102f99bfc174ee957e03c97"
+    },
+    {
+     "p": "skills/spirit_binder_02/frame_03.png",
+     "s": 22764,
+     "h": "0b53d81aa3ca5aefe7daec46192008909c2b02c7af40fa6aa4c943b432b3ff92"
+    },
+    {
+     "p": "skills/spirit_binder_02/frame_04.png",
+     "s": 21667,
+     "h": "45a6a16d4192cd4196e22e6187f325e99ba6e739368228a2a9fc35b1d18ead22"
+    },
+    {
+     "p": "skills/spirit_binder_02/frame_05.png",
+     "s": 18271,
+     "h": "46d7ba85665357d8ba9c2e58be58b72b001433446d49282748d1409bc11066ea"
+    },
+    {
+     "p": "skills/spirit_binder_02/frame_02.png",
+     "s": 21306,
+     "h": "47be85e758388ab9f5b6ae09bd013dc1994bbf86fe9f2768ec3121f009ca1979"
+    },
+    {
+     "p": "skills/mobility_duelist_02/frame_08.png",
+     "s": 15015,
+     "h": "d207cc29286769f77c8e567b2f65bf402ad573daba94e6cb07b8d07d984ba4e8"
+    },
+    {
+     "p": "skills/mobility_duelist_02/frame_01.png",
+     "s": 17894,
+     "h": "774e2e71b725e2f7a6f8d1785c368cba3d740fc015e8257c18ab87d6a02d8b20"
+    },
+    {
+     "p": "skills/mobility_duelist_02/frame_06.png",
+     "s": 14798,
+     "h": "0adb41cff73f838cd7ecee4c68551a6afb08e9a66eecbb9732cb09890b5d927a"
+    },
+    {
+     "p": "skills/mobility_duelist_02/skill.json",
+     "s": 1243,
+     "h": "4a8653e38ec612f1591761db5dacd4b7cc6d8fb46bbde201345705a2a94cbf89"
+    },
+    {
+     "p": "skills/mobility_duelist_02/frame_07.png",
+     "s": 13571,
+     "h": "b2a0c6019e12cb0a55a45a013a0fded5f2cffe4c3feb4b77ae69becfbce3cb5a"
+    },
+    {
+     "p": "skills/mobility_duelist_02/frame_03.png",
+     "s": 22703,
+     "h": "32f861916ffabcd22fde58a9f5e6e4c9d1146110cc54e3b62d1994739b34b0fe"
+    },
+    {
+     "p": "skills/mobility_duelist_02/frame_04.png",
+     "s": 21098,
+     "h": "553843e149b03096b24a5451380c326931163a4900029ee2207e227dad889396"
+    },
+    {
+     "p": "skills/mobility_duelist_02/frame_05.png",
+     "s": 17179,
+     "h": "51629ef7a985ad255d8eb53aa69386dc86426ebe44d1d5640c4002518f771f88"
+    },
+    {
+     "p": "skills/mobility_duelist_02/frame_02.png",
+     "s": 21558,
+     "h": "abeb911e531309857c3a2aa538ecac99998398d0310ce5c2b508f515afd804dc"
+    },
+    {
+     "p": "skills/healing_support_04/frame_08.png",
+     "s": 14640,
+     "h": "6db624bd5dc3c59192fa846d9908a400069e3d799846009bdcb2e7146f8f82c8"
+    },
+    {
+     "p": "skills/healing_support_04/frame_01.png",
+     "s": 17649,
+     "h": "aa0cf65ec5b67b66abc31ff972eb5200206fdb6229894ae68f2666a2fb11bc17"
+    },
+    {
+     "p": "skills/healing_support_04/frame_06.png",
+     "s": 14701,
+     "h": "9bb8f8180759b936c1de74f4b2154da8124c67713f9f5458ca1aff5fb04460a7"
+    },
+    {
+     "p": "skills/healing_support_04/skill.json",
+     "s": 1224,
+     "h": "74f0fbc959e8c86367abf2882ac4c9ffd95cdc53a5d884102316a2c7b519bfb8"
+    },
+    {
+     "p": "skills/healing_support_04/frame_07.png",
+     "s": 13367,
+     "h": "78fd3e21775bd3be50d88f7d96c8927f22d67a56236e54ae697ceed8b752b6f9"
+    },
+    {
+     "p": "skills/healing_support_04/frame_03.png",
+     "s": 21308,
+     "h": "f00cae29f72a4ecfc5337e521a77b6e86595b3803e907e7bd1a029837f172abb"
+    },
+    {
+     "p": "skills/healing_support_04/frame_04.png",
+     "s": 19984,
+     "h": "2356e1175340da55665189638598a5a1666b252caed0ffaea17bd3c9e0b6a68b"
+    },
+    {
+     "p": "skills/healing_support_04/frame_05.png",
+     "s": 17467,
+     "h": "5c907b1731a1654df19c53a2bbf320a989601465e9d06b92ba7c25ccf5e32835"
+    },
+    {
+     "p": "skills/healing_support_04/frame_02.png",
+     "s": 20450,
+     "h": "d545e05045dd32ffb03dd066a75f05dc29d6131db7a9ba94ad66315e89e0126d"
+    },
+    {
+     "p": "skills/healing_support_01/frame_08.png",
+     "s": 14671,
+     "h": "805e5e80d66314fb97f287efcbb735e83ea7c9299d38ae292ecdcb9278070ff3"
+    },
+    {
+     "p": "skills/healing_support_01/frame_01.png",
+     "s": 17050,
+     "h": "db0a7d45cc585e586d8b255579c9132dbdc158f08e120c81d7de5f416a0bdc28"
+    },
+    {
+     "p": "skills/healing_support_01/frame_06.png",
+     "s": 14393,
+     "h": "126ae4f339e8a4bd1fa37c8cf6906590c957c9e4a64e3b9124e1998562ac0c03"
+    },
+    {
+     "p": "skills/healing_support_01/skill.json",
+     "s": 1222,
+     "h": "62d3ed53bc5c4c6464b25e501ef7e2f7dee3e90dfde7cb8159e5063785a415d0"
+    },
+    {
+     "p": "skills/healing_support_01/frame_07.png",
+     "s": 13246,
+     "h": "b16da75ea8d9375ae3969c3f30f8e4544262771baca5466e05d02cc1ca304131"
+    },
+    {
+     "p": "skills/healing_support_01/frame_03.png",
+     "s": 20971,
+     "h": "9f6b6ee5b9d9dfeacc3f32e2f39e65ba7861da1c89927ad9002ac9a8757ea5df"
+    },
+    {
+     "p": "skills/healing_support_01/frame_04.png",
+     "s": 20160,
+     "h": "ead33c757ae16795a12745f66fbe2c93de1da6c8824b9bbec348a9457fc5d2b5"
+    },
+    {
+     "p": "skills/healing_support_01/frame_05.png",
+     "s": 17236,
+     "h": "9dc4b389a1c8e04771101a32c40a89fc61bca42056333a1d1ad3efc9262e59b2"
+    },
+    {
+     "p": "skills/healing_support_01/frame_02.png",
+     "s": 20053,
+     "h": "1d1db50195504fcf44f1b1bdd42ca1f796f94341f8900d1b019de0d3b043ec87"
+    },
+    {
+     "p": "audio/healing_support_01.wav",
+     "s": 15038,
+     "h": "eecdd3f27cef1cc033e347ea0bce121371900dc8c665fdfcdb0569cde7b52a18"
+    },
+    {
+     "p": "audio/healing_support_03.wav",
+     "s": 15038,
+     "h": "8eeb8bdc498d8ce28b924964265f36e6cb0e950bf51553a4549b903a7d77e7c3"
+    },
+    {
+     "p": "audio/guardian_protector_01.wav",
+     "s": 15038,
+     "h": "a6affe449bf31f419bcc06ff12266e851dd2b5bbf87d36dee5396d0a8610dd2a"
+    },
+    {
+     "p": "audio/spirit_binder_04.wav",
+     "s": 15038,
+     "h": "3b9da013ff5cda150dfdc9bc57d3ceb721c21fbc05fcac415ce9127520ae7479"
+    },
+    {
+     "p": "audio/guardian_protector_02.wav",
+     "s": 15038,
+     "h": "f46c8313fe94d2351b25ee9461854b55a05a65807d0ef6f2039bf117be7fe1ee"
+    },
+    {
+     "p": "audio/guardian_protector_04.wav",
+     "s": 15038,
+     "h": "8cefdfcc71d50bd615322a38946365959fa2b5c774a7704b23e9bfe70ca9fff6"
+    },
+    {
+     "p": "audio/healing_support_04.wav",
+     "s": 15038,
+     "h": "baf9ffd3b004585867ca1f7155ab658ec6b6aeb979908abef4f7bbc2ec7fbe48"
+    },
+    {
+     "p": "audio/mobility_duelist_01.wav",
+     "s": 15038,
+     "h": "56b8db6f6d4bb2c11cfe3dae002124a5f697b537d21deeeccc7286493e52a031"
+    },
+    {
+     "p": "audio/healing_support_02.wav",
+     "s": 15038,
+     "h": "26c312523f3ef95c5993b88baaff5be04d856966bced9c99fff1f95a3c9a7bdd"
+    },
+    {
+     "p": "audio/spirit_binder_02.wav",
+     "s": 15038,
+     "h": "0fd7f4283e9343c8f188d2d5df94fc40081e57a8930803dd7c7a1b5d4388b69e"
+    },
+    {
+     "p": "audio/mobility_duelist_02.wav",
+     "s": 15038,
+     "h": "7343cb2aece2997aaad4f8c86de1324a13781be1e08a1227f62fcf3dd6fee0de"
+    },
+    {
+     "p": "audio/spirit_binder_03.wav",
+     "s": 15038,
+     "h": "cda39475136f0006f25063334f2d25e18ea27ce8a6e5bfc611ec43222b03cd8d"
+    },
+    {
+     "p": "audio/spirit_binder_01.wav",
+     "s": 15038,
+     "h": "e700e51ab6286ceb086e7fe7e9b59c0d375547c9d4e9422df909611c72a5978e"
+    },
+    {
+     "p": "audio/mobility_duelist_03.wav",
+     "s": 15038,
+     "h": "69dc4ad6e7d1e69ca08781c345a5b18e8e64e38520570d354f41083b2d8e787a"
+    },
+    {
+     "p": "audio/guardian_protector_03.wav",
+     "s": 15038,
+     "h": "2dd29499c41a9103e16e07b383b073e7e8a425778628a445ba96899e22ca4377"
+    },
+    {
+     "p": "audio/mobility_duelist_04.wav",
+     "s": 15038,
+     "h": "7229ac5b3f42b2c9e099fd54431f0d5c8ae2ff557aeb62345ca3f61f6e678fd7"
+    },
+    {
+     "p": "icons/spirit_binder_04_icon.png",
+     "s": 9260,
+     "h": "f68d840cacf1b353f6e4b1def1bbe52fb9a4ddeca5bff09689b0c20247c9682a"
+    },
+    {
+     "p": "icons/mobility_duelist_03_icon.png",
+     "s": 9079,
+     "h": "f1d2c2f22feef216160870572d5fd6c4dfda81f72d83b97c9d048fbf81ad0f71"
+    },
+    {
+     "p": "icons/healing_support_03_icon.png",
+     "s": 7525,
+     "h": "4ddcd74f34e9a06c6df4ff950c4fb28a1d4a4f6540caae1217abac71093aac72"
+    },
+    {
+     "p": "icons/healing_support_04_icon.png",
+     "s": 7149,
+     "h": "67f040e9ee80e0045676f2b9e9a90b4c99f9a007357962876f36d8663e18bff3"
+    },
+    {
+     "p": "icons/spirit_binder_02_icon.png",
+     "s": 6425,
+     "h": "4be11b0af1c4b6c6456f376cb2e2c3e5f404697d8be294b02bcb1cbd06380d06"
+    },
+    {
+     "p": "icons/spirit_binder_01_icon.png",
+     "s": 9092,
+     "h": "57c50d35b51395df83dfc8b9784a80fd09808b9eee86f26d754e6acd0bd85971"
+    },
+    {
+     "p": "icons/mobility_duelist_02_icon.png",
+     "s": 7260,
+     "h": "b9b2d66d00b7bc663b7368bff7e1831e9468efa440bbdf442ef9f27e1224ce20"
+    },
+    {
+     "p": "icons/mobility_duelist_01_icon.png",
+     "s": 7373,
+     "h": "b436ea71356041b2417e5eb3941bbe69f7f7c530aa1a8c02064c55163a916bbe"
+    },
+    {
+     "p": "icons/guardian_protector_01_icon.png",
+     "s": 10862,
+     "h": "9452ff057162190e07304ed4dfa384f72809058a126f4be4969549150da8ba60"
+    },
+    {
+     "p": "icons/guardian_protector_02_icon.png",
+     "s": 10157,
+     "h": "6f7a6661505da4f7d5b194bff12901e95f3b2b3ed085c936287f193dd05b2327"
+    },
+    {
+     "p": "icons/healing_support_01_icon.png",
+     "s": 10749,
+     "h": "fdaf3a3e4af5e772580fec63538b2a75c8d912751d1a65fc34c0172710ffeb54"
+    },
+    {
+     "p": "icons/mobility_duelist_04_icon.png",
+     "s": 7140,
+     "h": "f444da979100673f51cf8fb68f2bd27f6afb9e69a6cc7ffcf155955716d09421"
+    },
+    {
+     "p": "icons/guardian_protector_03_icon.png",
+     "s": 10775,
+     "h": "8448e202cc8514eb86c78e52acc26669619ec3ebc97dc98df7488da6097b947b"
+    },
+    {
+     "p": "icons/guardian_protector_04_icon.png",
+     "s": 9357,
+     "h": "58b35d2477bb26c36bfdfeb40ec79ad223c3d8c87b3a95b386020070b6e8803b"
+    },
+    {
+     "p": "icons/healing_support_02_icon.png",
+     "s": 9448,
+     "h": "f0ce93b375d3d201359b34e15234d274c04b786091171361bd66dd91f0962965"
+    },
+    {
+     "p": "icons/spirit_binder_03_icon.png",
+     "s": 5932,
+     "h": "0bacb56aa4290eb69a8509419e1711cdb26307aa7f1a7dca343aace2d8584f20"
+    },
+    {
+     "p": "spritesheets/mobility_duelist_02_sheet.png",
+     "s": 105645,
+     "h": "aa930bcf61ac4d91c48ab9b8596de64bf4c84875bc556be8c504828b16168d0b"
+    },
+    {
+     "p": "spritesheets/spirit_binder_04_sheet.png",
+     "s": 100412,
+     "h": "a55ca23d6f5b679a1a7b28100b17198a0ba627717da89e70df44b8a24ac25a19"
+    },
+    {
+     "p": "spritesheets/spirit_binder_01_sheet.png",
+     "s": 156604,
+     "h": "0164642ccc9a7e69b707a761b01062ecba52938b5bac31d1f06c5c52e02166d5"
+    },
+    {
+     "p": "spritesheets/guardian_protector_04_sheet.png",
+     "s": 98171,
+     "h": "4fe2874b0fc53725e69f4cce108b056e41d3513fd7c5234e3a8626a181bf7fd3"
+    },
+    {
+     "p": "spritesheets/mobility_duelist_03_sheet.png",
+     "s": 104660,
+     "h": "918842e0697dac9732b078ce3bfad31a6c1057e87c344a036e98ef73d9984c50"
+    },
+    {
+     "p": "spritesheets/healing_support_03_sheet.png",
+     "s": 105627,
+     "h": "d366a9c5a2de5c1e42ba4c8b6b6c194196d80affcfc049ce90bd21412b13b633"
+    },
+    {
+     "p": "spritesheets/mobility_duelist_01_sheet.png",
+     "s": 104390,
+     "h": "41c88c498095d98a92c73db97797033289373a536b60d27336daef0167785c2a"
+    },
+    {
+     "p": "spritesheets/spirit_binder_03_sheet.png",
+     "s": 110210,
+     "h": "2ff95def8c44f95f660d3a983c7a85704761771e1ba8742e0d3c480cdb9bb7cb"
+    },
+    {
+     "p": "spritesheets/spirit_binder_02_sheet.png",
+     "s": 115163,
+     "h": "a6603b55819b5716383433c0f9c9d0b8741ddcccf93606f9826027ecdd269a86"
+    },
+    {
+     "p": "spritesheets/healing_support_04_sheet.png",
+     "s": 114752,
+     "h": "c143caeebe244ad69192bac8780cc9c281e2a02998306b9216e77158b8c7a88a"
+    },
+    {
+     "p": "spritesheets/guardian_protector_03_sheet.png",
+     "s": 100333,
+     "h": "f357c13f8160d7ad02962cc238d49fcb858b99115928b25fd613b0b180235b9f"
+    },
+    {
+     "p": "spritesheets/healing_support_02_sheet.png",
+     "s": 97561,
+     "h": "47941a331b697f066493f0d1bdc08dd3e4d5d1c7e81ec45031e8b3891b27a71d"
+    },
+    {
+     "p": "spritesheets/mobility_duelist_04_sheet.png",
+     "s": 128557,
+     "h": "aac52492fcffda77f3da2ef1c278d493d4fec1288011347122a1df07d32f8acf"
+    },
+    {
+     "p": "spritesheets/guardian_protector_01_sheet.png",
+     "s": 100082,
+     "h": "3500b1300c8783c47f1a87ef122ca9e50b0318fe6e4a6ce70ff1395ddab8d441"
+    },
+    {
+     "p": "spritesheets/healing_support_01_sheet.png",
+     "s": 112949,
+     "h": "2b8e8191110ebdb4f125d6e88b05d5a47e09c4a93d86b156a70c0638591ca944"
+    },
+    {
+     "p": "spritesheets/guardian_protector_02_sheet.png",
+     "s": 107603,
+     "h": "87120b7c3f617e7ddcbde2e14d551e9ab3add6771ca7f29e23ddf13fe0acd130"
+    }
+   ]
+  },
+  {
+   "id": "skills_utility_moba",
+   "name": "مؤثرات مساندة بنمط MOBA",
+   "desc": "8 مؤثرات (شرائط حركة) + أيقونات + أصوات + سكربت Canvas",
+   "icon": "🌀",
+   "kind": "skills",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/skills_utility_moba/",
+   "size": 4214955,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "manifest.json",
+     "s": 6262,
+     "h": "f341a8eb78f3adecca674a0f3e87d963daed8203c10a310dc6b8cf832dda65d8"
+    },
+    {
+     "p": "skill_vfx_canvas.js",
+     "s": 1243,
+     "h": "3d06ca5bd24126c66e1920d0f540dd784284203d5f9ba3d96237e737657e9791"
+    },
+    {
+     "p": "frames/sanctuary_dome_07.png",
+     "s": 32243,
+     "h": "4c5daeb0301573ff71e6df4353f0b7d2f652da8bbae5753a1e4bca4da7860e40"
+    },
+    {
+     "p": "frames/wind_dash_01.png",
+     "s": 34748,
+     "h": "a3e9a9f2b65a26a4fd80b0ece8de637c725d4f2e35e978934ac4c646c25452fe"
+    },
+    {
+     "p": "frames/time_field_06.png",
+     "s": 34179,
+     "h": "4f59685afa583554f9edeb336c6d500132c83192fe55803f6e39c715810ede24"
+    },
+    {
+     "p": "frames/gravity_lift_00.png",
+     "s": 29375,
+     "h": "2c591d92d4c5a7ec3757ad42f156e919fda70bf68bd7d67d0bb5fd3ccff557a9"
+    },
+    {
+     "p": "frames/spirit_link_07.png",
+     "s": 41557,
+     "h": "197d701defaf53173333f7d1a2ef2e4bf9d462a366a3253382232d7e3f8cb641"
+    },
+    {
+     "p": "frames/sanctuary_dome_05.png",
+     "s": 32241,
+     "h": "2ac5cb2abd920339d5ad28869c6345d60d9f8ac9e1e9a3625ea428b7674cf422"
+    },
+    {
+     "p": "frames/astral_veil_05.png",
+     "s": 39459,
+     "h": "5b63bf8e8fdd336b5141cae63560199a41aa1b154ad0ca454f20ab2faab5e785"
+    },
+    {
+     "p": "frames/astral_veil_07.png",
+     "s": 39547,
+     "h": "ea3706d5afb90b6f1d719cf5c57429c908c1c8c0fe738a688a640bbc3fdfb4e7"
+    },
+    {
+     "p": "frames/spirit_link_04.png",
+     "s": 42674,
+     "h": "283b847e993401367224cf80f5a4c5aca946492d50fb104dd9924509a86ccb06"
+    },
+    {
+     "p": "frames/cleanse_pulse_07.png",
+     "s": 36602,
+     "h": "4a1a06775ec329776b33c6f42d6148cd28f84d2eda22863882a32b3922a569bc"
+    },
+    {
+     "p": "frames/cleanse_pulse_05.png",
+     "s": 27770,
+     "h": "2307d428b7e798460a3e8b9bb8761952511d716d84be664ee188bfa985b78508"
+    },
+    {
+     "p": "frames/frost_ward_02.png",
+     "s": 29775,
+     "h": "7004aa477666b202df60a4f5bf6c94218ec50be8d2230e7b8ede86d7489e08ca"
+    },
+    {
+     "p": "frames/gravity_lift_05.png",
+     "s": 31739,
+     "h": "69d9e4bcc359f665403de4152f1a777bdcccd153d6532d0e948a438ef093ffd1"
+    },
+    {
+     "p": "frames/astral_veil_03.png",
+     "s": 39491,
+     "h": "14b6dd5f32f32fef8390cc07a95847e97419d722bf75bfd5037f84e252077285"
+    },
+    {
+     "p": "frames/time_field_01.png",
+     "s": 31364,
+     "h": "3abc016f20defd83cec2743c869528d30d5439da1c24165e185c3c43c8df9408"
+    },
+    {
+     "p": "frames/astral_veil_06.png",
+     "s": 39612,
+     "h": "49558627bfed03b87287feb541b355f93603d8af84a4c9fc020e258cfffe16f2"
+    },
+    {
+     "p": "frames/spirit_link_02.png",
+     "s": 41758,
+     "h": "c3f1b0d7a33a1388b9525c11626e3c83410f89e6d971349c78daf8b452526d41"
+    },
+    {
+     "p": "frames/cleanse_pulse_01.png",
+     "s": 26903,
+     "h": "4a9f04e379da5e17e8f2adfb7a089dfa238a3b7e160ce11444b515eddd1c3a67"
+    },
+    {
+     "p": "frames/gravity_lift_06.png",
+     "s": 32780,
+     "h": "47f620d9b224185df31ea0b12a7d1858fbe070529163dff20b2f3c975c48824f"
+    },
+    {
+     "p": "frames/time_field_04.png",
+     "s": 31809,
+     "h": "684b7ca9fb3c8625cf209f789e272d44f88cbc4fd6c7cc1637ab535d43f59469"
+    },
+    {
+     "p": "frames/gravity_lift_04.png",
+     "s": 29447,
+     "h": "294099931c1159260e89443dca0fef8051f7130e67c75d0f86c6a026468bff40"
+    },
+    {
+     "p": "frames/spirit_link_03.png",
+     "s": 42201,
+     "h": "441dabd80b74e59f1d860c15edc8231ab94a9455817e1abaff1b20f7b5187385"
+    },
+    {
+     "p": "frames/cleanse_pulse_02.png",
+     "s": 26347,
+     "h": "c4552f9bd226444db76b44c1d97deea440d92f0f07f78ebb0faa8d359972d737"
+    },
+    {
+     "p": "frames/time_field_05.png",
+     "s": 33601,
+     "h": "383bb5c64de80942cae0bd84fcc2e7a51418fbfd4567a5e305abe45b77e7a2bc"
+    },
+    {
+     "p": "frames/gravity_lift_07.png",
+     "s": 31889,
+     "h": "30320ea5ba0400fce6d6332d12461bdd619dcef354de3f697edf7372bbcbd781"
+    },
+    {
+     "p": "frames/wind_dash_04.png",
+     "s": 33311,
+     "h": "0f7d1d5f38870aac1eed3934874190a76721b7f619ba3bcccdd9baa9dea456d5"
+    },
+    {
+     "p": "frames/wind_dash_03.png",
+     "s": 33391,
+     "h": "7c5f1059e31e22e5891df7b1373cb222f320746e7ed2f635b8b9aba4d3065846"
+    },
+    {
+     "p": "frames/frost_ward_06.png",
+     "s": 26503,
+     "h": "0438d26609502f310221c3533a5944dc85e62d86241f2753869d9595cc23e8ed"
+    },
+    {
+     "p": "frames/cleanse_pulse_00.png",
+     "s": 25349,
+     "h": "855e67c9e1c073de51a40a564fe247521fae530e2f8e0122f29ef75263320562"
+    },
+    {
+     "p": "frames/wind_dash_07.png",
+     "s": 39274,
+     "h": "2616f9a1f20ab5ca08a7e508b56d1ddde53121f00d3dcac5cec6513350e4987b"
+    },
+    {
+     "p": "frames/astral_veil_01.png",
+     "s": 39545,
+     "h": "d04de116fadc1f4c5af0d42aaec8a449d8e4c87b0764130806ffe05ddf5744d2"
+    },
+    {
+     "p": "frames/spirit_link_00.png",
+     "s": 41933,
+     "h": "950fd3bf3519b8a28f13206ee4c43cdd18552073963598ab894908a0151b0f88"
+    },
+    {
+     "p": "frames/cleanse_pulse_03.png",
+     "s": 23870,
+     "h": "8950b1e6a404b32c468967d655a253011256bbde9f9c9da3930a4a71c0ddc316"
+    },
+    {
+     "p": "frames/frost_ward_05.png",
+     "s": 26714,
+     "h": "e54e10551b623566208f94f7e4a072a6f907011eb7a6d988a713854560518807"
+    },
+    {
+     "p": "frames/gravity_lift_03.png",
+     "s": 32048,
+     "h": "19d275fea631f94e00d4716a2ce1c8731a025d4050076ba875aad546d17af695"
+    },
+    {
+     "p": "frames/sanctuary_dome_00.png",
+     "s": 32265,
+     "h": "fd6086e57b03415850755f1fd355af7ee607724911509c3e5195e962ef0fe198"
+    },
+    {
+     "p": "frames/wind_dash_05.png",
+     "s": 39770,
+     "h": "974c09658f81ea52e62ca84ed28eb3eef2b9bea46f3ef2cfe9da6bb1bdaece1e"
+    },
+    {
+     "p": "frames/astral_veil_02.png",
+     "s": 39595,
+     "h": "a1cd3f0d7a81f7ae4262f35abbba75a121ee2beeec8420859b393b97f5ba0cae"
+    },
+    {
+     "p": "frames/frost_ward_03.png",
+     "s": 29597,
+     "h": "14c9b72f2db7d57f65f93a07238fb381670ec6c66e8b016e32f711b7ae64d31b"
+    },
+    {
+     "p": "frames/frost_ward_00.png",
+     "s": 27818,
+     "h": "885074a13c9d86640d253a05e3ca899ff35400b200f5e5d7c75507bcdb24453f"
+    },
+    {
+     "p": "frames/sanctuary_dome_04.png",
+     "s": 32310,
+     "h": "cca14e88ce87d06b483982136281f7795549a2daf716b86a35592c84c0e9a50a"
+    },
+    {
+     "p": "frames/time_field_00.png",
+     "s": 33062,
+     "h": "c30708f03ffb48734ce576f130c229e7ddf1bab0b4b049df987bbe92616788e4"
+    },
+    {
+     "p": "frames/gravity_lift_02.png",
+     "s": 32491,
+     "h": "248945cffa9faed166d4a840edbb481d89d26a84d4cc0e54a22a187d01480a18"
+    },
+    {
+     "p": "frames/cleanse_pulse_06.png",
+     "s": 31924,
+     "h": "4c4543af8a77f1c5db8e1660ce1abfe16904a9879f127a268dcfb45a200f6274"
+    },
+    {
+     "p": "frames/sanctuary_dome_01.png",
+     "s": 33058,
+     "h": "35892e570505d37da57bb9991c8da842ee439c837a65d604ce99ab6abfaa3c6f"
+    },
+    {
+     "p": "frames/spirit_link_06.png",
+     "s": 42351,
+     "h": "be6c839715130819240a3c3bcc6c277b88f43da045d3a3fcdc209bd718f7045b"
+    },
+    {
+     "p": "frames/cleanse_pulse_04.png",
+     "s": 24772,
+     "h": "8a8aadef9e481cb2a2dc5a2fe077b86fef68372a3642a1fd2ff824769e342bf1"
+    },
+    {
+     "p": "frames/sanctuary_dome_06.png",
+     "s": 32050,
+     "h": "312a7e00f5eae98420e555a387aaa2ccc4191d9e0b085014f3e20ab2858f5810"
+    },
+    {
+     "p": "frames/astral_veil_00.png",
+     "s": 39777,
+     "h": "f1dc1657b295aed17eb9438b4ea5f43192973f9e60384af775e6340289b9a2f1"
+    },
+    {
+     "p": "frames/frost_ward_07.png",
+     "s": 26714,
+     "h": "e54e10551b623566208f94f7e4a072a6f907011eb7a6d988a713854560518807"
+    },
+    {
+     "p": "frames/frost_ward_01.png",
+     "s": 29597,
+     "h": "14c9b72f2db7d57f65f93a07238fb381670ec6c66e8b016e32f711b7ae64d31b"
+    },
+    {
+     "p": "frames/sanctuary_dome_02.png",
+     "s": 33111,
+     "h": "3e74e279e531be0e8700630120bda48563144267ce7d28d1cb489fc969494120"
+    },
+    {
+     "p": "frames/wind_dash_02.png",
+     "s": 34115,
+     "h": "7b0020176aed708853917799c3ee50a0dd29d39159e26bb91c3b109459c08109"
+    },
+    {
+     "p": "frames/astral_veil_04.png",
+     "s": 39717,
+     "h": "256aebf654c378e122590cc2713d6b950cc7eb3e4cbed4a55d12144273894de2"
+    },
+    {
+     "p": "frames/time_field_02.png",
+     "s": 30492,
+     "h": "b8ce3667ac68dfb52eff67bbe2a57585811c6b58df6860776bbeff0ae3ee2d35"
+    },
+    {
+     "p": "frames/gravity_lift_01.png",
+     "s": 31736,
+     "h": "6f634779af28b13b714bf9e703ab31098d1f72e7f4c715221a7d3953aefa70e8"
+    },
+    {
+     "p": "frames/time_field_07.png",
+     "s": 33375,
+     "h": "4c82de77341cf414776a71df120769012e50a16ad1f3844148ade7bc0a8793df"
+    },
+    {
+     "p": "frames/sanctuary_dome_03.png",
+     "s": 33053,
+     "h": "25329ad681cef18ac93cd3e9b159c68456915858f6ba9e6677f4028309ae2bf5"
+    },
+    {
+     "p": "frames/time_field_03.png",
+     "s": 30362,
+     "h": "74d10ac74dea737782fe75ec7ba89f25bb638059440aa3dd2df3ef7a43e05e6a"
+    },
+    {
+     "p": "frames/spirit_link_05.png",
+     "s": 42921,
+     "h": "9409b22978749ac93dcbdb2c3cc2e4efe740eaece24d16175987016c8ca352b9"
+    },
+    {
+     "p": "frames/frost_ward_04.png",
+     "s": 27818,
+     "h": "885074a13c9d86640d253a05e3ca899ff35400b200f5e5d7c75507bcdb24453f"
+    },
+    {
+     "p": "frames/wind_dash_06.png",
+     "s": 39937,
+     "h": "96667d9e294add90a4147b3c49a0716c4c8b90cfd784225f2cda7990c6c1e3f9"
+    },
+    {
+     "p": "frames/spirit_link_01.png",
+     "s": 41316,
+     "h": "787b63424ce44d7da237dfd0fe07ee0c691c5feebc6508b92840602e0cabece0"
+    },
+    {
+     "p": "frames/wind_dash_00.png",
+     "s": 34829,
+     "h": "88f2f234e4d27c29f390761f2e036fb39f3e2144cc2f0a9f584aa7fd2fd03747"
+    },
+    {
+     "p": "audio/gravity_lift.wav",
+     "s": 33118,
+     "h": "3298e7673111c74dc99e569513282c6f39e5f556b7a02d0d66aeab17bd176bf1"
+    },
+    {
+     "p": "audio/cleanse_pulse.wav",
+     "s": 33118,
+     "h": "5937bbc96a99fa7eac2012d01bf40f3b16d633146d314bc90239b8b33c336047"
+    },
+    {
+     "p": "audio/spirit_link.wav",
+     "s": 33118,
+     "h": "f344d7c4a41d5e4e42d1b884cc33ced0e5cb3f0553fefdd49e8183fe3fc58745"
+    },
+    {
+     "p": "audio/time_field.wav",
+     "s": 33118,
+     "h": "a3c0219e9f9fa1a14f6af08b1db2851e5397e3b40143ebab4697e26ba02720b9"
+    },
+    {
+     "p": "audio/astral_veil.wav",
+     "s": 33118,
+     "h": "01990381625aae5b884a37e8dd1a2d052715e32f9a741798d8f28e21dc6dab6d"
+    },
+    {
+     "p": "audio/wind_dash.wav",
+     "s": 19888,
+     "h": "32afce6cf23174e1450e22f8bbf32602e81ff7466b16b9d2dcd112d5aa65d4f0"
+    },
+    {
+     "p": "audio/frost_ward.wav",
+     "s": 33118,
+     "h": "83979465178cf6cfddec79f71acad49be4d00d1127607a0c165ede92eae6618a"
+    },
+    {
+     "p": "audio/sanctuary_dome.wav",
+     "s": 33118,
+     "h": "926cd2ce39f9488a0eedb82b26269cf23b3ee97af429634bb4afd1002d328406"
+    },
+    {
+     "p": "icons/astral_veil_icon.png",
+     "s": 15315,
+     "h": "a5cef02dbf1ef0e90d0896df547c1796b6a00710c90bdd1894c5e094a10ba77f"
+    },
+    {
+     "p": "icons/gravity_lift_icon.png",
+     "s": 9882,
+     "h": "7c6669af7e8b314d1f061a1927d81a0d088ccee887723146d061f83444aa6bba"
+    },
+    {
+     "p": "icons/time_field_icon.png",
+     "s": 12917,
+     "h": "f95823b4c7728ca4c1b7d6766e129dc4f35b14946af63ca0b4579b3dce6c92aa"
+    },
+    {
+     "p": "icons/frost_ward_icon.png",
+     "s": 11339,
+     "h": "d16d2879451e346103a02e9632602c79ea049ffada7a4b0285d52ffc2a73d6cf"
+    },
+    {
+     "p": "icons/spirit_link_icon.png",
+     "s": 8223,
+     "h": "e2f115441b6652da17656caa5cca3cf1892e95bc3ca0169a91d6001442047f47"
+    },
+    {
+     "p": "icons/sanctuary_dome_icon.png",
+     "s": 10524,
+     "h": "876fbe6803669006a040c6f0c26d650ad1892b8d0615cfa38be18a87cc2b54f9"
+    },
+    {
+     "p": "icons/wind_dash_icon.png",
+     "s": 13272,
+     "h": "c0927993f20b36fe9cedd7258c00825b64480f8dcffa43c72c4be80a174574d4"
+    },
+    {
+     "p": "icons/cleanse_pulse_icon.png",
+     "s": 6372,
+     "h": "9cbb486ea38ba9888f0d348f7fbc1673ed22205360fdc1176ef330fe74561a00"
+    },
+    {
+     "p": "spritesheets/frost_ward.png",
+     "s": 159869,
+     "h": "4ea8b0497be55a728927638bdd351c224930ab150d964356f298898b62297860"
+    },
+    {
+     "p": "spritesheets/time_field.png",
+     "s": 239455,
+     "h": "4c8bc84df79ffc21bbe7227637e914e992f726670b94fddbff8673f0c9017f3b"
+    },
+    {
+     "p": "spritesheets/astral_veil.png",
+     "s": 113151,
+     "h": "4a81b7ee595815718a05ea85b65a269201baa88e57fc4df59ca37ec1f259203b"
+    },
+    {
+     "p": "spritesheets/wind_dash.png",
+     "s": 282354,
+     "h": "838fd2f19905221e0b68e3d7cd0777db4fa47fdb7e92fec07b9c4fa4c3864006"
+    },
+    {
+     "p": "spritesheets/gravity_lift.png",
+     "s": 201705,
+     "h": "c676f6156771ccbcde42cdecf0874c8824a913ecc7473f99b475f9578dce3ee4"
+    },
+    {
+     "p": "spritesheets/sanctuary_dome.png",
+     "s": 181151,
+     "h": "ef69ffa9756820cb4af3ab78f4534461417592d5a7230badf62bacb3c8443866"
+    },
+    {
+     "p": "spritesheets/cleanse_pulse.png",
+     "s": 215512,
+     "h": "6aa03c55f387ca604728a06946e77d38bc2452734c94512c3006737b4e51f269"
+    },
+    {
+     "p": "spritesheets/spirit_link.png",
+     "s": 313713,
+     "h": "91b8bd9459485f53b60daf832352f618e8121fbd0ef094d3cb1c0d856ce8b97c"
+    }
+   ]
+  },
+  {
+   "id": "ocean_palace",
+   "name": "قصر المحيط (نمط Ocean Odyssey)",
+   "desc": "أعمدة وبوابة وتمثال وسلالم ومرجان — مجسمات أصلية بسيطة",
+   "icon": "🌊",
+   "kind": "env",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/ocean_palace/",
+   "size": 1012755,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "models/Ocean_Palace_Coral_Seaweed_Props.glb",
+     "s": 138720,
+     "h": "3e66b3cd1eab990f3bbb6936a201f6142db741a606c8824d452c117f06848e07"
+    },
+    {
+     "p": "models/Ocean_Palace_Central_Orb_Device.glb",
+     "s": 61104,
+     "h": "e98e201f2effab83cc5dfb26795d622706ebe323cafc266d3a45ec85ff7f627e"
+    },
+    {
+     "p": "models/Ocean_Palace_Classical_Columns_Set.glb",
+     "s": 57908,
+     "h": "2111966985b63593c5cfa4698da7fa858a29c39dd90960d2f5408858ce3f9bd6"
+    },
+    {
+     "p": "models/Ocean_Odyssey_Forsaken_Ruins_Temple.glb",
+     "s": 61556,
+     "h": "8ddf7196371beacec6867c3a6d0d2d818bfec727abf1fbcc9c53c3e2ad939528"
+    },
+    {
+     "p": "models/Ocean_Palace_Arched_Gateway.glb",
+     "s": 16308,
+     "h": "14ad8ff3a6cf7ec6696314e046ba0fff175d689c7f23f7c4858e1136ef9fe777"
+    },
+    {
+     "p": "models/Ocean_Palace_Original_Inspired_Complete.glb",
+     "s": 532300,
+     "h": "31d4770468b4ccce36c154ca3dc7127df61c01efd7aef628c6c3bce5b65ab02b"
+    },
+    {
+     "p": "models/Ocean_Palace_Courtyard_Floor_Tile.glb",
+     "s": 10584,
+     "h": "39d7738822bb368735597bec49bcf1ac68985f2be2679fa75a902486e52fd76e"
+    },
+    {
+     "p": "models/Ocean_Palace_Grand_Staircase.glb",
+     "s": 11956,
+     "h": "99a6918761253c1896348733bdb93fb24d73170f7fca901efced7fc5aea7edc8"
+    },
+    {
+     "p": "models/Ocean_Palace_Facade_Module.glb",
+     "s": 101588,
+     "h": "e4b07ed168b4fdec161fa8d39702afa49232cb2d2855c67e0ff6f0a43715f3a3"
+    },
+    {
+     "p": "models/Ocean_Palace_Sea_Guardian_Statue.glb",
+     "s": 19448,
+     "h": "73693a9046f65ce6cd5daa3dc12166816f89704650a991cf70f3ff1d2369c729"
+    },
+    {
+     "p": "manifest.json",
+     "s": 1283,
+     "h": "e518509a55ee4fa26b1417335ad98e3bb522ec6fef2327984babff5d02c75444"
+    }
+   ]
+  },
+  {
+   "id": "hero_selena",
+   "name": "بطل: سيلينا",
+   "desc": "سهام تصعق وفخاخ الهاوية",
+   "icon": "🏹",
+   "kind": "hero",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_selena/",
+   "size": 2494736,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 720,
+     "h": "6c42c498f133134b6bf8bbf7ce4073cbbbbe849ae6a6803964b258f2e1daf6e2"
+    },
+    {
+     "p": "model.glb",
+     "s": 2494016,
+     "h": "e62f0be2011fa0e00669cf8497722308a6244642b45c319a63b50fbe1d36bcc0"
+    }
+   ],
+   "models": {
+    "selena": {
+     "file": "model.glb",
+     "fit": 2.3
+    }
+   }
+  },
+  {
+   "id": "hero_abyss",
+   "name": "بطل: سيلينا الهاوية",
+   "desc": "الشكل الأبيسي: اندفاع والتهام أرواح",
+   "icon": "🦋",
+   "kind": "hero",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_abyss/",
+   "size": 1668473,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 661,
+     "h": "2e13ca83c5ade4a17a40714b6e84e2b812a02ea59d7b95417dbfba72c4187732"
+    },
+    {
+     "p": "model.glb",
+     "s": 1667812,
+     "h": "571b4a600d8878fec45dd672bf172494f474cfab51e9e1bca4640d6608936f2e"
+    }
+   ],
+   "models": {
+    "abyss": {
+     "file": "model.glb",
+     "fit": 2.5
+    }
+   }
+  },
+  {
+   "id": "hero_odette",
+   "name": "بطل: أوديت",
+   "desc": "موجات وعواصف من بحيرة البجع",
+   "icon": "🦢",
+   "kind": "hero",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_odette/",
+   "size": 2038790,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 650,
+     "h": "807e2dfd948757265103c88f92c7325cfd74d7db164c0afd4e84ffffde528ac9"
+    },
+    {
+     "p": "model.glb",
+     "s": 2038140,
+     "h": "f44ce6896e2a3e2ac41aa4f33cb7c6c9d7fca21d01c9da72e2509204393397e5"
+    }
+   ],
+   "models": {
+    "odette": {
+     "file": "model.glb",
+     "fit": 2.4
+    }
+   }
+  },
+  {
+   "id": "hero_natalia",
+   "name": "بطل: ناتاليا",
+   "desc": "تتخفى وتضرب من الخلف",
+   "icon": "🐾",
+   "kind": "hero",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_natalia/",
+   "size": 2442948,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 608,
+     "h": "493b7841fe39bb3c1f6abc27ba3ffa05c62ed29d1475da912763090a79cab6f6"
+    },
+    {
+     "p": "model.glb",
+     "s": 2442340,
+     "h": "0b6ad9e74cfebf7581727ba4f6a36593a2e4aae818eaa21305fd9fb8ae252019"
+    }
+   ],
+   "models": {
+    "natalia": {
+     "file": "model.glb",
+     "fit": 2.3
+    }
+   }
+  },
+  {
+   "id": "hero_hayabusa",
+   "name": "بطل: هايابوسا",
+   "desc": "نينجا الظلال: نجوم وانتقال",
+   "icon": "🥷",
+   "kind": "hero",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_hayabusa/",
+   "size": 3962063,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 679,
+     "h": "fd0160f08f41a4c8d3089c57e8dc1a330c6b5a07f9b76af363d00cf5df54f196"
+    },
+    {
+     "p": "model.glb",
+     "s": 3961384,
+     "h": "080ba5c8688aabe7cbccfbdb1b4aa946a774cca574ee121906a6834a2644acdb"
+    }
+   ],
+   "models": {
+    "hayabusa": {
+     "file": "model.glb",
+     "fit": 2.2
+    }
+   }
+  },
+  {
+   "id": "hero_lunox",
+   "name": "بطل: لونوكس",
+   "desc": "نظام وفوضى: ضوء وظلام",
+   "icon": "🌙",
+   "kind": "hero",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_lunox/",
+   "size": 5066724,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 632,
+     "h": "b05a4e1388de3638a385c0be6cdd94d4c05b6a789e640a18fb33d1b5a0625e2e"
+    },
+    {
+     "p": "model.glb",
+     "s": 5066092,
+     "h": "89b960a9737d532b10c640b5dfca7361589b254132878140144f976e9c214ba2"
+    }
+   ],
+   "models": {
+    "lunox": {
+     "file": "model.glb",
+     "fit": 2.4
+    }
+   }
+  },
+  {
+   "id": "hero_angela",
+   "name": "بطل: أنجيلا",
+   "desc": "تشفي وتحمي وتدعم الفريق",
+   "icon": "💗",
+   "kind": "hero",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_angela/",
+   "size": 2571616,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 576,
+     "h": "51fe84c8a811f0ea12fdba4824dd3ccbb85dc7aba89587b69764a20b722fd045"
+    },
+    {
+     "p": "model.glb",
+     "s": 2571040,
+     "h": "4cb6c682b8c5d71ce8fa3268421396b65c4eaf8e5da61c3e3774b2d6df1f01ca"
+    }
+   ],
+   "models": {
+    "angela": {
+     "file": "model.glb",
+     "fit": 2.2
+    }
+   }
+  },
+  {
+   "id": "monsters_core",
+   "name": "وحوش اللعبة الأساسية (متحركة)",
+   "desc": "جولم حجري • تنين ناري • غول حمم • ذئب مسعور • يتي — حركات حقيقية (مشي/جري/هجوم/زئير/موت)",
+   "icon": "🐉",
+   "kind": "monsters",
+   "required": true,
+   "version": "1.0.0",
+   "path": "packs/monsters_core/",
+   "size": 22747424,
+   "img": "preview.jpg",
+   "files": [
+    {
+     "p": "stone_golem.glb",
+     "s": 3507308,
+     "h": "72a1baebed199b3399cae83268f904f51f22b2f47107202599b160c36f286097"
+    },
+    {
+     "p": "fire_dragon.glb",
+     "s": 3171604,
+     "h": "63e30802e2f83e51e7133a9e99fc17907319bcdaa411d04e95677e92c1898705"
+    },
+    {
+     "p": "lava_brute.glb",
+     "s": 2739256,
+     "h": "1c09033dff67d08d99f61f1f8f308724bce26c5cc1990799db39bcdc56e15633"
+    },
+    {
+     "p": "werewolf.glb",
+     "s": 6284100,
+     "h": "a9a862fc1ad7ab454a0b3f87f3215a234921b698d38dbced1c77c4ba0baa1afa"
+    },
+    {
+     "p": "yeti.glb",
+     "s": 7045156,
+     "h": "d6069656fe1fb115358cc482fde51bcef0859f926bf42b8195632f8782b76bdc"
+    }
+   ],
+   "soft": true,
+   "models": {
+    "golem3d": {
+     "file": "stone_golem.glb",
+     "fit": 4.6
+    },
+    "dragon3d": {
+     "file": "fire_dragon.glb",
+     "fit": 5.5
+    },
+    "ogre": {
+     "file": "lava_brute.glb",
+     "fit": 3.7
+    },
+    "mon_werewolf": {
+     "file": "werewolf.glb",
+     "fit": 2.9
+    },
+    "mon_yeti": {
+     "file": "yeti.glb",
+     "fit": 3.7
+    }
+   }
+  },
+  {
+   "id": "mounts",
+   "name": "مطايا الأبطال (فيل • دب قطبي • دجاجة)",
+   "desc": "اركب وحشاً: سرعة أعلى وحماية — مجسمات متحركة بحركات مشي/جري/هجوم",
+   "icon": "🐘",
+   "kind": "mounts",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/mounts/",
+   "size": 6594956,
+   "files": [
+    {
+     "p": "chicken.glb",
+     "s": 928620,
+     "h": "f274244ab1627b96563555d1433c1a0870f14bd0a74efbbe11af3a3b7e9a2782"
+    },
+    {
+     "p": "elephant.glb",
+     "s": 3383064,
+     "h": "15947ace244fdf7b905d20c99023c179edd03a68ee62b9233dd6b5cfaa18c8c5"
+    },
+    {
+     "p": "polarbear.glb",
+     "s": 2283272,
+     "h": "f8f32cd69f8c155ecf22d8fd5fab14688644be70d68812627b4af765200900e1"
+    }
+   ],
+   "models": {
+    "mount_elephant": {
+     "file": "elephant.glb",
+     "fit": 3.2
+    },
+    "mount_polarbear": {
+     "file": "polarbear.glb",
+     "fit": 2.2
+    },
+    "mount_chicken": {
+     "file": "chicken.glb",
+     "fit": 1.5
+    }
+   }
+  },
+  {
+   "id": "hero_yuzhong",
+   "name": "بطل: يوتشونغ — التنين",
+   "desc": "تنين مدرّع: ضربات مخالب وسحق وانقضاض",
+   "icon": "🐲",
+   "kind": "hero",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_yuzhong/",
+   "size": 1870260,
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 664,
+     "h": "d7abcd08b8b0d47a5fac330c6d5cf56f84d919e3aa998a736f1e695f7bbb50f0"
+    },
+    {
+     "p": "model.glb",
+     "s": 1869596,
+     "h": "3b8c6ace336acd5e99af66e5b59db79704eb7671ce962c4ecdd4fb85a811f861"
+    }
+   ],
+   "models": {
+    "yuzhong": {
+     "file": "model.glb",
+     "fit": 2.6
+    }
+   }
+  },
+  {
+   "id": "hero_kaeya",
+   "name": "بطل: كايا — فارس الجليد",
+   "desc": "سيف جليدي: اندفاع وصقيع وانفجار",
+   "icon": "❄️",
+   "kind": "hero",
+   "required": true,
+   "version": "1.0.0",
+   "path": "packs/hero_kaeya/",
+   "size": 3553882,
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 702,
+     "h": "a8d102308d76785edd7a31987b511e735c2d1b396043b3583d8d7f5ec51615ca"
+    },
+    {
+     "p": "model.glb",
+     "s": 3553180,
+     "h": "02d8765476351d8c44e8626208138618cd5788fe5d7296f0ef7a5ca35db915d1"
+    }
+   ],
+   "models": {
+    "kaeya": {
+     "file": "model.glb",
+     "fit": 2.3
+    }
+   }
+  },
+  {
+   "id": "hero_vale",
+   "name": "بطل: فيل — سيّد الرياح",
+   "desc": "رياح زرقاء: كرات ريح وانتقال وعاصفة",
+   "icon": "🌪️",
+   "kind": "hero",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/hero_vale/",
+   "size": 1917870,
+   "files": [
+    {
+     "p": "hero.json",
+     "s": 718,
+     "h": "1cc3774fbf3ade9ee8152eb6963b7ced211b51882e89ac9104c8fb3c2cc387d0"
+    },
+    {
+     "p": "model.glb",
+     "s": 1917152,
+     "h": "10df3456a234764a23a76268f25c36b49aa63b9965929d02a81ac871802eaa89"
+    }
+   ],
+   "models": {
+    "vale": {
+     "file": "model.glb",
+     "fit": 2.3
+    }
+   }
+  },
+  {
+   "id": "air_wingloong",
+   "name": "طائرة وينغ لونغ (بديل الطائرة)",
+   "desc": "طائرة مقاتلة بدون طيار بمجسم عالي الجودة تُستخدم في باتل رويال — CC-BY",
+   "icon": "✈️",
+   "kind": "env",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/air_wingloong/",
+   "size": 7163216,
+   "files": [
+    {
+     "p": "wing_loong.glb",
+     "s": 7163216,
+     "h": "6c330d3e1a5741bafe788b9be5b7d9a6215a9519f66c090e7796f0d16c3618c4"
+    }
+   ]
+  },
+  {
+   "id": "props_street",
+   "name": "أغراض الشوارع (حواجز • براميل • أقماع)",
+   "desc": "تُستخدم كغطاء قتال في منطقة التجول — CapturedWorlds StreetKit",
+   "icon": "🚧",
+   "kind": "env",
+   "required": false,
+   "version": "1.0.0",
+   "path": "packs/props_street/",
+   "size": 11246624,
+   "files": [
+    {
+     "p": "barricade_01.glb",
+     "s": 1576756,
+     "h": "991fa495855c6190769b832bdbcc02b8fae3be093abb55a6db51bf837ca4453f"
+    },
+    {
+     "p": "bollard_01.glb",
+     "s": 1083848,
+     "h": "7ba87849ced102a7be08f1d127de28119ea7c08a3572e816fc91781783e50cfe"
+    },
+    {
+     "p": "cinderblock_01.glb",
+     "s": 620776,
+     "h": "0b2b921531d58f25fe48119880bd47a205517092a218829bebefce9f3a5bf015"
+    },
+    {
+     "p": "concretebarrier_01.glb",
+     "s": 2254768,
+     "h": "0f4f155276415f88185eb1983fc5ad5bd82c4e63dfeae43e470b5504bdb113ab"
+    },
+    {
+     "p": "guardrail_01.glb",
+     "s": 1144912,
+     "h": "ec7f2a14c03ac135ba30a6fb94f869bd71c61aa13a44e480ac24290ff75e9da6"
+    },
+    {
+     "p": "oildrum_01.glb",
+     "s": 723572,
+     "h": "d7605471be62958e16e8d48810aff429e26665ea13b53d1efccd615a9756fae6"
+    },
+    {
+     "p": "pallet_01.glb",
+     "s": 2037192,
+     "h": "c3c96f59200024228ed2d540837bc5759a68dc8f52be8522e28fcaed999587df"
+    },
+    {
+     "p": "trafficcone_01.glb",
+     "s": 379504,
+     "h": "93ad024ced2a5b3e852a30696085e740f6c689bfcd812be7ad42a24d51a73388"
+    },
+    {
+     "p": "trafficdrum_01.glb",
+     "s": 1425296,
+     "h": "89655bb7336fa551818d1a32fc43fe56114963593535e0e9c9f52d8cfe66813d"
+    }
+   ]
+  }
+ ]
+}
