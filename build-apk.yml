@@ -1,0 +1,88 @@
+name: Build Heroes Royale APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+    paths-ignore: [ 'resources-remote/**', 'app/src/main/assets/game/bundled/**' ]
+
+permissions:
+  contents: write   # lets the workflow commit the downloaded asset packs back to resources-remote/
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      # "Upload-only" mode: if the project ZIP was uploaded to the repo root, unpack it here (nothing else to do by hand).
+      - name: Unpack project ZIP (if present)
+        run: |
+          shopt -s nullglob
+          for z in *.zip; do echo "Unpacking $z"; unzip -oq "$z" -x '.github/*'; done
+          ls
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      # models-inbox/: zips of free models you uploaded -> downloadable packs (see models-inbox/README_AR.md)
+      - name: Build packs from models-inbox
+        continue-on-error: true
+        run: python3 tools/ingest_inbox.py
+
+      - name: Sync bundled core pack into the APK
+        run: python3 tools/sync_bundled.py
+
+      # Packs must live in the repository so the app can download them from raw.githubusercontent.com
+      - name: Commit downloaded packs
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resources-remote
+          git diff --cached --quiet || (git commit -m "chore: add downloaded asset packs" && git push)
+
+      # Point the game to THIS repository for resource downloads (repo must be public)
+      - name: Inject resource URL
+        run: |
+          sed -i "s#__REPO__#${GITHUB_REPOSITORY}#g; s#__BRANCH__#${GITHUB_REF_NAME}#g; s#__BUILD__#${GITHUB_RUN_NUMBER}#g" app/src/main/assets/game/config.js
+          cat app/src/main/assets/game/config.js
+          test -f resources-remote/manifest.json
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Build debug APK
+        run: gradle --no-daemon :app:assembleDebug -Pvc=$((100 + GITHUB_RUN_NUMBER)) -Pvn=4.0.${GITHUB_RUN_NUMBER}
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Heroes-Royale-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 30
+
+      # ---- automatic updates: publish every build as the "latest" release; the game checks it on startup ----
+      - name: Rename APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk Heroes-Royale.apk
+
+      - name: Publish release (auto-update source)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: ساحة الأبطال — تحديث ${{ github.run_number }}
+          body_path: RELEASE_NOTES.md
+          files: Heroes-Royale.apk
+          make_latest: true
