@@ -1,0 +1,47 @@
+{
+  "title": "Ocean Odyssey Style 3D Asset Pack",
+  "format": "glTF Binary (.glb)",
+  "units": "approximate meters; Z-up",
+  "assets": [
+    {
+      "file": "Ocean_Palace_Original_Inspired_Complete.glb",
+      "purpose": "Complete tiered underwater palace complex"
+    },
+    {
+      "file": "Ocean_Palace_Facade_Module.glb",
+      "purpose": "Classical facade with columns arches and pediment"
+    },
+    {
+      "file": "Ocean_Palace_Grand_Staircase.glb",
+      "purpose": "Broad front staircase"
+    },
+    {
+      "file": "Ocean_Palace_Classical_Columns_Set.glb",
+      "purpose": "Five modular columns"
+    },
+    {
+      "file": "Ocean_Palace_Arched_Gateway.glb",
+      "purpose": "Standalone arched gateway"
+    },
+    {
+      "file": "Ocean_Palace_Central_Orb_Device.glb",
+      "purpose": "Decorative aquatic orb and rings"
+    },
+    {
+      "file": "Ocean_Palace_Sea_Guardian_Statue.glb",
+      "purpose": "Stylized guardian statue"
+    },
+    {
+      "file": "Ocean_Palace_Courtyard_Floor_Tile.glb",
+      "purpose": "Courtyard stone floor"
+    },
+    {
+      "file": "Ocean_Odyssey_Forsaken_Ruins_Temple.glb",
+      "purpose": "Small ruined temple"
+    },
+    {
+      "file": "Ocean_Palace_Coral_Seaweed_Props.glb",
+      "purpose": "Coral and seaweed props"
+    }
+  ]
+}
